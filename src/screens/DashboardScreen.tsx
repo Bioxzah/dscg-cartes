@@ -11,7 +11,6 @@ import {
   successRate,
   weakCards,
   weakCardsText,
-  type ActivityDay,
   type LoadDay,
 } from '../scheduler/dashboard.ts';
 import { countMastery } from '../scheduler/stats.ts';
@@ -227,9 +226,10 @@ function LoadPanel({ data, ids, now }: { data: AppData; ids: string[]; now: Date
 
 function ActivityPanel({ data, now }: { data: AppData; now: Date }) {
   const success = useMemo(() => successRate(data.log, now), [data.log, now]);
-  const grid = useMemo(() => activityGrid(data.log, now, data.settings.dayStartHour), [data.log, now, data.settings.dayStartHour]);
-  const [sel, setSel] = useState<ActivityDay | null>(null);
-  const activeDays = grid.flat().filter((d) => d.answers > 0).length;
+  const activeDays = useMemo(
+    () => activityGrid(data.log, now, data.settings.dayStartHour).flat().filter((d) => d.answers > 0).length,
+    [data.log, now, data.settings.dayStartHour],
+  );
 
   return (
     <section aria-labelledby="act-title">
@@ -244,35 +244,6 @@ function ActivityPanel({ data, now }: { data: AppData; now: Date }) {
           <div className="label">Jours actifs</div>
           <div className="tile-value">{activeDays}</div>
           <div className="muted small">sur les 12 dernières semaines</div>
-        </div>
-      </div>
-      <div className="panel chart-panel">
-        <p className="chart-caption" aria-live="polite">
-          {sel ? <><b>{fmtDay.format(sel.date)}</b> : {sel.answers} réponse{sel.answers > 1 ? 's' : ''}</> : 'Une case par jour, d’autant plus marquée que tu as révisé.'}
-        </p>
-        <div className="heatmap" onPointerLeave={() => setSel(null)}>
-          <div className="heat-days" aria-hidden="true">
-            <span>L</span><span /><span>M</span><span /><span>V</span><span /><span>D</span>
-          </div>
-          {grid.map((week) => (
-            <div key={week[0]?.key} className="heat-week">
-              {week.map((d) => (
-                <button
-                  key={d.key}
-                  type="button"
-                  className={`heat-cell l${d.level}${d.future ? ' future' : ''}`}
-                  aria-label={`${fmtDay.format(d.date)} : ${d.answers} réponses`}
-                  disabled={d.future}
-                  onPointerEnter={() => setSel(d)}
-                  onFocus={() => setSel(d)}
-                  onClick={() => setSel(d)}
-                />
-              ))}
-            </div>
-          ))}
-        </div>
-        <div className="heat-legend" aria-hidden="true">
-          Moins <span className="heat-cell l0" /><span className="heat-cell l1" /><span className="heat-cell l2" /><span className="heat-cell l3" /><span className="heat-cell l4" /> Plus
         </div>
       </div>
     </section>
