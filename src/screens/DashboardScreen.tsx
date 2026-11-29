@@ -15,6 +15,9 @@ import {
   type LoadDay,
 } from '../scheduler/dashboard.ts';
 import { countMastery } from '../scheduler/stats.ts';
+import { PROGRAMMES } from '../cards/programme.ts';
+import { programmeStatus, type DeckCounts } from '../scheduler/programme.ts';
+import { ueLabel, ueStyle } from '../components/ueColor.ts';
 import type { Projection } from '../scheduler/dashboard.ts';
 
 const pct = (x: number) => `${Math.round(x * 100)} %`;
@@ -32,12 +35,69 @@ export function DashboardScreen() {
   return (
     <main className="screen dashboard">
       <PageHeader eyebrow="Ta progression" title="Tableau de bord" />
+      <ProgrammePanel data={data} />
       <ProjectionPanel data={data} />
       <LoadPanel data={data} ids={ids} now={now} />
       <ActivityPanel data={data} now={now} />
       <MasteryPanel data={data} />
       <WeakPanel data={data} ids={ids} now={now} />
     </main>
+  );
+}
+
+// ---------- Programme ----------
+
+/** Where the learner stands on each UE, weighted by the hours of the official programme. */
+function ProgrammePanel({ data }: { data: AppData }) {
+  const status = useMemo(() => {
+    const decks = new Map<string, DeckCounts>();
+    for (const ue of data.catalog.tree)
+      for (const ch of ue.chapters) {
+        const ids = ch.themes.flatMap((t) => t.cards.map((c) => c.id));
+        decks.set(ch.deck.id, { total: ids.length, mastered: countMastery(ids, data.memory).mastered });
+      }
+    return PROGRAMMES.filter((p) => data.catalog.tree.some((u) => u.ue === p.ue)).map((p) => programmeStatus(p, decks));
+  }, [data.catalog, data.memory]);
+  if (status.length === 0) return null;
+  return (
+    <section aria-labelledby="prog-title">
+      <h2 className="section-title" id="prog-title">Ta matière</h2>
+      {status.map((st) => {
+        const ue = data.catalog.tree.find((u) => u.ue === st.ue);
+        return (
+          <div key={st.ue} className="panel prog-panel" style={ueStyle(data.catalog.tree, st.ue)}>
+            <div className="prog-head">
+              <span className="ue-tag">{ueLabel(st.ue)}</span>
+              <span className="prog-name">{ue?.ueTitre}</span>
+            </div>
+            <div className="prog-figures">
+              <div><span className="prog-big">{pct(st.covered)}</span><span className="muted small">du programme dans l'app</span></div>
+              <div><span className="prog-big strong">{pct(st.mastered)}</span><span className="muted small">maîtrisé</span></div>
+            </div>
+            <div className="prog-bar" aria-hidden="true">
+              <span className="prog-bar-covered" style={{ width: `${st.covered * 100}%` }} />
+              <span className="prog-bar-mastered" style={{ width: `${st.mastered * 100}%` }} />
+            </div>
+            <details className="prog-details">
+              <summary>Le programme, partie par partie ({st.heures} h)</summary>
+              <ul>
+                {st.parts.map((p) => (
+                  <li key={p.code} className={p.covered === 0 ? 'todo' : undefined}>
+                    <span className="prog-code">{p.code}</span>
+                    <span className="prog-part">{p.titre}</span>
+                    <span className="prog-h">{p.heures} h</span>
+                    <span className="prog-pc">{p.covered === 0 ? 'à venir' : pct(p.covered)}</span>
+                  </li>
+                ))}
+              </ul>
+            </details>
+          </div>
+        );
+      })}
+      <p className="muted small hint">
+        Chaque partie pèse ses heures dans le programme officiel 2027. La part couverte par chaque chapitre est une estimation ; les prérequis du DCG (droit commun des contrats, bases de la comptabilité) n'entrent pas dans le calcul.
+      </p>
+    </section>
   );
 }
 
