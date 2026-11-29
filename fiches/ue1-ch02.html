@@ -175,6 +175,7 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
 }
 .tile ul{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:3px;font-size:15.5px}.tile ul li::marker{color:var(--h)}
 .tw td ul{list-style:disc;padding-left:1.1em;margin:4px 0 0;display:flex;flex-direction:column;gap:4px}.tw td ul li::marker{color:var(--h)}
+.chain-fig{padding:14px 16px}.chain-fig figcaption{font-family:var(--display);font-weight:600;font-size:18px;margin-bottom:8px}.chain-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.chain-case{border:1px solid var(--line);border-radius:10px;padding:8px}.chain-title{font-weight:700;font-size:14.5px;text-align:center}.chain-case svg{display:block;width:100%;height:auto}.chain-case circle{fill:var(--surface);stroke:var(--h);stroke-width:2}.chain-case .node{font-family:var(--display);font-weight:700;font-size:18px;text-anchor:middle;fill:var(--ink)}.chain-case .sub{font-size:11.5px;text-anchor:middle;fill:var(--muted)}.chain-case .lbl{font-family:var(--mono);font-size:11.5px;text-anchor:middle;fill:var(--muted)}.chain-case .sale{stroke:var(--muted);stroke-width:1.8}.chain-case .act{fill:none;stroke-width:2.2}.chain-case .act.ok{stroke:var(--exe)}.chain-case .act.ko{stroke:var(--nul);stroke-dasharray:6 4}.chain-case .lbl.ok{fill:var(--exe);font-weight:600}.chain-case .lbl.ko{fill:var(--nul);font-weight:600}.mk-sale{fill:var(--muted)}.mk-ok{fill:var(--exe)}.mk-ko{fill:var(--nul)}.chain-note{font-size:14.5px;margin-top:10px;color:var(--muted)}.chain-note b{color:var(--ink)}@media (max-width:640px){.chain-grid{grid-template-columns:1fr}}
 .tile .use{margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted)}.tile .use b{color:var(--h);font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-right:6px}.core.soft{color:var(--muted);border-color:var(--line)}
 </style>
 
@@ -317,6 +318,54 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
     <div class="tile"><h3>Vendeur professionnel<span class="core">Par cœur</span></h3><p>Il est <b>irréfragablement présumé</b> (sans preuve contraire possible) connaître le vice. Encore faut-il qu'il vende habituellement ce type de bien.</p><p class="eg"><b>Ex.</b> Une entreprise forestière revend son ancien broyeur : pas forcément vendeur professionnel de broyeurs.</p><p class="use"><b>Sert quand</b>le vendeur dit qu'il ignorait le vice, ou invoque une clause de non-garantie.</p></div>
     <div class="tile"><h3>Chaîne de ventes<span class="core">Par cœur</span></h3><p>Le <b>sous-acquéreur</b> (qui a racheté la chose) peut agir directement contre le vendeur d'origine : l'action en garantie <b>suit la chose</b>. Mais il exerce l'action du <b>premier acquéreur</b> : on regarde si <i>celui-ci</i> connaissait le vice lors de son achat.</p><p><b>Premier acquéreur professionnel</b> : il est présumé connaître le vice, sans preuve contraire possible. Le sous-acquéreur ne peut alors <b>pas</b> agir contre le vendeur d'origine : il agit contre son propre vendeur (1re civ., 3 sept. 2025).</p><p class="eg"><b>Ex.</b> Un garage achète une voiture et la revend à un couple ; le moteur casse. Le garage étant professionnel, le couple agit contre le garage, pas contre le premier vendeur. Si l'intermédiaire était un particulier qui ignorait le vice, le couple pourrait remonter jusqu'au premier vendeur.</p><p class="use"><b>Sert quand</b>la chose a été revendue et le dernier acheteur veut agir contre le fabricant ou le premier vendeur.</p></div>
   </div>
+  <figure class="card chain-fig">
+    <figcaption>Chaîne de ventes : le client C peut-il agir contre le fournisseur A ?</figcaption>
+    <div class="chain-grid">
+    <div class="chain-case">
+      <p class="chain-title">B est un particulier qui ignorait le vice</p>
+      <svg viewBox="0 0 340 200" role="img" aria-label="B est un particulier qui ignorait le vice : C peut agir contre A">
+        <defs>
+          <marker id="m-sale-ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="mk-sale"/></marker>
+          <marker id="m-ok-ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="mk-ok"/></marker>
+          <marker id="m-act-ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="mk-ok"/></marker>
+        </defs>
+        <line x1="62" y1="60" x2="136" y2="60" class="sale" marker-end="url(#m-sale-ok)"/>
+        <line x1="204" y1="60" x2="278" y2="60" class="sale" marker-end="url(#m-sale-ok)"/>
+        <text x="100" y="48" class="lbl">vend</text><text x="240" y="48" class="lbl">revend</text>
+        <circle cx="40" cy="60" r="22"/><text x="40" y="66" class="node">A</text>
+        <circle cx="170" cy="60" r="22"/><text x="170" y="66" class="node">B</text>
+        <circle cx="300" cy="60" r="22"/><text x="300" y="66" class="node">C</text>
+        <text x="40" y="24" class="sub">fournisseur</text><text x="170" y="24" class="sub">intermédiaire</text><text x="300" y="24" class="sub">client</text>
+        <path d="M290 84 Q 235 128 182 86" class="act ok" marker-end="url(#m-ok-ok)"/>
+        <text x="236" y="132" class="lbl ok">✓ agit</text>
+        <path d="M300 112 Q 170 210 44 86" class="act ok" marker-end="url(#m-act-ok)"/>
+        <text x="170" y="188" class="lbl ok">✓ C peut agir contre A</text>
+      </svg>
+    </div>
+    <div class="chain-case">
+      <p class="chain-title">B est un professionnel (distributeur, garage)</p>
+      <svg viewBox="0 0 340 200" role="img" aria-label="B est un professionnel (distributeur, garage) : C ne peut pas agir contre A">
+        <defs>
+          <marker id="m-sale-ko" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="mk-sale"/></marker>
+          <marker id="m-ok-ko" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="mk-ok"/></marker>
+          <marker id="m-act-ko" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="mk-ko"/></marker>
+        </defs>
+        <line x1="62" y1="60" x2="136" y2="60" class="sale" marker-end="url(#m-sale-ko)"/>
+        <line x1="204" y1="60" x2="278" y2="60" class="sale" marker-end="url(#m-sale-ko)"/>
+        <text x="100" y="48" class="lbl">vend</text><text x="240" y="48" class="lbl">revend</text>
+        <circle cx="40" cy="60" r="22"/><text x="40" y="66" class="node">A</text>
+        <circle cx="170" cy="60" r="22"/><text x="170" y="66" class="node">B</text>
+        <circle cx="300" cy="60" r="22"/><text x="300" y="66" class="node">C</text>
+        <text x="40" y="24" class="sub">fournisseur</text><text x="170" y="24" class="sub">intermédiaire</text><text x="300" y="24" class="sub">client</text>
+        <path d="M290 84 Q 235 128 182 86" class="act ok" marker-end="url(#m-ok-ko)"/>
+        <text x="236" y="132" class="lbl ok">✓ agit</text>
+        <path d="M300 112 Q 170 210 44 86" class="act ko" marker-end="url(#m-act-ko)"/>
+        <text x="170" y="188" class="lbl ko">✗ C ne peut pas agir contre A</text>
+      </svg>
+    </div>
+    </div>
+    <p class="chain-note">C exerce l'action de B : tout dépend de ce que <b>B</b> savait en achetant. Un professionnel est présumé avoir su. Dans les deux cas, C peut agir contre <b>B</b>, son propre vendeur.</p>
+  </figure>
   <div class="tw"><table>
     <caption>La clause de non-garantie joue-t-elle ?</caption>
     <thead><tr><th>Vendeur</th><th>Effet de la clause</th><th>Exemple</th></tr></thead>
