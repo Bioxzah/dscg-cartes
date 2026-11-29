@@ -48,12 +48,6 @@
     "titre": "Contrats de consommation",
     "couleur": "sarcelle",
     "ordre": 7
-   },
-   {
-    "id": "mecanismes",
-    "titre": "Pacte de préférence et stipulation pour autrui",
-    "couleur": "sarcelle",
-    "ordre": 8
    }
   ]
  },
@@ -1620,7 +1614,7 @@
   },
   {
    "id": "ue1-ch02-275",
-   "theme": "mecanismes",
+   "theme": "vente",
    "type": "regle",
    "question": "Comment le tiers qui veut acheter peut-il se protéger contre un pacte de préférence ?",
    "reponse": "Par l'**action interrogatoire** : il demande par écrit au bénéficiaire de confirmer, dans un délai raisonnable qu'il fixe, l'existence du pacte et s'il entend s'en prévaloir.",
@@ -1628,7 +1622,7 @@
   },
   {
    "id": "ue1-ch02-277",
-   "theme": "mecanismes",
+   "theme": "assurance",
    "type": "regle",
    "question": "Qu'est-ce qu'une stipulation pour autrui ?",
    "reponse": "Le mécanisme par lequel une partie, le **stipulant**, obtient de l'autre, le **promettant**, l'engagement d'accomplir une prestation au profit d'un **tiers bénéficiaire**.",
@@ -1636,7 +1630,7 @@
   },
   {
    "id": "ue1-ch02-278",
-   "theme": "mecanismes",
+   "theme": "assurance",
    "type": "regle",
    "question": "Quels sont les droits du tiers bénéficiaire d'une stipulation pour autrui ?",
    "reponse": "Il a dès la stipulation un **droit direct** contre le promettant. Le stipulant peut révoquer tant que le bénéficiaire n'a pas accepté ; après acceptation, c'est irrévocable.",
@@ -1644,7 +1638,7 @@
   },
   {
    "id": "ue1-ch02-279",
-   "theme": "mecanismes",
+   "theme": "assurance",
    "type": "regle",
    "question": "Pourquoi l'assurance vie au profit d'un proche est-elle une stipulation pour autrui ?",
    "reponse": "Le souscripteur (stipulant) obtient de l'assureur (promettant) le versement d'un capital à un tiers bénéficiaire, qui a un droit direct contre l'assureur.",
