@@ -178,6 +178,35 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
 .chain-fig{padding:14px 16px}.chain-fig figcaption{font-family:var(--display);font-weight:600;font-size:18px;margin-bottom:8px}.chain-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.chain-case{border:1px solid var(--line);border-radius:10px;padding:8px}.chain-title{font-weight:700;font-size:14.5px;text-align:center}.chain-case svg{display:block;width:100%;height:auto}.chain-case circle{fill:var(--surface);stroke:var(--h);stroke-width:2}.chain-case .node{font-family:var(--display);font-weight:700;font-size:18px;text-anchor:middle;fill:var(--ink)}.chain-case .sub{font-size:11.5px;text-anchor:middle;fill:var(--muted)}.chain-case .lbl{font-family:var(--mono);font-size:11.5px;text-anchor:middle;fill:var(--muted)}.chain-case .sale{stroke:var(--muted);stroke-width:1.8}.chain-case .act{fill:none;stroke-width:2.2}.chain-case .act.ok{stroke:var(--exe)}.chain-case .act.ko{stroke:var(--nul);stroke-dasharray:6 4}.chain-case .lbl.ok{fill:var(--exe);font-weight:600}.chain-case .lbl.ko{fill:var(--nul);font-weight:600}.mk-sale{fill:var(--muted)}.mk-ok{fill:var(--exe)}.mk-ko{fill:var(--nul)}.chain-note{font-size:14.5px;margin-top:10px;color:var(--muted)}.chain-note b{color:var(--ink)}@media (max-width:640px){.chain-grid{grid-template-columns:1fr}}
 .ng{padding:14px 16px}.ng figcaption{font-family:var(--display);font-weight:600;font-size:18px;margin-bottom:12px}.ng-q{border:2px solid var(--h);border-radius:10px;padding:8px 12px;font-weight:700;text-align:center;background:var(--surface)}.ng-root{max-width:360px;margin:0 auto}.ng-branches{display:grid;grid-template-columns:3fr 2fr;gap:16px;margin-top:0}.ng-branch{display:flex;flex-direction:column;align-items:stretch}.ng-arrow{position:relative;height:38px;display:flex;justify-content:center}.ng-arrow::before{content:"";position:absolute;top:0;bottom:7px;left:50%;width:2px;margin-left:-1px;background:var(--h)}.ng-arrow::after{content:"";position:absolute;bottom:0;left:50%;margin-left:-6px;border-top:8px solid var(--h);border-inline:6px solid transparent}.ng-arrow span{position:relative;z-index:1;align-self:center;background:var(--surface);color:var(--h);font-family:var(--mono);font-size:12px;border:1.5px solid var(--h);border-radius:6px;padding:0 6px}.ng-arrow.small{height:28px}.ng-outs{list-style:none;padding:0;margin:0;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px}.ng-outs li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}.ng-who{font-weight:700;font-size:14.5px}.ng-why{font-size:13.5px;color:var(--muted)}.ng-note{margin-top:14px;font-size:14.5px;background:var(--wash);border-radius:8px;padding:8px 12px}@media (max-width:640px){.ng-branches{grid-template-columns:1fr}.ng-outs{grid-auto-flow:row}}
 .ng-root{position:relative;margin-bottom:14px}.ng-root::after{content:"";position:absolute;left:50%;top:100%;height:16px;width:2px;margin-left:-1px;background:var(--h)}.ng-branches{position:relative}.ng-branches::before{content:"";position:absolute;top:0;left:calc((100% - 16px) * .3);right:calc((100% - 16px) * .2);height:2px;background:var(--h)}@media (max-width:640px){.ng-branches::before{display:none}.ng-root{margin-bottom:0}.ng-root::after{display:none}}
+.flow{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.flow figcaption{font-family:var(--display);font-weight:600;font-size:19px;margin-bottom:14px}
+.frow,.fnext{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:44px}
+.frow{align-items:stretch}
+.fstep{border:2px solid var(--h);border-radius:10px;overflow:hidden;background:var(--surface)}
+.fn{background:var(--h);color:var(--surface);font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px}
+.fq{padding:10px 12px 4px;font-weight:700}
+.ffacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 12px 6px}
+.ffacts li{background:var(--hs);border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.3;text-align:center}
+.ffacts li b{display:block;font-size:19px;color:var(--h);font-family:var(--display)}
+.fsrc{padding:0 12px 10px;font-size:13.5px;color:var(--muted);font-style:italic}
+.fouts{display:flex;flex-direction:column;justify-content:center;gap:10px}
+.fout{position:relative;border-radius:10px;padding:10px 12px;display:flex;gap:10px;align-items:baseline;border:1.5px solid currentColor}
+.fout::before{content:"";position:absolute;right:100%;top:50%;width:44px;height:2px;margin-top:-1px;background:currentColor}
+.fout::after{content:"";position:absolute;right:100%;top:50%;margin-top:-6px;border-left:9px solid currentColor;border-block:6px solid transparent}
+.fout p{color:var(--ink);font-size:15.5px}
+.fout.nul{background:var(--nuls);color:var(--nul)} .fout.exe{background:var(--exes);color:var(--exe)} .fout.blue{background:var(--s2s);color:var(--s2)}
+.fchip{font-family:var(--mono);font-weight:500;font-size:12px;border:1.5px solid currentColor;border-radius:6px;padding:1px 6px;white-space:nowrap;background:var(--surface)}
+.fnext>div{display:flex;flex-direction:column;align-items:center;padding-top:14px;color:var(--h);background:linear-gradient(currentColor,currentColor) center top/2px calc(100% - 8px) no-repeat}
+.fnext>div::after{content:"";margin-top:6px;border-top:9px solid currentColor;border-inline:6px solid transparent}
+.fnote{margin-top:16px;background:var(--wash);border-radius:10px;padding:10px 12px;font-size:15px}
+@media (max-width:640px){
+  .frow,.fnext{grid-template-columns:1fr}
+  .fouts{margin-top:20px}
+  .fout::before,.fout::after{display:none}
+  .fout:first-child::before{display:block;right:auto;left:31px;top:auto;bottom:100%;width:2px;height:20px;margin:0 0 1px}
+  .fout:first-child::after{display:block;right:auto;left:26px;top:auto;bottom:100%;margin:0;border:0;border-top:9px solid currentColor;border-inline:6px solid transparent}
+}
+@media print{.flow{break-inside:avoid}}
 .tile .use{margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted)}.tile .use b{color:var(--h);font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-right:6px}.core.soft{color:var(--muted);border-color:var(--line)}
 </style>
 
@@ -393,6 +422,24 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
     <p class="ng-note">Dans tous les cas, un vendeur qui <b>connaissait réellement le vice</b> ne peut pas invoquer la clause, même face à un acheteur de sa spécialité.</p>
   </figure>
 
+  <figure class="flow">
+    <figcaption>La chose vendue pose problème : quel fondement ?</figcaption>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Question 1</p><p class="fq">L'acheteur est-il <b>troublé dans son droit</b> sur la chose ?</p><p class="fsrc">Un tiers la réclame, le vendeur lui fait concurrence</p></div>
+      <div class="fouts"><div class="fout blue"><span class="fchip">Si oui</span><p><b>Garantie d'éviction</b>.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si non</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Question 2</p><p class="fq">La chose livrée est-elle <b>différente</b> de celle commandée ?</p></div>
+      <div class="fouts"><div class="fout blue"><span class="fchip">Si oui</span><p><b>Non-conformité</b> (délivrance) : droit commun, 5 ans.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si non</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Question 3</p><p class="fq">A-t-elle un défaut <b>grave, caché, antérieur</b> ?</p></div>
+      <div class="fouts"><div class="fout blue"><span class="fchip">Si oui</span><p><b>Vices cachés</b> : 2 ans depuis la découverte.</p></div><div class="fout nul"><span class="fchip">Si non</span><p>Pas de garantie : défaut apparent ou mineur.</p></div></div>
+    </div>
+    <p class="fnote">Acheteur <b>consommateur</b> face à un professionnel : pense aussi à la garantie légale de conformité.</p>
+  </figure>
   <div class="tw"><table>
     <caption>Quel fondement pour quel problème ?</caption>
     <thead><tr><th>Critère</th><th>Non-conformité</th><th>Vice caché</th><th>Éviction</th></tr></thead>
@@ -422,6 +469,19 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
       <p class="memo"><span class="tag">Action interrogatoire</span>Le tiers qui hésite peut demander <b>par écrit</b> au bénéficiaire de confirmer, dans un <b>délai raisonnable</b> qu'il fixe, l'existence du pacte et s'il compte s'en prévaloir. L'écrit doit prévenir qu'à défaut de réponse, le bénéficiaire ne pourra plus demander nullité ni substitution. Ainsi, sans réponse dans les quinze jours fixés, l'acheteur peut signer sans risque d'annulation.</p>
     </div>
   </article>
+  <figure class="flow">
+    <figcaption>Pacte violé : que peut obtenir le bénéficiaire ?</figcaption>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Question 1</p><p class="fq">Le tiers acheteur connaissait-il l'<b>existence du pacte</b> ?</p></div>
+      <div class="fouts"><div class="fout nul"><span class="fchip">Si non</span><p>La vente tient. <b>Dommages-intérêts</b> contre le promettant seulement.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si oui</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Question 2</p><p class="fq">Connaissait-il aussi l'<b>intention</b> du bénéficiaire de s'en prévaloir ?</p></div>
+      <div class="fouts"><div class="fout nul"><span class="fchip">Si non</span><p>La vente tient. <b>Dommages-intérêts</b> contre le promettant seulement.</p></div><div class="fout exe"><span class="fchip">Si oui</span><p><b>Nullité</b> de la vente ou <b>substitution</b> (le bénéficiaire prend la place du tiers), plus des dommages-intérêts.</p></div></div>
+    </div>
+    <p class="fnote">Le tiers prudent pose la question par écrit (<b>action interrogatoire</b>) : sans réponse dans le délai, plus de nullité ni de substitution possible.</p>
+  </figure>
 </section>
 
 <!-- 4 -->
@@ -479,6 +539,24 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
       <p class="trap"><span class="tag">Piège</span>Le sous-traitant et le maître de l'ouvrage restent des tiers : pour une malfaçon, le client agit contre le sous-traitant en responsabilité <b>extracontractuelle</b> (Besse).</p>
     </div>
   </article>
+  <figure class="flow">
+    <figcaption>Sous-traitant impayé : peut-il se faire payer par le client final ?</figcaption>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 1</p><p class="fq">Le client final (maître de l'ouvrage) l'a-t-il <b>accepté</b> et a-t-il agréé ses conditions de paiement ?</p></div>
+      <div class="fouts"><div class="fout nul"><span class="fchip">Si non</span><p><b>Pas d'action directe</b>. En travaux du bâtiment : dommages-intérêts possibles contre le client qui le savait sur le chantier.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si oui</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 2</p><p class="fq">A-t-il <b>mis en demeure</b> l'entrepreneur principal, avec <b>copie</b> au client, il y a plus d'un mois ?</p></div>
+      <div class="fouts"><div class="fout nul"><span class="fchip">Si non</span><p>Pas encore : régulariser la mise en demeure et la copie.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si oui</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 3</p><p class="fq">Le client devait-il encore de l'argent à l'entrepreneur <b>quand il a reçu la copie</b> ?</p></div>
+      <div class="fouts"><div class="fout exe"><span class="fchip">Si oui</span><p><b>Paiement direct</b>, dans la limite de ce montant, même si l'entrepreneur est en procédure collective.</p></div><div class="fout nul"><span class="fchip">Si non</span><p>Rien à réclamer au client : agir contre l'entrepreneur principal.</p></div></div>
+    </div>
+    <p class="fnote">Pour une <b>malfaçon</b>, c'est l'inverse : le client agit contre le sous-traitant en responsabilité extracontractuelle (Besse).</p>
+  </figure>
   <div class="tw"><table>
     <caption>Les risques de l'entrepreneur principal</caption>
     <thead><tr><th>Manquement</th><th>Conséquence</th><th>Exemple</th></tr></thead>
@@ -600,6 +678,24 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
       <p class="trap"><span class="tag">Piège</span>Pas de question, pas de reproche : l'assureur ne peut invoquer que les réponses aux questions qu'il a posées (Ch. mixte, 7 février 2014).</p>
     </div>
   </article>
+  <figure class="flow">
+    <figcaption>Risque mal déclaré : que doit l'assureur ?</figcaption>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Question 1</p><p class="fq">L'information cachée répondait-elle à une <b>question posée</b> par l'assureur ?</p><p class="fsrc">Ou rendait caduque une réponse donnée à la souscription</p></div>
+      <div class="fouts"><div class="fout exe"><span class="fchip">Si non</span><p><b>Rien à reprocher</b> à l'assuré : l'assureur paie (Ch. mixte, 2014).</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si oui</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Question 2</p><p class="fq">L'assureur prouve-t-il la <b>mauvaise foi</b> de l'assuré ?</p></div>
+      <div class="fouts"><div class="fout nul"><span class="fchip">Si oui</span><p><b>Nullité</b> du contrat : aucune indemnité, l'assureur garde les primes.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si non</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Question 3</p><p class="fq">Le problème est-il découvert <b>avant</b> ou <b>après</b> le sinistre ?</p></div>
+      <div class="fouts"><div class="fout blue"><span class="fchip">Avant</span><p><b>Surprime</b> ou <b>résiliation</b>.</p></div><div class="fout blue"><span class="fchip">Après</span><p><b>Indemnité réduite</b> : prime payée ÷ prime due.</p></div></div>
+    </div>
+    <p class="fnote">La bonne foi est <b>présumée</b> : c'est à l'assureur de prouver la mauvaise foi.</p>
+  </figure>
   <div class="tw"><table>
     <caption>En cours de contrat</caption>
     <thead><tr><th>Événement</th><th>Règle</th><th>Exemple</th></tr></thead>

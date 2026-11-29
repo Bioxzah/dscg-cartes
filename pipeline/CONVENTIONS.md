@@ -150,6 +150,10 @@ Une notion présentée hors carte syllogisme (une tuile, un paragraphe) dit touj
 - dans le titre, son niveau : `<span class="core">Par cœur</span>` (règle à réciter et à appliquer) ou `<span class="core soft">À comprendre</span>` (cadre, vocabulaire, rarement seul dans un cas) ;
 - en dernière ligne : `<p class="use"><b>Sert quand</b>…</p>`, la situation de l'énoncé qui la déclenche et la question qu'elle tranche (« la chose est détruite avant la livraison : qui supporte la perte ? »).
 
+## Les schémas
+
+Un raisonnement en plusieurs étapes ou à plusieurs parties (quel vice ? quelle sanction ? qui peut agir contre qui ?) a son **schéma de décision**, juste après la carte qui pose la règle : `<figure class="flow">` avec des étapes (`fstep` : question, éventuels critères en `ffacts`), leurs issues (`fout` : `exe` vert, `nul` rouge, `blue` neutre, avec une pastille « Si oui » / « Si non ») et le passage à l'étape suivante (`fnext`), comme dans la fiche du chapitre 1 (« Le cocontractant n'exécute pas : quelle sanction ? »). Une relation entre trois parties peut être dessinée en SVG (chaîne de ventes du chapitre 2). Le schéma complète la carte, il ne la remplace pas.
+
 ## Les mémos
 
 Un mémo à lettres donne toujours une **phrase facile à retenir** dont les initiales reprennent les lettres dans l'ordre, et qui rappelle le contexte de la règle : « **G**ros **C**amion **A**vait déjà son défaut : **R**ends-le ou **R**éduis le prix » pour G C A R R (vices cachés).

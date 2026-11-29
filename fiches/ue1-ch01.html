@@ -175,6 +175,35 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
 }
 .tile ul{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:3px;font-size:15.5px}.tile ul li::marker{color:var(--h)}
 .tw td ul{list-style:disc;padding-left:1.1em;margin:4px 0 0;display:flex;flex-direction:column;gap:4px}.tw td ul li::marker{color:var(--h)}
+.flow{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.flow figcaption{font-family:var(--display);font-weight:600;font-size:19px;margin-bottom:14px}
+.frow,.fnext{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:44px}
+.frow{align-items:stretch}
+.fstep{border:2px solid var(--h);border-radius:10px;overflow:hidden;background:var(--surface)}
+.fn{background:var(--h);color:var(--surface);font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px}
+.fq{padding:10px 12px 4px;font-weight:700}
+.ffacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 12px 6px}
+.ffacts li{background:var(--hs);border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.3;text-align:center}
+.ffacts li b{display:block;font-size:19px;color:var(--h);font-family:var(--display)}
+.fsrc{padding:0 12px 10px;font-size:13.5px;color:var(--muted);font-style:italic}
+.fouts{display:flex;flex-direction:column;justify-content:center;gap:10px}
+.fout{position:relative;border-radius:10px;padding:10px 12px;display:flex;gap:10px;align-items:baseline;border:1.5px solid currentColor}
+.fout::before{content:"";position:absolute;right:100%;top:50%;width:44px;height:2px;margin-top:-1px;background:currentColor}
+.fout::after{content:"";position:absolute;right:100%;top:50%;margin-top:-6px;border-left:9px solid currentColor;border-block:6px solid transparent}
+.fout p{color:var(--ink);font-size:15.5px}
+.fout.nul{background:var(--nuls);color:var(--nul)} .fout.exe{background:var(--exes);color:var(--exe)} .fout.blue{background:var(--s2s);color:var(--s2)}
+.fchip{font-family:var(--mono);font-weight:500;font-size:12px;border:1.5px solid currentColor;border-radius:6px;padding:1px 6px;white-space:nowrap;background:var(--surface)}
+.fnext>div{display:flex;flex-direction:column;align-items:center;padding-top:14px;color:var(--h);background:linear-gradient(currentColor,currentColor) center top/2px calc(100% - 8px) no-repeat}
+.fnext>div::after{content:"";margin-top:6px;border-top:9px solid currentColor;border-inline:6px solid transparent}
+.fnote{margin-top:16px;background:var(--wash);border-radius:10px;padding:10px 12px;font-size:15px}
+@media (max-width:640px){
+  .frow,.fnext{grid-template-columns:1fr}
+  .fouts{margin-top:20px}
+  .fout::before,.fout::after{display:none}
+  .fout:first-child::before{display:block;right:auto;left:31px;top:auto;bottom:100%;width:2px;height:20px;margin:0 0 1px}
+  .fout:first-child::after{display:block;right:auto;left:26px;top:auto;bottom:100%;margin:0;border:0;border-top:9px solid currentColor;border-inline:6px solid transparent}
+}
+@media print{.flow{break-inside:avoid}}
 .tile .use{margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted)}.tile .use b{color:var(--h);font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-right:6px}.core.soft{color:var(--muted);border-color:var(--line)}
 </style>
 
@@ -287,6 +316,24 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
       <div class="zone hideable"><h4><b>Conclusion</b> la solution</h4><div class="zbody"><p>Contrat formé ou non, <b>à telle date</b>.</p><p>S'il ne l'est pas, vérifie si des <span class="chip di">Dommages-intérêts</span> sont dus.</p></div></div>
     </div>
   </article>
+  <figure class="flow">
+    <figcaption>Un contrat est-il formé ?</figcaption>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 1</p><p class="fq">Le premier message est-il une <b>offre</b> ?</p><ul class="ffacts"><li>Éléments <b>essentiels</b></li><li>Volonté d'être <b>lié</b></li></ul></div>
+      <div class="fouts"><div class="fout nul"><span class="fchip">Si non</span><p><b>Invitation à négocier</b> : l'accepter ne forme pas le contrat.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si oui</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 2</p><p class="fq">L'offre tenait-elle encore quand l'acceptation est arrivée ?</p><p class="fsrc">Pas rétractée, pas caduque, délai non expiré</p></div>
+      <div class="fouts"><div class="fout nul"><span class="fchip">Si non</span><p><b>Pas de contrat</b>. Retrait pendant le délai fixé : dommages-intérêts, sans le gain attendu du contrat.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si oui</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 3</p><p class="fq">La réponse accepte-t-elle l'offre <b>telle quelle</b> ?</p></div>
+      <div class="fouts"><div class="fout nul"><span class="fchip">Si non</span><p><b>Contre-proposition</b> : c'est une nouvelle offre.</p></div><div class="fout exe"><span class="fchip">Si oui</span><p><b>Contrat formé</b>, quand l'acceptation parvient à l'offrant.</p></div></div>
+    </div>
+    <p class="fnote">Reconstitue toujours la <b>chronologie</b> des messages avant de répondre.</p>
+  </figure>
   <div class="tw"><table>
     <caption>Les règles à réciter</caption>
     <thead><tr><th>Notion</th><th>Règle</th><th>Exemple</th></tr></thead>
@@ -318,6 +365,24 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
     </div>
     <div class="foot"><p class="memo"><span class="tag">Mémo</span><b>E D V</b> : je me trompe (<b>E</b>rreur), on me trompe (<b>D</b>ol), on me force (<b>V</b>iolence). « <b>E</b>ncore <b>D</b>es <b>V</b>ices ! », les trois vices du consentement.</p></div>
   </article>
+  <figure class="flow">
+    <figcaption>Quel vice du consentement ?</figcaption>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Question 1</p><p class="fq">La victime s'est-elle trompée <b>seule</b> ?</p></div>
+      <div class="fouts"><div class="fout blue"><span class="fchip">Si oui</span><p><b>Erreur</b> : sur une qualité essentielle, excusable. Jamais sur la seule valeur.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si non</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Question 2</p><p class="fq">L'autre partie l'a-t-elle <b>trompée volontairement</b> ?</p><p class="fsrc">Mensonge, manœuvre, silence intentionnel</p></div>
+      <div class="fouts"><div class="fout blue"><span class="fchip">Si oui</span><p><b>Dol</b> : prouver l'intention. Même sur la valeur. Nullité et dommages-intérêts.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si non</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Question 3</p><p class="fq">L'a-t-on <b>contrainte</b> ?</p><p class="fsrc">Menace, ou abus d'un état de dépendance</p></div>
+      <div class="fouts"><div class="fout blue"><span class="fchip">Si oui</span><p><b>Violence</b> : nullité et dommages-intérêts.</p></div><div class="fout exe"><span class="fchip">Si non</span><p><b>Pas de vice</b> : le contrat tient. Un simple déséquilibre ne suffit pas.</p></div></div>
+    </div>
+    <p class="fnote">Dans tous les cas, le vice doit être <b>déterminant</b>, et l'action en nullité relative se prescrit par <b>5 ans</b>.</p>
+  </figure>
 
   <div class="tw"><table>
     <caption>Les trois vices, côte à côte</caption>
@@ -453,6 +518,19 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
       <div class="zone hideable"><h4><b>Conclusion</b> le conseil</h4><div class="zbody"><p>Pars de <b>ce que veut le client</b>, puis propose la sanction adaptée.</p></div></div>
     </div>
   </article>
+  <figure class="flow">
+    <figcaption>Le cocontractant n'exécute pas : quelle sanction ?</figcaption>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 1</p><p class="fq">L'inexécution vient-elle d'une <b>force majeure</b> ?</p><ul class="ffacts"><li><b>Incontrôlable</b></li><li><b>Imprévisible</b></li><li><b>Inévitable</b></li></ul></div>
+      <div class="fouts"><div class="fout nul"><span class="fchip">Si oui</span><p><b>Pas de dommages-intérêts</b>. Empêchement temporaire : exécution suspendue. Définitif : contrat résolu de plein droit.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si non</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 2</p><p class="fq">Le client veut-il <b>garder</b> le contrat ?</p></div>
+      <div class="fouts"><div class="fout exe"><span class="fchip">Si oui</span><p><b>Exécution forcée</b> ou remplacement aux frais du débiteur, <b>réduction du prix</b>, ou <b>exception d'inexécution</b> pour faire pression.</p></div><div class="fout blue"><span class="fchip">Si non</span><p><b>Résolution</b>, si l'inexécution est suffisamment grave : clause résolutoire, notification ou juge.</p></div></div>
+    </div>
+    <p class="fnote">Dans tous les cas, des <b>dommages-intérêts</b> s'ajoutent si les trois conditions sont réunies (inexécution, préjudice, lien), après mise en demeure.</p>
+  </figure>
   <div class="tw"><table>
     <caption>Que veut le client ? Fil rouge : un menuisier doit poser une cuisine</caption>
     <thead><tr><th>Le client veut…</th><th>Sanction</th><th>Conditions</th><th>Dans le fil rouge</th></tr></thead>
