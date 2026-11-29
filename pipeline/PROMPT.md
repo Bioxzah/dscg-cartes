@@ -5,6 +5,7 @@ Tu travailles seul, sans interlocuteur : ne pose aucune question.
    **Avant de rédiger les cartes, analyse l'existant** : `existant/` contient tous les paquets déjà dans l'app (une notion d'un autre chapitre n'a pas de seconde carte) et `existant/archive/` les cartes que l'utilisateur a retirées exprès (elles ne reviennent pas). Arrête ensuite une stratégie resserrée, dans les volumes de `CONVENTIONS.md`, et résume-la dans `rapport.md`, jamais dans la fiche.
    - Le cours principal est `{MAIN}`.
    - Les autres fichiers sont des documents du professeur (définitions, jurisprudence, exercices). Sers-t'en pour vérifier et compléter, mais ne reprends jamais l'énoncé d'un exercice.
+   - Attention : un document de réponses sans « correction » ni « corrigé » dans son nom est un travail de l'utilisateur, qui peut contenir des erreurs. Ne t'en sers jamais comme source (voir « Les sources fiables » dans `CONVENTIONS.md`).
 3. Vérifie le droit sur des sources fiables (Légifrance d'abord) : le cours peut contenir des erreurs.
 4. Identifiants : paquet `{DECK}`, cartes `{DECK}-001`, `-002`, etc. Paquets déjà dans l'app (à ne pas réutiliser) : {KNOWN}.
 5. Contrôle les cartes avec `{CHECK} cartes.json {DECK}` et corrige jusqu'à ce qu'il n'y ait plus d'erreur.

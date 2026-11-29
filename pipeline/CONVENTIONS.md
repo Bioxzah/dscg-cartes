@@ -154,6 +154,10 @@ Une notion présentée hors carte syllogisme (une tuile, un paragraphe) dit touj
 
 Un mémo à lettres donne toujours une **phrase facile à retenir** dont les initiales reprennent les lettres dans l'ordre, et qui rappelle le contexte de la règle : « **G**ros **C**amion **A**vait déjà son défaut : **R**ends-le ou **R**éduis le prix » pour G C A R R (vices cachés).
 
+## Les sources fiables
+
+Seuls font foi les documents du professeur : le cours, ses fiches (définitions, jurisprudence, articles), les énoncés d'exercices et les **corrections** (« Correction », « Corrigé » dans le nom). Un document de réponses dont le nom ne contient ni « correction » ni « corrigé » est un travail personnel de l'utilisateur, qui peut contenir des erreurs : ne t'en sers jamais comme source d'une règle ou d'une solution, au mieux pour repérer ce qu'il a mal compris.
+
 ## Les conseils d'examen du professeur
 
 Repère dans tous les documents du professeur ce qu'il signale pour l'examen : « Conseil pour l'épreuve », « À l'examen », « Attention », « À retenir », « Priorité pour l'examen », « Réflexes ». Chacun doit se retrouver dans la fiche, à l'endroit de la notion concernée : dans la carte ou le tableau s'il complète la règle, sinon dans une note `<p class="memo"><span class="tag">À l'examen</span>…</p>`. Pas de section à part qui les regroupe.
