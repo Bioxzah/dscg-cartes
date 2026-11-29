@@ -113,7 +113,7 @@ tile: Confirmation directe
 Il peut interroger directement les tiers : clients, fournisseurs, banques (circularisation).
 tile: Droit aux honoraires
 Il est rémunéré par l'entité, sans que ses honoraires dépendent du résultat de sa mission.
-memo: Les moyens d'action du CAC : **I C H**, comme Information, Confirmation, Honoraires.
+memo: Les moyens d'action du CAC : **I C H**, comme **I**nformation, **C**onfirmation, **H**onoraires. « **I**l **C**ontrôle **H**onnêtement. »
 fil: Le CAC de VERDIER écrit directement à la banque pour confirmer le solde des comptes et des emprunts. VERDIER ne peut pas s'y opposer.
 trap[Hors sujet ici]: Procédure d'alerte, révélation des faits délictueux et conventions réglementées : vus en UE 1. Contrôle interne et gestion des risques : vus en UE 3.
 

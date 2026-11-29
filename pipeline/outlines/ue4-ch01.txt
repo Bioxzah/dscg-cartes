@@ -28,7 +28,7 @@
 2: Est-elle compréhensible, pertinente, fiable, comparable ?
 3: L'UE peut **adopter ou rejeter** une norme, en tout ou en partie, mais **jamais la modifier**.
 3: D'où la mention : « normes IFRS telles qu'adoptées par l'UE ».
-memo: **E A C** : l'EFRAG conseille, l'ARC vote, la Commission adopte.
+memo: **E A C** : l'**E**FRAG conseille, l'**A**RC vote, la **C**ommission adopte. « L'**E**xpert conseille, l'**A**ssemblée des États vote, le **C**hef adopte. »
 -- card | Qui doit appliquer les IFRS ? | Quel référentiel pour quels comptes ? | *
 1: Depuis 2005, les sociétés **cotées sur un marché réglementé** de l'UE établissent leurs **comptes consolidés** en IFRS.
 1: Les comptes individuels des sociétés françaises restent au **PCG**.
