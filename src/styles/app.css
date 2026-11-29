@@ -959,3 +959,11 @@ label.kv { cursor: pointer; }
 .rows.panel { overflow: hidden; }
 .rows.panel > li:first-child > .row { border-top: 0; }
 .ue-head.plain h2 { margin-top: 8px; }
+
+/* Chapter and theme tests */
+.theme-hero-go + .theme-hero-go { margin-top: 8px; }
+.hero-detail { font-weight: 400; opacity: .85; }
+.test-score { padding: 16px; }
+.test-score p { margin: 10px 0 0; }
+.test-bar { height: 10px; border-radius: var(--radius-pill); background: var(--wash); overflow: hidden; }
+.test-bar span { display: block; height: 100%; background: linear-gradient(90deg, var(--bleu), var(--violet)); }

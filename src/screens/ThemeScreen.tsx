@@ -6,6 +6,7 @@ import { useAppData } from '../data/AppData.tsx';
 import { countMastery } from '../scheduler/stats.ts';
 import { themeStyle } from '../components/themeStyle.ts';
 import { NotFound } from './NotFound.tsx';
+import { TestEntry } from '../components/TestEntry.tsx';
 
 export function ThemeScreen() {
   const { deckId = '', themeId = '' } = useParams();
@@ -27,8 +28,9 @@ export function ThemeScreen() {
         <Link className="theme-hero-go" to={`/session/libre/${deck.id}/${theme.id}`}>
           Session libre sur ce thème <span aria-hidden="true">→</span>
         </Link>
+        <TestEntry deckId={deck.id} themeId={theme.id} cardIds={cards.map((c) => c.id)} what="thème" variant="hero" />
       </header>
-      <p className="muted small hint">20 cartes au plus : celles que tu risques le plus d’avoir oubliées, puis des nouvelles. Ne compte pas dans tes limites du jour.</p>
+      <p className="muted small hint">Session libre : 20 cartes au plus, celles que tu risques le plus d’avoir oubliées, puis des nouvelles. Le test passe toutes les cartes du thème, une fois chacune. Aucun des deux ne compte dans tes limites du jour.</p>
       <input
         className="search"
         type="search"

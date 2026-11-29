@@ -8,7 +8,7 @@ import { FicheScreen } from './screens/FicheScreen.tsx';
 import { FichesScreen } from './screens/FichesScreen.tsx';
 import { NotFound } from './screens/NotFound.tsx';
 import { QuizRoute } from './screens/QuizScreen.tsx';
-import { DailySessionScreen, FreeSessionScreen } from './screens/SessionScreen.tsx';
+import { DailySessionScreen, FreeSessionScreen, TestRoute } from './screens/SessionScreen.tsx';
 import { SettingsScreen } from './screens/SettingsScreen.tsx';
 import { ThemeScreen } from './screens/ThemeScreen.tsx';
 import { TodayScreen } from './screens/TodayScreen.tsx';
@@ -34,6 +34,8 @@ const router = createHashRouter([
   // Sessions are full screen: no tab bar.
   { path: '/session', element: <DailySessionScreen /> },
   { path: '/session/libre/:deckId/:themeId', element: <FreeSessionScreen /> },
+  { path: '/test/:deckId', element: <TestRoute /> },
+  { path: '/test/:deckId/:themeId', element: <TestRoute /> },
   // A fiche is read full screen too.
   { path: '/fiches/:deckId', element: <FicheScreen /> },
   { path: '/quiz/:deckId', element: <QuizRoute /> },

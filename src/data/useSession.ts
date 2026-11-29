@@ -11,7 +11,11 @@ import { addReview, cancelReview } from './repo.ts';
 /** Time spent on a card is capped, so a card left open while away does not inflate the stats. */
 const MAX_CARD_MS = 5 * 60_000;
 
-export type SessionMode = { kind: 'daily' } | { kind: 'libre'; deckId: string; themeId: string };
+export type SessionMode =
+  | { kind: 'daily' }
+  | { kind: 'libre'; deckId: string; themeId: string }
+  /** A chapter or theme test: the given cards in this order, each asked once. */
+  | { kind: 'test'; deckId: string; themeId?: string; queue: readonly string[] };
 
 interface Step {
   session: Session;
@@ -33,6 +37,10 @@ export function planFor(data: AppData, mode: SessionMode, now: Date): Plan {
       seed: studyDayKey(now, data.settings.dayStartHour),
       newUe: newCardsUe(data.cards, data.memory, data.log, data.settings, now),
     });
+  }
+  if (mode.kind === 'test') {
+    const nNew = mode.queue.filter((id) => !data.memory.has(id)).length;
+    return { queue: [...mode.queue], pending: [], counts: { learning: 0, due: mode.queue.length - nNew, new: nNew }, newUe: null };
   }
   const cards = data.cards.filter((c) => c.deckId === mode.deckId && c.themeId === mode.themeId);
   return buildFreePlan({
@@ -85,11 +93,13 @@ export function useSession(data: AppData, mode: SessionMode) {
         const before = cardState(cardId, now);
         const next = applyGrade(data.scheduler, before, grade, now);
         const durationMs = Math.min(now.getTime() - shownAt, MAX_CARD_MS);
-        const review = await addReview({ cardId, grade, at: now, durationMs, libre: mode.kind === 'libre' });
+        const review = await addReview({ cardId, grade, at: now, durationMs, libre: mode.kind !== 'daily' });
         local.current.set(cardId, next);
         history.current.push({ session, reviewId: review.id, cardId, before });
         const dayEnd = studyDayBounds(now, data.settings.dayStartHour).end;
-        setSession(answer(session, { cardId, grade, durationMs }, requeueTime(next.state, next.dueAt, dayEnd), now));
+        // In a test, each card is asked once: a missed card comes back in the following days, not now.
+        const requeueAt = mode.kind === 'test' ? null : requeueTime(next.state, next.dueAt, dayEnd);
+        setSession(answer(session, { cardId, grade, durationMs }, requeueAt, now));
         setShownAt(Date.now());
       } finally {
         busy.current = false;

@@ -9,6 +9,7 @@ import { themeStyle } from '../components/themeStyle.ts';
 import { useAppData } from '../data/AppData.tsx';
 import { QUIZ_MIN, QUIZ_SIZE, quizCards } from '../scheduler/quiz.ts';
 import { countMastery } from '../scheduler/stats.ts';
+import { TestEntry } from '../components/TestEntry.tsx';
 
 const plural = (n: number) => `${n} carte${n > 1 ? 's' : ''}`;
 const toggle = (list: string[], key: string) => (list.includes(key) ? list.filter((k) => k !== key) : [...list, key]);
@@ -75,6 +76,7 @@ export function DecksScreen() {
                     );
                   })}
                 </ul>
+                <TestEntry deckId={ch.deck.id} cardIds={ch.themes.flatMap((t) => t.cards.map((c) => c.id))} what="chapitre" />
                 {quizCount >= QUIZ_MIN && (
                   <Link className="row quiz-row" to={`/quiz/${ch.deck.id}`}>
                     <span className="quiz-icon" aria-hidden="true">?</span>

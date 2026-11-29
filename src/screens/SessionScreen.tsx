@@ -1,12 +1,15 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
+import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { CardView } from '../components/CardView.tsx';
 import { useAppData } from '../data/AppData.tsx';
 import { useSync } from '../sync/SyncProvider.tsx';
 import { useSession, type SessionMode } from '../data/useSession.ts';
 import { formatDuration, formatInterval } from '../scheduler/format.ts';
 import { choiceOrder } from '../scheduler/quiz.ts';
-import { recap, remaining } from '../scheduler/session.ts';
+import { recap, remaining, type Session } from '../scheduler/session.ts';
+import { newTest, resumable, testScore, withAnswers, type ChapterTest } from '../scheduler/chapterTest.ts';
+import { clearTest, loadTest, saveTest } from '../data/testStore.ts';
+import { chapterLabel } from '../cards/catalog.ts';
 import type { Grade } from '../scheduler/types.ts';
 
 const BUTTONS: { grade: Grade; label: string; key: string; tone: string }[] = [
@@ -26,7 +29,30 @@ export function FreeSessionScreen() {
   return <SessionScreen mode={{ kind: 'libre', deckId, themeId }} />;
 }
 
-function SessionScreen({ mode }: { mode: SessionMode }) {
+/** A new screen each time the route is entered, so "Refaire les ratées" starts a fresh test. */
+export function TestRoute() {
+  const location = useLocation();
+  return <TestSessionScreen key={location.key} />;
+}
+
+/** "Tester tout le chapitre / le thème": resumes the stored test, or starts a new one, shuffled. */
+function TestSessionScreen() {
+  const { deckId = '', themeId } = useParams();
+  const { catalog } = useAppData();
+  const ids = useMemo(() => {
+    const chapter = catalog.tree.flatMap((ue) => ue.chapters).find((ch) => ch.deck.id === deckId);
+    const themes = chapter?.themes.filter((t) => !themeId || t.theme.id === themeId) ?? [];
+    return themes.flatMap((t) => t.cards.map((c) => c.id));
+  }, [catalog, deckId, themeId]);
+  const [base] = useState<ChapterTest>(() => resumable(loadTest(deckId, themeId), ids) ?? newTest(ids, Math.random));
+  if (base.ids.length === 0) return <Link className="back" to="/paquets">‹ Paquets</Link>;
+  const queue = base.ids.filter((id) => !base.answers.some((a) => a.cardId === id));
+  return <SessionScreen mode={{ kind: 'test', deckId, themeId, queue }} test={base} />;
+}
+
+const asTestAnswers = (session: Session) => session.answers.map((a) => ({ cardId: a.cardId, ok: a.grade !== 1 }));
+
+function SessionScreen({ mode, test }: { mode: SessionMode; test?: ChapterTest }) {
   const data = useAppData();
   const navigate = useNavigate();
   const { session, rate, undo, preview, canUndo } = useSession(data, mode);
@@ -49,7 +75,17 @@ function SessionScreen({ mode }: { mode: SessionMode }) {
   const cardId = session.current;
   const card = cardId ? data.catalog.cardsById.get(cardId) : undefined;
   const place = cardId ? data.catalog.placeOf.get(cardId) : undefined;
-  const exit = mode.kind === 'daily' ? '/' : `/paquets/${mode.deckId}/${mode.themeId}`;
+  const exit =
+    mode.kind === 'daily' ? '/' : mode.kind === 'test' && !mode.themeId ? '/paquets' : `/paquets/${mode.deckId}/${mode.themeId}`;
+
+  // A test keeps its progress on this device after every answer or undo, to be resumed later.
+  const testNow = test ? withAnswers(test, asTestAnswers(session)) : null;
+  const testDeck = mode.kind === 'test' ? mode.deckId : '';
+  const testTheme = mode.kind === 'test' ? mode.themeId : undefined;
+  useEffect(() => {
+    if (testNow) saveTest(testDeck, testTheme, testNow);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [session]);
 
   // Reset the case-study inputs and the qcm choice whenever the card on screen changes.
   useEffect(() => {
@@ -100,6 +136,7 @@ function SessionScreen({ mode }: { mode: SessionMode }) {
     return () => window.removeEventListener('keydown', onKey);
   });
 
+  if (!cardId && testNow && mode.kind === 'test') return <TestRecap test={testNow} deckId={mode.deckId} themeId={mode.themeId} exit={exit} />;
   if (!cardId) return <Recap session={session} exit={exit} empty={session.answers.length === 0} />;
   if (!card || !place) return null;
 
@@ -112,7 +149,11 @@ function SessionScreen({ mode }: { mode: SessionMode }) {
     <div className="session">
       <header className="session-top">
         <Link className="icon-btn" to={exit} aria-label="Quitter la session">✕</Link>
-        <span className="label">{remaining(session)} restante{remaining(session) > 1 ? 's' : ''}</span>
+        <span className="label">
+          {testNow
+            ? `${Math.min(testNow.answers.length + 1, testNow.ids.length)} / ${testNow.ids.length}`
+            : `${remaining(session)} restante${remaining(session) > 1 ? 's' : ''}`}
+        </span>
         <button className="icon-btn" onClick={onUndo} disabled={!canUndo} aria-label="Annuler la dernière note (Z)">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <path d="M9 14 4 9l5-5" />
@@ -218,6 +259,69 @@ function Recap({ session, exit, empty }: { session: Parameters<typeof recap>[0];
       <Link className="primary block" to={exit}>
         {exit === '/' ? 'Retour à l’accueil' : 'Retour au thème'}
       </Link>
+    </main>
+  );
+}
+
+/** End of a test: the score on the whole chapter or theme, the missed cards, and what to do next. */
+function TestRecap({ test, deckId, themeId, exit }: { test: ChapterTest; deckId: string; themeId?: string; exit: string }) {
+  const { catalog } = useAppData();
+  const navigate = useNavigate();
+  const { right, total, mistakes } = testScore(test);
+  const pct = total ? Math.round((right / total) * 100) : 0;
+  const chapter = catalog.tree.flatMap((ue) => ue.chapters).find((ch) => ch.deck.id === deckId);
+  const theme = themeId ? chapter?.themes.find((t) => t.theme.id === themeId)?.theme : undefined;
+  const path = `/test/${deckId}${themeId ? `/${themeId}` : ''}`;
+  const restart = (ids: readonly string[]) => {
+    saveTest(deckId, themeId, newTest(ids, Math.random));
+    navigate(path);
+  };
+  return (
+    <main className="screen">
+      <header className="page-head">
+        <p className="page-eyebrow">
+          Test terminé · {chapter ? chapterLabel(chapter.deck.chapitre) : ''}{theme ? ` · ${theme.titre}` : ''}
+        </p>
+        <h1 className="page-title">{right} / {total}</h1>
+      </header>
+      <div className="panel test-score">
+        <div className="test-bar" aria-hidden="true"><span style={{ width: `${pct}%` }} /></div>
+        <p>
+          <b>{pct} %</b> de bonnes réponses.{' '}
+          {mistakes.length === 0
+            ? 'Aucune ratée : bravo.'
+            : `Les ${mistakes.length} ratée${mistakes.length > 1 ? 's' : ''} reviendront dans tes prochaines révisions.`}
+        </p>
+      </div>
+      {mistakes.length > 0 && (
+        <>
+          <button type="button" className="primary block" onClick={() => restart(mistakes)}>
+            Refaire les {mistakes.length} ratée{mistakes.length > 1 ? 's' : ''}
+          </button>
+          <h2 className="section-title">À retravailler</h2>
+          <ul className="rows panel">
+            {mistakes.map((id) => (
+              <li key={id}>
+                <Link className="row card-row" to={`/carte/${encodeURIComponent(id)}`}>
+                  <span className="row-main"><span className="card-row-q">{catalog.cardsById.get(id)?.question}</span></span>
+                  <span className="chevron" aria-hidden="true">›</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+      <button
+        type="button"
+        className="secondary block"
+        onClick={() => {
+          clearTest(deckId, themeId);
+          navigate(path);
+        }}
+      >
+        Refaire tout le test
+      </button>
+      <Link className="secondary block" to={exit}>Terminer</Link>
     </main>
   );
 }
