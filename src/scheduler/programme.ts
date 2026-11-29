@@ -40,7 +40,7 @@ export function programmeStatus(programme: Programme, decks: ReadonlyMap<string,
   const total = parts.reduce((n, p) => n + p.heures, 0) || 1;
   return {
     ue: programme.ue,
-    heures: programme.heures,
+    heures: parts.reduce((n, p) => n + p.heures, 0),
     covered: parts.reduce((n, p) => n + p.heures * p.covered, 0) / total,
     mastered: parts.reduce((n, p) => n + p.heures * p.mastered, 0) / total,
     parts,

@@ -78,7 +78,7 @@ function ProgrammePanel({ data }: { data: AppData }) {
               <span className="prog-bar-mastered" style={{ width: `${st.mastered * 100}%` }} />
             </div>
             <details className="prog-details">
-              <summary>Le programme, partie par partie ({st.heures} h)</summary>
+              <summary>Le programme, partie par partie ({st.heures} h, prérequis compris)</summary>
               <ul>
                 {st.parts.map((p) => (
                   <li key={p.code} className={p.covered === 0 ? 'todo' : undefined}>
@@ -94,7 +94,7 @@ function ProgrammePanel({ data }: { data: AppData }) {
         );
       })}
       <p className="muted small hint">
-        Chaque partie pèse ses heures dans le programme officiel 2027. La part couverte par chaque chapitre est une estimation ; les prérequis du DCG (droit commun des contrats, bases de la comptabilité) n'entrent pas dans le calcul.
+        Chaque partie pèse ses heures dans le programme officiel 2027. Les prérequis du DCG, sur lesquels tu peux être interrogé, comptent comme une partie de 20 h (estimation). La part couverte par chaque chapitre est aussi une estimation.
       </p>
     </section>
   );
