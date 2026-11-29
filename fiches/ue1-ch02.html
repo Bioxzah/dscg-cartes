@@ -207,6 +207,7 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
   .fout:first-child::after{display:block;right:auto;left:26px;top:auto;bottom:100%;margin:0;border:0;border-top:9px solid currentColor;border-inline:6px solid transparent}
 }
 @media print{.flow{break-inside:avoid}}
+.foot-list{list-style:disc;padding-left:1.2em;margin-top:6px;display:flex;flex-direction:column;gap:4px}.foot-list li::marker{color:var(--h)}
 .tile .use{margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted)}.tile .use b{color:var(--h);font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-right:6px}.core.soft{color:var(--muted);border-color:var(--line)}
 </style>
 
@@ -452,7 +453,7 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
   </table></div>
   <div class="card"><div class="foot">
     <p class="trap"><span class="tag">Piège</span>Si le défaut rend la chose impropre à son usage, seule la garantie des vices cachés est ouverte : pas d'option pour la non-conformité, plus favorable en délai.</p>
-    <p class="ex"><span class="tag">Éviction</span>Le vendeur garantit toujours son <b>fait personnel</b>, aucune clause ne peut l'en dispenser. Ex. : celui qui vend son fonds de commerce ne peut pas rouvrir en face. Il garantit aussi les droits qu'un tiers fait valoir sur la chose, s'ils existaient avant la vente.</p>
+    <div class="ex"><span class="tag">Éviction</span>Le vendeur doit laisser l'acheteur profiter tranquillement de la chose. Deux cas :<ul class="foot-list"><li><b>Le trouble vient du vendeur lui-même</b> : il en répond toujours, aucune clause ne peut l'en dispenser. Ex. : celui qui vend son fonds de commerce ne peut pas rouvrir le même commerce en face pour reprendre ses clients.</li><li><b>Le trouble vient d'un tiers</b> qui revendique un droit sur la chose : le vendeur en répond si ce droit <b>existait avant la vente</b>. Ex. : la voiture vendue avait été volée, son vrai propriétaire la réclame.</li></ul></div>
     <p class="memo"><span class="tag">Réflexe</span>L'acheteur est-il troublé <b>en droit</b> (éviction), ou la chose est-elle <b>défectueuse</b> (vice) ou <b>différente</b> (non-conformité) ? Acheteur consommateur : pense aussi à la garantie légale de conformité (section 7).</p>
   </div></div>
   <article class="card">
