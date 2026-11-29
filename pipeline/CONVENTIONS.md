@@ -49,7 +49,7 @@ Si une règle reste incertaine après recherche, ne l'invente pas : écris-la pr
 
 ### Structure (dans cet ordre)
 
-1. **En-tête :** UE et chapitre, titre, une phrase d'usage, légende des pastilles de sanction.
+1. **En-tête :** UE et chapitre, titre, éventuellement une phrase qui dit ce que couvre le chapitre (jamais de consigne de méthode ni de mode d'emploi de la fiche), légende des pastilles de sanction.
 2. **Parcours :** 3 à 5 questions qui situent un problème dans le chapitre, chacune renvoyant à sa section. Au chapitre 1 : « Le contrat est-il formé ? valable ? bien exécuté ? supportable ? ». Adapte-les à la logique du chapitre.
 3. **Sections numérotées** dans l'ordre logique du chapitre, une couleur de thème chacune.
 4. **Arrêts à connaître :** nom ou juridiction, date, règle en une ligne.
