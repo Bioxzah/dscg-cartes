@@ -173,6 +173,7 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
   .stage>h2{break-after:avoid}
   body.test .hideable>.zbody,body.test td *{visibility:visible!important}
 }
+.tile .use{margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted)}.tile .use b{color:var(--h);font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-right:6px}.core.soft{color:var(--muted);border-color:var(--line)}
 </style>
 
 <div class="wrap">
@@ -266,9 +267,9 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
 <section class="stage t3" id="apres">
   <h2><span class="n">3</span>Après la commande : livraison, rétractation, résiliation</h2>
   <div class="tiles">
-    <div class="tile"><h3>Livraison</h3><p>Sans date convenue : au plus tard <b>30 jours</b> après le contrat. Retard : le consommateur fixe un délai supplémentaire raisonnable, puis <span class="chip nul">Résolution</span> par écrit. Remboursement sous 14 jours.</p><p class="eg"><b>Ex.</b> Canapé promis « sous 3 semaines », toujours absent après mise en demeure : le client résout la vente.</p></div>
-    <div class="tile"><h3>Conservation</h3><p>Contrat en ligne d'au moins <b>120 €</b> : le professionnel le conserve <b>10 ans</b> et le donne au client sur demande. C'est une obligation de preuve, pas une condition de validité.</p><p class="eg"><b>Ex.</b> Une cuisine à 9 000 € livrée dans 2 mois : conservation jusqu'à la livraison, puis 10 ans.</p></div>
-    <div class="tile"><h3>Résiliation en ligne</h3><p>Un abonnement souscrit en ligne se résilie par une <b>fonctionnalité gratuite</b> « résilier votre contrat », facile d'accès. Le professionnel confirme la date de fin. Sinon : <span class="chip di">Amende administrative</span></p><p class="eg"><b>Ex.</b> Une salle de sport en ligne impose un courrier recommandé pour résilier : interdit.</p></div>
+    <div class="tile"><h3>Livraison<span class="core">Par cœur</span></h3><p>Sans date convenue : au plus tard <b>30 jours</b> après le contrat. Retard : le consommateur fixe un délai supplémentaire raisonnable, puis <span class="chip nul">Résolution</span> par écrit. Remboursement sous 14 jours.</p><p class="eg"><b>Ex.</b> Canapé promis « sous 3 semaines », toujours absent après mise en demeure : le client résout la vente.</p><p class="use"><b>Sert quand</b>la commande en ligne n'arrive pas : délai, mise en demeure, résolution.</p></div>
+    <div class="tile"><h3>Conservation<span class="core soft">À comprendre</span></h3><p>Contrat en ligne d'au moins <b>120 €</b> : le professionnel le conserve <b>10 ans</b> et le donne au client sur demande. C'est une obligation de preuve, pas une condition de validité.</p><p class="eg"><b>Ex.</b> Une cuisine à 9 000 € livrée dans 2 mois : conservation jusqu'à la livraison, puis 10 ans.</p><p class="use"><b>Sert quand</b>le client réclame la copie de son contrat en ligne de 120 € ou plus.</p></div>
+    <div class="tile"><h3>Résiliation en ligne<span class="core">Par cœur</span></h3><p>Un abonnement souscrit en ligne se résilie par une <b>fonctionnalité gratuite</b> « résilier votre contrat », facile d'accès. Le professionnel confirme la date de fin. Sinon : <span class="chip di">Amende administrative</span></p><p class="eg"><b>Ex.</b> Une salle de sport en ligne impose un courrier recommandé pour résilier : interdit.</p><p class="use"><b>Sert quand</b>le site impose un courrier ou un appel pour résilier un abonnement.</p></div>
   </div>
 
   <article class="card">
@@ -416,9 +417,9 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
 <section class="stage t0" id="regulation">
   <h2><span class="n">6</span>Régulation du numérique</h2>
   <div class="tiles">
-    <div class="tile"><h3>DSA</h3><p>Règlement européen sur les services numériques, applicable depuis le <b>17 février 2024</b>. Fixe la responsabilité des hébergeurs, le signalement des contenus, la transparence et des obligations renforcées pour les très grandes plateformes.</p><p class="eg"><b>Ex.</b> Une place de marché doit offrir un outil simple pour signaler une annonce illicite.</p></div>
-    <div class="tile"><h3>Loi SREN (21 mai 2024)</h3><p>Suspension des comptes du cyberharceleur jusqu'à <b>6 mois</b>. Blocage des sites pornographiques sans vérification d'âge. Hébergeur qui ne retire pas en <b>24 h</b> un contenu pédopornographique signalé : 1 an et 250 000 €. Filtre anti-arnaque.</p></div>
-    <div class="tile"><h3>ARCOM</h3><p>Autorité née en 2022 (CSA + Hadopi). Elle coordonne l'application du DSA en France, avec des pouvoirs renforcés par la loi SREN.</p></div>
+    <div class="tile"><h3>DSA<span class="core soft">À comprendre</span></h3><p>Règlement européen sur les services numériques, applicable depuis le <b>17 février 2024</b>. Fixe la responsabilité des hébergeurs, le signalement des contenus, la transparence et des obligations renforcées pour les très grandes plateformes.</p><p class="eg"><b>Ex.</b> Une place de marché doit offrir un outil simple pour signaler une annonce illicite.</p><p class="use"><b>Sert quand</b>le dossier concerne une grande plateforme ou une activité transfrontière.</p></div>
+    <div class="tile"><h3>Loi SREN (21 mai 2024)<span class="core soft">À comprendre</span></h3><p>Suspension des comptes du cyberharceleur jusqu'à <b>6 mois</b>. Blocage des sites pornographiques sans vérification d'âge. Hébergeur qui ne retire pas en <b>24 h</b> un contenu pédopornographique signalé : 1 an et 250 000 €. Filtre anti-arnaque.</p><p class="use"><b>Sert quand</b>cyberharcèlement, contenus pédopornographiques ou arnaques en ligne.</p></div>
+    <div class="tile"><h3>ARCOM<span class="core soft">À comprendre</span></h3><p>Autorité née en 2022 (CSA + Hadopi). Elle coordonne l'application du DSA en France, avec des pouvoirs renforcés par la loi SREN.</p><p class="use"><b>Sert quand</b>il faut citer l'autorité qui veille à l'application du DSA en France.</p></div>
   </div>
   <div class="tw"><table>
     <caption>Le règlement européen sur l'IA : une approche par les risques</caption>

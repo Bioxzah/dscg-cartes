@@ -173,6 +173,7 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
   .stage>h2{break-after:avoid}
   body.test .hideable>.zbody,body.test td *{visibility:visible!important}
 }
+.tile .use{margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted)}.tile .use b{color:var(--h);font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-right:6px}.core.soft{color:var(--muted);border-color:var(--line)}
 </style>
 
 <div class="wrap">
@@ -202,9 +203,9 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
 <section class="stage t0" id="principes">
   <h2><span class="n">1</span>Principes et qualification</h2>
   <div class="tiles">
-    <div class="tile"><h3>Liberté contractuelle <span class="art">Art. 1102</span></h3><p>Contracter ou non, choisir son cocontractant, fixer le contenu. Limite : l'ordre public.</p><p class="eg"><b>Ex.</b> Une entreprise choisit librement son fournisseur.</p></div>
-    <div class="tile"><h3>Force obligatoire <span class="art">Art. 1103</span></h3><p>Le contrat s'impose aux parties comme une loi. Il ne change que d'un commun accord.</p><p class="eg"><b>Ex.</b> Le prix convenu reste dû, même si l'affaire devient moins rentable.</p></div>
-    <div class="tile"><h3>Bonne foi <span class="art">Art. 1104</span></h3><p>Exigée à la négociation, à la formation et à l'exécution. D'ordre public.</p><p class="eg"><b>Ex.</b> Négocier dans le seul but d'obtenir les secrets d'un concurrent est déloyal.</p></div>
+    <div class="tile"><h3>Liberté contractuelle <span class="art">Art. 1102</span><span class="core soft">À comprendre</span></h3><p>Contracter ou non, choisir son cocontractant, fixer le contenu. Limite : l'ordre public.</p><p class="eg"><b>Ex.</b> Une entreprise choisit librement son fournisseur.</p><p class="use"><b>Sert quand</b>une partie veut imposer un cocontractant ou une clause. Rarement seule : elle appuie un autre raisonnement.</p></div>
+    <div class="tile"><h3>Force obligatoire <span class="art">Art. 1103</span><span class="core">Par cœur</span></h3><p>Le contrat s'impose aux parties comme une loi. Il ne change que d'un commun accord.</p><p class="eg"><b>Ex.</b> Le prix convenu reste dû, même si l'affaire devient moins rentable.</p><p class="use"><b>Sert quand</b>une partie veut changer le prix ou sortir seule du contrat. Impossible sans accord, sauf clause ou imprévision.</p></div>
+    <div class="tile"><h3>Bonne foi <span class="art">Art. 1104</span><span class="core">Par cœur</span></h3><p>Exigée à la négociation, à la formation et à l'exécution. D'ordre public.</p><p class="eg"><b>Ex.</b> Négocier dans le seul but d'obtenir les secrets d'un concurrent est déloyal.</p><p class="use"><b>Sert quand</b>une partie exerce un droit de façon déloyale (rupture, clause invoquée par surprise). Elle sanctionne la manière, pas le contenu.</p></div>
   </div>
   <div class="card"><div class="foot">
     <p class="trap"><span class="tag">Piège</span>La bonne foi sanctionne la <b>manière</b> d'exercer un droit, jamais le <b>contenu</b> du contrat (Les Maréchaux). Le juge peut écarter une clause résolutoire invoquée pour un jour de retard après un an de tolérance. Il ne peut pas baisser un prix.</p>
@@ -331,15 +332,15 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
   </table></div>
 
   <div class="tiles two">
-    <div class="tile"><h3>Excusable</h3><p>L'erreur que la victime ne pouvait pas facilement éviter. On excuse un profane, rarement un professionnel dans son métier.</p><p class="eg"><b>Ex.</b> L'antiquaire qui achète un tableau sans l'examiner : inexcusable.</p></div>
-    <div class="tile"><h3>Motif</h3><p>La raison personnelle de contracter, comme une mutation espérée. Il ne compte que s'il figure au contrat ou s'il est provoqué par un dol.</p><p class="eg"><b>Ex.</b> Acheter à Lyon pour une mutation finalement annulée : pas de nullité.</p></div>
-    <div class="tile"><h3>Dol</h3><p>Il faut prouver l'<b>intention</b> de tromper. Un manquement au devoir d'information ne suffit pas. Taire sa propre estimation de la valeur n'est pas un dol.</p><p class="eg"><b>Ex.</b> Le vendeur cache volontairement que le terrain est inconstructible.</p></div>
-    <div class="tile"><h3>Abus de dépendance <span class="art">Art. 1143</span></h3><p>Dépendance, abus, engagement qui n'aurait pas été pris autrement, avantage manifestement excessif. Aucune menace n'est exigée.</p><p class="eg"><b>Ex.</b> Un salarié aux abois cède ses droits à son employeur pour un prix dérisoire.</p></div>
+    <div class="tile"><h3>Excusable<span class="core">Par cœur</span></h3><p>L'erreur que la victime ne pouvait pas facilement éviter. On excuse un profane, rarement un professionnel dans son métier.</p><p class="eg"><b>Ex.</b> L'antiquaire qui achète un tableau sans l'examiner : inexcusable.</p><p class="use"><b>Sert quand</b>la victime d'une erreur est un professionnel, ou n'a pas vérifié ce qu'elle pouvait vérifier.</p></div>
+    <div class="tile"><h3>Motif<span class="core soft">À comprendre</span></h3><p>La raison personnelle de contracter, comme une mutation espérée. Il ne compte que s'il figure au contrat ou s'il est provoqué par un dol.</p><p class="eg"><b>Ex.</b> Acheter à Lyon pour une mutation finalement annulée : pas de nullité.</p><p class="use"><b>Sert quand</b>le client s'est trompé sur sa raison personnelle de contracter (une mutation, un projet). Pas de nullité, sauf motif entré dans le contrat ou dol.</p></div>
+    <div class="tile"><h3>Dol<span class="core">Par cœur</span></h3><p>Il faut prouver l'<b>intention</b> de tromper. Un manquement au devoir d'information ne suffit pas. Taire sa propre estimation de la valeur n'est pas un dol.</p><p class="eg"><b>Ex.</b> Le vendeur cache volontairement que le terrain est inconstructible.</p><p class="use"><b>Sert quand</b>le cocontractant a menti ou caché sciemment une information. Cherche la preuve de l'intention de tromper.</p></div>
+    <div class="tile"><h3>Abus de dépendance <span class="art">Art. 1143</span><span class="core">Par cœur</span></h3><p>Dépendance, abus, engagement qui n'aurait pas été pris autrement, avantage manifestement excessif. Aucune menace n'est exigée.</p><p class="eg"><b>Ex.</b> Un salarié aux abois cède ses droits à son employeur pour un prix dérisoire.</p><p class="use"><b>Sert quand</b>une partie en position de faiblesse a accepté un contrat très déséquilibré, sans menace.</p></div>
   </div>
 
   <div class="tiles two">
-    <div class="tile"><h3>Capacité <span class="art">Art. 1146 · 1147</span></h3><p>L'aptitude à contracter. Mineur non émancipé ou majeur protégé : <span class="chip nul">Nullité relative</span></p><p class="eg"><b>Ex.</b> Un mineur de 16 ans achète seul une moto.</p></div>
-    <div class="tile"><h3>Pouvoir <span class="art">Art. 1156</span></h3><p>Le droit d'agir pour autrui, comme un dirigeant pour sa société. Acte sans pouvoir : <span class="chip cl">Inopposable</span> au représenté, sauf apparence légitime.</p><p class="eg"><b>Ex.</b> Un salarié signe un bail au nom de la société, sans y être autorisé.</p></div>
+    <div class="tile"><h3>Capacité <span class="art">Art. 1146 · 1147</span><span class="core soft">À comprendre</span></h3><p>L'aptitude à contracter. Mineur non émancipé ou majeur protégé : <span class="chip nul">Nullité relative</span></p><p class="eg"><b>Ex.</b> Un mineur de 16 ans achète seul une moto.</p><p class="use"><b>Sert quand</b>le contractant est mineur ou majeur protégé.</p></div>
+    <div class="tile"><h3>Pouvoir <span class="art">Art. 1156</span><span class="core">Par cœur</span></h3><p>Le droit d'agir pour autrui, comme un dirigeant pour sa société. Acte sans pouvoir : <span class="chip cl">Inopposable</span> au représenté, sauf apparence légitime.</p><p class="eg"><b>Ex.</b> Un salarié signe un bail au nom de la société, sans y être autorisé.</p><p class="use"><b>Sert quand</b>un salarié ou un dirigeant a signé pour la société au-delà de ses pouvoirs.</p></div>
   </div>
 
   <div class="card"><div class="foot">

@@ -144,6 +144,12 @@ Règles :
 - **Proportions indicatives :** 6 à 10 vrais `cas` par chapitre, un `memo` de méthode quand le chapitre a une démarche propre, le reste en `regle`.
 - **Volume indicatif :** 80 à 120 cartes par chapitre, toutes essentielles. Un détail de la fiche peut ne pas avoir de carte.
 
+## Les tuiles et les notions courtes
+
+Une notion présentée hors carte syllogisme (une tuile, un paragraphe) dit toujours à quoi elle sert dans un cas pratique, pour que l'utilisateur sache s'il doit l'apprendre et quand l'appliquer :
+- dans le titre, son niveau : `<span class="core">Par cœur</span>` (règle à réciter et à appliquer) ou `<span class="core soft">À comprendre</span>` (cadre, vocabulaire, rarement seul dans un cas) ;
+- en dernière ligne : `<p class="use"><b>Sert quand</b>…</p>`, la situation de l'énoncé qui la déclenche et la question qu'elle tranche (« la chose est détruite avant la livraison : qui supporte la perte ? »).
+
 ## Les conseils d'examen du professeur
 
 Repère dans tous les documents du professeur ce qu'il signale pour l'examen : « Conseil pour l'épreuve », « À l'examen », « Attention », « À retenir », « Priorité pour l'examen », « Réflexes ». Chacun doit se retrouver dans la fiche, à l'endroit de la notion concernée : dans la carte ou le tableau s'il complète la règle, sinon dans une note `<p class="memo"><span class="tag">À l'examen</span>…</p>`. Pas de section à part qui les regroupe.

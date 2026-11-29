@@ -173,6 +173,7 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
   .stage>h2{break-after:avoid}
   body.test .hideable>.zbody,body.test td *{visibility:visible!important}
 }
+.tile .use{margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted)}.tile .use b{color:var(--h);font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-right:6px}.core.soft{color:var(--muted);border-color:var(--line)}
 </style>
 
 <div class="wrap">
@@ -387,10 +388,10 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
   </article>
 
   <div class="tiles two">
-    <div class="tile"><h3>Accountability</h3><p>Le responsable prouve sa conformité : documentation, politiques internes, protection des données <b>dès la conception</b> et <b>par défaut</b> (seules les données nécessaires sont traitées sans réglage).</p><p class="eg"><b>Ex.</b> Une appli dont le partage de localisation est désactivé par défaut.</p></div>
-    <div class="tile"><h3>Registre des traitements</h3><p>La liste écrite des traitements : finalités, catégories de données et de personnes, destinataires, durées, mesures de sécurité. Le sous-traitant tient aussi le sien.</p><p class="eg"><b>Ex.</b> Une ligne « paie », une ligne « prospection », une ligne « vidéosurveillance ».</p></div>
-    <div class="tile"><h3>Sécurité</h3><p>Des mesures adaptées au risque : chiffrement, pseudonymisation, habilitations, sauvegardes, tests réguliers.</p><p class="eg"><b>Ex.</b> Des mots de passe stockés en clair : manquement, même sans fuite.</p></div>
-    <div class="tile"><h3>Contrat de sous-traitance</h3><p>Écrit et obligatoire : le sous-traitant n'agit que sur instruction, assure la confidentialité et la sécurité, aide le responsable, rend ou détruit les données en fin de contrat.</p><p class="eg"><b>Ex.</b> Le contrat avec l'hébergeur du logiciel de paie.</p></div>
+    <div class="tile"><h3>Accountability<span class="core">Par cœur</span></h3><p>Le responsable prouve sa conformité : documentation, politiques internes, protection des données <b>dès la conception</b> et <b>par défaut</b> (seules les données nécessaires sont traitées sans réglage).</p><p class="eg"><b>Ex.</b> Une appli dont le partage de localisation est désactivé par défaut.</p><p class="use"><b>Sert quand</b>l'entreprise ne peut pas montrer ses documents de conformité lors d'un contrôle.</p></div>
+    <div class="tile"><h3>Registre des traitements<span class="core soft">À comprendre</span></h3><p>La liste écrite des traitements : finalités, catégories de données et de personnes, destinataires, durées, mesures de sécurité. Le sous-traitant tient aussi le sien.</p><p class="eg"><b>Ex.</b> Une ligne « paie », une ligne « prospection », une ligne « vidéosurveillance ».</p><p class="use"><b>Sert quand</b>la CNIL demande la liste écrite des traitements.</p></div>
+    <div class="tile"><h3>Sécurité<span class="core">Par cœur</span></h3><p>Des mesures adaptées au risque : chiffrement, pseudonymisation, habilitations, sauvegardes, tests réguliers.</p><p class="eg"><b>Ex.</b> Des mots de passe stockés en clair : manquement, même sans fuite.</p><p class="use"><b>Sert quand</b>mots de passe en clair, accès ouverts, fuite : manquement, même sans dommage.</p></div>
+    <div class="tile"><h3>Contrat de sous-traitance<span class="core">Par cœur</span></h3><p>Écrit et obligatoire : le sous-traitant n'agit que sur instruction, assure la confidentialité et la sécurité, aide le responsable, rend ou détruit les données en fin de contrat.</p><p class="eg"><b>Ex.</b> Le contrat avec l'hébergeur du logiciel de paie.</p><p class="use"><b>Sert quand</b>un prestataire (hébergeur, paie, e-mailing) traite les données sans contrat écrit.</p></div>
   </div>
 
   <div class="tw"><table>
@@ -469,9 +470,9 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
   </article>
 
   <div class="tiles">
-    <div class="tile"><h3>Action collective</h3><p>La personne peut <b>mandater</b> une association à but non lucratif active dans la protection des données pour réclamer, agir en justice et demander réparation. Une action de groupe existe aussi en droit français.</p><p class="eg"><b>Ex.</b> Une association agit pour 30 000 abonnés d'un opérateur après une fuite.</p></div>
-    <div class="tile"><h3>Juge pénal</h3><p>Délits punis de <b>5 ans et 300 000 €</b> (5 fois plus pour une société) : collecte frauduleuse, déloyale ou illicite, détournement de finalité, certaines données sensibles sans consentement exprès, défaut de sécurité, violation non notifiée, divulgation à un tiers non autorisé.</p><p class="eg"><b>Ex.</b> Aspirer en cachette les e-mails d'un forum pour les revendre.</p></div>
-    <div class="tile"><h3>Vie privée</h3><p>Hors RGPD, chacun a droit au respect de sa <b>vie privée</b> : le juge peut ordonner toute mesure pour faire cesser l'atteinte, avec dommages-intérêts.</p><p class="eg"><b>Ex.</b> Un magazine publie l'adresse et la photo du domicile d'un dirigeant.</p></div>
+    <div class="tile"><h3>Action collective<span class="core soft">À comprendre</span></h3><p>La personne peut <b>mandater</b> une association à but non lucratif active dans la protection des données pour réclamer, agir en justice et demander réparation. Une action de groupe existe aussi en droit français.</p><p class="eg"><b>Ex.</b> Une association agit pour 30 000 abonnés d'un opérateur après une fuite.</p><p class="use"><b>Sert quand</b>une association agit pour de nombreuses victimes d'une même fuite.</p></div>
+    <div class="tile"><h3>Juge pénal<span class="core soft">À comprendre</span></h3><p>Délits punis de <b>5 ans et 300 000 €</b> (5 fois plus pour une société) : collecte frauduleuse, déloyale ou illicite, détournement de finalité, certaines données sensibles sans consentement exprès, défaut de sécurité, violation non notifiée, divulgation à un tiers non autorisé.</p><p class="eg"><b>Ex.</b> Aspirer en cachette les e-mails d'un forum pour les revendre.</p><p class="use"><b>Sert quand</b>collecte cachée, revente de données, fuite non notifiée : pense aussi au pénal.</p></div>
+    <div class="tile"><h3>Vie privée<span class="core soft">À comprendre</span></h3><p>Hors RGPD, chacun a droit au respect de sa <b>vie privée</b> : le juge peut ordonner toute mesure pour faire cesser l'atteinte, avec dommages-intérêts.</p><p class="eg"><b>Ex.</b> Un magazine publie l'adresse et la photo du domicile d'un dirigeant.</p><p class="use"><b>Sert quand</b>une atteinte à la vie privée sort du cadre du RGPD (une publication, par exemple).</p></div>
   </div>
 
   <div class="tw"><table>
