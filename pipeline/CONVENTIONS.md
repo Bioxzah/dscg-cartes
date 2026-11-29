@@ -51,11 +51,10 @@ Si une règle reste incertaine après recherche, ne l'invente pas : écris-la pr
 
 1. **En-tête :** UE et chapitre, titre, une phrase d'usage, légende des pastilles de sanction.
 2. **Parcours :** 3 à 5 questions qui situent un problème dans le chapitre, chacune renvoyant à sa section. Au chapitre 1 : « Le contrat est-il formé ? valable ? bien exécuté ? supportable ? ». Adapte-les à la logique du chapitre.
-3. **Rappel de méthode :** les cinq étapes du syllogisme (faits, problème, majeure, mineure, conclusion). Identique dans toutes les fiches.
-4. **Sections numérotées** dans l'ordre logique du chapitre, une couleur de thème chacune.
-5. **Arrêts à connaître :** nom ou juridiction, date, règle en une ligne.
-6. **Ce qui change par rapport au cours** (dernière section, juste avant le pied de page, classe `t0`) : uniquement le tableau des erreurs du cours. Voir « La synthèse de fin de fiche ».
-7. **Pied de page :** limites et sources consultées.
+3. **Sections numérotées** dans l'ordre logique du chapitre, une couleur de thème chacune.
+4. **Arrêts à connaître :** nom ou juridiction, date, règle en une ligne.
+5. **Ce qui change par rapport au cours** (dernière section, juste avant le pied de page, classe `t0`) : uniquement le tableau des erreurs du cours. Voir « La synthèse de fin de fiche ».
+6. **Pied de page :** limites et sources consultées.
 
 ### La carte syllogisme (bloc principal)
 
