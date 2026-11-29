@@ -49,7 +49,7 @@ Si une règle reste incertaine après recherche, ne l'invente pas : écris-la pr
 
 ### Structure (dans cet ordre)
 
-1. **En-tête :** UE et chapitre, titre, éventuellement une phrase qui dit ce que couvre le chapitre (jamais de consigne de méthode ni de mode d'emploi de la fiche), légende des pastilles de sanction.
+1. **En-tête :** UE et chapitre, titre, une **courte intro** de deux phrases (ce que couvre le chapitre, son lien avec les autres ; jamais de consigne de méthode ni de mode d'emploi de la fiche), légende des pastilles de sanction.
 2. **Parcours :** 3 à 5 questions qui situent un problème dans le chapitre, chacune renvoyant à sa section. Au chapitre 1 : « Le contrat est-il formé ? valable ? bien exécuté ? supportable ? ». Adapte-les à la logique du chapitre.
 3. **Sections numérotées** dans l'ordre logique du chapitre, une couleur de thème chacune.
 4. **Arrêts à connaître :** nom ou juridiction, date, règle en une ligne.
@@ -143,6 +143,10 @@ Règles :
 - **Couverture :** chaque condition de chaque majeure, chaque sanction et chaque piège de la fiche a au moins une carte.
 - **Proportions indicatives :** 6 à 10 vrais `cas` par chapitre, un `memo` de méthode quand le chapitre a une démarche propre, le reste en `regle`.
 - **Volume indicatif :** 80 à 120 cartes par chapitre, toutes essentielles. Un détail de la fiche peut ne pas avoir de carte.
+
+## Les conseils d'examen du professeur
+
+Repère dans tous les documents du professeur ce qu'il signale pour l'examen : « Conseil pour l'épreuve », « À l'examen », « Attention », « À retenir », « Priorité pour l'examen », « Réflexes ». Chacun doit se retrouver dans la fiche, à l'endroit de la notion concernée : dans la carte ou le tableau s'il complète la règle, sinon dans une note `<p class="memo"><span class="tag">À l'examen</span>…</p>`. Pas de section à part qui les regroupe.
 
 ## La synthèse de fin de fiche
 
