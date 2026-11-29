@@ -174,6 +174,7 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
   body.test .hideable>.zbody,body.test td *{visibility:visible!important}
 }
 .tile ul{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:3px;font-size:15.5px}.tile ul li::marker{color:var(--h)}
+.tw td ul{list-style:disc;padding-left:1.1em;margin:4px 0 0;display:flex;flex-direction:column;gap:4px}.tw td ul li::marker{color:var(--h)}
 .tile .use{margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted)}.tile .use b{color:var(--h);font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-right:6px}.core.soft{color:var(--muted);border-color:var(--line)}
 </style>
 
@@ -289,7 +290,7 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
     <thead><tr><th>Partie</th><th>Obligation</th><th>Exemple</th></tr></thead>
     <tbody>
       <tr><th>Vendeur</th><td><b>Délivrer</b> la chose convenue, avec ses accessoires, au temps convenu.</td><td class="eg">Livrer la machine avec son logiciel et sa notice.</td></tr>
-      <tr><th>Vendeur</th><td><b>Garantir</b> l'acheteur contre l'<b>éviction</b> : rien ni personne ne doit le priver de la chose ou de son usage, ni le vendeur lui-même, ni un tiers qui revendique un droit né avant la vente. Et contre les <b>vices cachés</b> : un défaut qui rend la chose impropre à son usage.</td><td class="eg">Le vrai propriétaire d'une voiture volée la réclame à l'acheteur : éviction. Le moteur était défectueux dès l'origine : vice caché.</td></tr>
+      <tr><th>Vendeur</th><td><b>Garantir</b> l'acheteur :<ul><li>contre l'<b>éviction</b> : rien ni personne ne doit le priver de la chose ou de son usage, ni le vendeur lui-même, ni un tiers qui revendique un droit né avant la vente ;</li><li>contre les <b>vices cachés</b> : un défaut qui rend la chose impropre à son usage.</li></ul></td><td class="eg"><ul><li>Éviction : le vrai propriétaire d'une voiture volée la réclame à l'acheteur.</li><li>Vice caché : le moteur était défectueux dès l'origine.</li></ul></td></tr>
       <tr><th>Vendeur professionnel</th><td><b>Informer et conseiller</b> sur l'adéquation de la chose aux besoins de l'acheteur.</td><td class="eg">Un logiciel inadapté au volume de l'entreprise cliente.</td></tr>
       <tr><th>Acheteur</th><td><b>Payer le prix</b> (au jour et au lieu de la délivrance, sauf clause) et <b>prendre livraison</b>.</td><td class="eg">Venir chercher les marchandises à la date prévue.</td></tr>
     </tbody>
