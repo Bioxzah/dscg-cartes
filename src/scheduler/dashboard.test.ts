@@ -101,6 +101,14 @@ describe('project', () => {
     expect(p.settingIsEnough).toBe(true);
   });
 
+  it('does not fail on cards answered today after noon and still in their short steps', () => {
+    const afternoon = new Date(2026, 10, 15, 15);
+    const journal = [rev(cards[0]!.id, 1, afternoon), rev(cards[1]!.id, 3, min(afternoon, 2))];
+    const { cards: memory, log } = replay(journal, s);
+    const p = project({ cards, memory, log, settings, scheduler: s, now: min(afternoon, 10) });
+    expect(p.seenAtExam).toBe(200);
+  });
+
   it('with a slow observed pace, does not see every card', () => {
     const journal = [0, 2, 4, 6].flatMap((d) => [rev(cards[d]!.id, 3, new Date(2026, 10, 9 + d, 9)), rev(cards[d]!.id, 3, new Date(2026, 10, 9 + d, 9, 6))]);
     const { cards: memory, log } = replay(journal, s);

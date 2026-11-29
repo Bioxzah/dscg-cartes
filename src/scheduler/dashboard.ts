@@ -225,7 +225,10 @@ export function project({ cards, memory, log, settings, scheduler, now }: Projec
     if (d % 7 >= settings.daysPerWeek) continue;
     const noon = new Date(today.getFullYear(), today.getMonth(), today.getDate() + d, 12);
     const dayEnd = new Date(today.getFullYear(), today.getMonth(), today.getDate() + d + 1, settings.dayStartHour).getTime();
-    const review = (id: string, card: FsrsCard, at: Date): FsrsCard => {
+    const review = (id: string, card: FsrsCard, noonOfDay: Date): FsrsCard => {
+      // A card answered today after noon is simulated from its real last answer, never before it.
+      const last = card.lastReviewAt?.getTime() ?? 0;
+      const at = last > noonOfDay.getTime() ? new Date(last + 60_000) : noonOfDay;
       const ok = hash01(`${id}|${card.reps}|${d}`) < p;
       const grade: Grade = ok ? 3 : 1;
       let next = applyGrade(scheduler, card, grade, at);
