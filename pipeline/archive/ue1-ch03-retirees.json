@@ -1,5 +1,5 @@
 {
- "note": "Cartes retirées de l'app le 2026-12-05 (doublons, arrêts de nuance, points périphériques pour un cas). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient. | Cartes retirées de l'app le 2026-12-05 (objectif 12-14/20 avec un temps de révision limité : doublons, définitions sans usage dans un cas, arrêts de nuance, détails). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient.",
+ "note": "Cartes retirées de l'app le 2026-12-05 (doublons, arrêts de nuance, points périphériques pour un cas). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient. | Cartes retirées de l'app le 2026-12-05 (objectif 12-14/20 avec un temps de révision limité : doublons, définitions sans usage dans un cas, arrêts de nuance, détails). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient. | Cartes retirées le 2026-12-05, seconde passe UE 1 : doublons entre chapitres, listes remplacées par un mémo, détails sans usage probable dans un cas. Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient.",
  "deck": "ue1-ch03",
  "cards": [
   {
@@ -17,6 +17,30 @@
    "question": "Que retient l'arrêt Wirtschaftsakademie (CJUE, 5 juin 2018) ?",
    "reponse": "La notion de responsable est **large** : l'administrateur d'une page sur un réseau social est **responsable conjoint** avec le réseau des données de ses visiteurs.",
    "source": "CJUE, 5 juin 2018, C-210/16 ; RGPD, art. 26"
+  },
+  {
+   "id": "ue1-ch03-009",
+   "theme": "champ",
+   "type": "regle",
+   "question": "Une entreprise établie en France fait traiter ses fichiers sur des serveurs aux États-Unis. Le RGPD s'applique-t-il ?",
+   "reponse": "Oui. Le critère est l'**établissement** du responsable ou du sous-traitant dans l'Union, peu importe où le traitement a lieu.",
+   "source": "RGPD, art. 3, 1"
+  },
+  {
+   "id": "ue1-ch03-013",
+   "theme": "licite",
+   "type": "regle",
+   "question": "Quelles sont les trois bases légales tirées de la volonté de la personne ou de la loi ?",
+   "reponse": "Le **consentement** de la personne.\nL'exécution d'un **contrat** (ou de mesures précontractuelles) auquel elle est partie.\nUne **obligation légale** du responsable.",
+   "source": "RGPD, art. 6, 1, a) à c)"
+  },
+  {
+   "id": "ue1-ch03-014",
+   "theme": "licite",
+   "type": "regle",
+   "question": "Quelles sont les trois autres bases légales d'un traitement ?",
+   "reponse": "La sauvegarde des **intérêts vitaux** d'une personne.\nUne **mission d'intérêt public**.\nLes **intérêts légitimes** du responsable, sauf si les droits de la personne prévalent.",
+   "source": "RGPD, art. 6, 1, d) à f)"
   },
   {
    "id": "ue1-ch03-019",
@@ -59,6 +83,14 @@
    "source": "RGPD, art. 7, 1"
   },
   {
+   "id": "ue1-ch03-027",
+   "theme": "licite",
+   "type": "regle",
+   "question": "La personne peut-elle retirer son consentement, et avec quel effet ?",
+   "reponse": "Oui, **à tout moment**, aussi simplement qu'elle l'a donné. Le retrait vaut pour l'avenir : il ne rend pas illicite le traitement antérieur.",
+   "source": "RGPD, art. 7, 3"
+  },
+  {
    "id": "ue1-ch03-029",
    "theme": "licite",
    "type": "regle",
@@ -83,6 +115,22 @@
    "source": "Loi 78-17, art. 45 ; RGPD, art. 8"
   },
   {
+   "id": "ue1-ch03-034",
+   "theme": "licite",
+   "type": "regle",
+   "question": "Quelles données sensibles touchent aux opinions et aux appartenances ?",
+   "reponse": "L'origine raciale ou ethnique, les opinions politiques, les convictions religieuses ou philosophiques, l'appartenance syndicale.",
+   "source": "RGPD, art. 9, 1"
+  },
+  {
+   "id": "ue1-ch03-035",
+   "theme": "licite",
+   "type": "regle",
+   "question": "Quelles données sensibles touchent au corps et à l'intimité ?",
+   "reponse": "Les données génétiques, biométriques (pour identifier une personne), de santé, et celles sur la vie ou l'orientation sexuelle.",
+   "source": "RGPD, art. 9, 1"
+  },
+  {
    "id": "ue1-ch03-036",
    "theme": "licite",
    "type": "regle",
@@ -91,12 +139,36 @@
    "source": "RGPD, art. 10"
   },
   {
+   "id": "ue1-ch03-041",
+   "theme": "droits",
+   "type": "regle",
+   "question": "Que permet le droit de rectification ?",
+   "reponse": "Faire **corriger** sans tarder les données inexactes et **compléter** les données incomplètes.",
+   "source": "RGPD, art. 16"
+  },
+  {
    "id": "ue1-ch03-044",
    "theme": "droits",
    "type": "regle",
    "question": "Que retient l'arrêt Google Spain (CJUE, 13 mai 2014) ?",
    "reponse": "Un moteur de recherche peut devoir **déréférencer** des liens affichés sur le nom d'une personne, après mise en balance avec le droit du public à l'information : le droit à l'oubli.",
    "source": "CJUE, 13 mai 2014, C-131/12"
+  },
+  {
+   "id": "ue1-ch03-045",
+   "theme": "droits",
+   "type": "regle",
+   "question": "Qu'est-ce que le droit à la limitation du traitement ?",
+   "reponse": "Faire **geler** les données : conservées mais plus utilisées, le temps de vérifier leur exactitude ou une opposition, ou à la place d'un effacement.",
+   "source": "RGPD, art. 18"
+  },
+  {
+   "id": "ue1-ch03-046",
+   "theme": "droits",
+   "type": "regle",
+   "question": "À quelles conditions joue le droit à la portabilité ?",
+   "reponse": "Traitement **automatisé** fondé sur le **consentement** ou le **contrat**, et données que la personne a **elle-même fournies**. Elle les reçoit dans un format lisible par machine et peut les faire transmettre à un autre responsable.",
+   "source": "RGPD, art. 20"
   },
   {
    "id": "ue1-ch03-049",
@@ -115,12 +187,36 @@
    "source": "CJUE, 7 déc. 2023, C-634/21 ; RGPD, art. 22"
   },
   {
+   "id": "ue1-ch03-052",
+   "theme": "conformite",
+   "type": "regle",
+   "question": "Que signifie la protection des données dès la conception et par défaut ?",
+   "reponse": "Intégrer la protection **dès le projet** (pseudonymisation, minimisation), et ne traiter **par défaut** que les données nécessaires, sans action de l'utilisateur.\nEx. : géolocalisation désactivée par défaut.",
+   "source": "RGPD, art. 25"
+  },
+  {
+   "id": "ue1-ch03-056",
+   "theme": "conformite",
+   "type": "regle",
+   "question": "Qu'est-ce qu'une violation de données personnelles ?",
+   "reponse": "Une atteinte à la sécurité qui entraîne la **destruction**, la **perte**, l'**altération**, la **divulgation** ou l'**accès non autorisé** à des données.\nEx. : piratage, ordinateur volé, e-mail mal adressé.",
+   "source": "RGPD, art. 4, 12)"
+  },
+  {
    "id": "ue1-ch03-057",
    "theme": "conformite",
    "type": "regle",
    "question": "Quand et dans quel délai notifier une violation de données à la CNIL ?",
    "reponse": "Sauf si elle est **peu susceptible** d'engendrer un risque, dans les **72 heures** après en avoir pris connaissance. Au-delà, le retard doit être motivé.",
    "source": "RGPD, art. 33, 1"
+  },
+  {
+   "id": "ue1-ch03-063",
+   "theme": "conformite",
+   "type": "regle",
+   "question": "Que contient une AIPD, et que faire si le risque reste élevé ?",
+   "reponse": "Description, nécessité et proportionnalité, évaluation des risques, mesures prévues. Risque résiduel élevé : **consulter la CNIL avant** de lancer le traitement.",
+   "source": "RGPD, art. 35, 7 et 36"
   },
   {
    "id": "ue1-ch03-065",
@@ -137,6 +233,14 @@
    "question": "Comment la CNIL fixe-t-elle le montant d'une amende ?",
    "reponse": "Selon la **gravité** et la **durée** du manquement, le nombre de personnes touchées, son caractère **intentionnel ou négligent**, et les mesures prises pour réduire le dommage et coopérer.",
    "source": "RGPD, art. 83, 2"
+  },
+  {
+   "id": "ue1-ch03-075",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Qu'est-ce que la procédure de sanction simplifiée de la CNIL ?",
+   "reponse": "Pour les affaires simples : rappel à l'ordre, amende jusqu'à **20 000 €**, astreinte jusqu'à 100 € par jour (**100 000 €** et 500 € par jour si le CA mondial dépasse 50 M€). La sanction n'est pas rendue publique.",
+   "source": "Loi 78-17, art. 22-1"
   },
   {
    "id": "ue1-ch03-076",

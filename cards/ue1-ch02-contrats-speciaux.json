@@ -221,14 +221,6 @@
    "source": "Art. 1626, 1628"
   },
   {
-   "id": "ue1-ch02-058",
-   "theme": "vente",
-   "type": "regle",
-   "question": "Quelles sont les trois conditions de la garantie des vices cachés ?",
-   "reponse": "Un défaut **grave**, **caché** et **antérieur** à la vente. Elles sont cumulatives.",
-   "source": "Art. 1641"
-  },
-  {
    "id": "ue1-ch02-059",
    "theme": "vente",
    "type": "memo",
@@ -725,14 +717,6 @@
    "source": "C. consom., art. liminaire"
   },
   {
-   "id": "ue1-ch02-205",
-   "theme": "consommation",
-   "type": "regle",
-   "question": "Quelle petite entreprise bénéficie des règles du consommateur hors établissement ?",
-   "reponse": "Le professionnel d'au plus 5 salariés qui contracte hors établissement, hors du champ de son activité principale.",
-   "source": "C. consom., L. 221-3"
-  },
-  {
    "id": "ue1-ch02-207",
    "theme": "consommation",
    "type": "memo",
@@ -757,14 +741,6 @@
    "source": "C. consom., L. 221-18"
   },
   {
-   "id": "ue1-ch02-214",
-   "theme": "consommation",
-   "type": "regle",
-   "question": "Le consommateur doit-il motiver sa rétractation ?",
-   "reponse": "Non : ni motif, ni pénalité.",
-   "source": "C. consom., L. 221-18"
-  },
-  {
    "id": "ue1-ch02-215",
    "theme": "consommation",
    "type": "regle",
@@ -779,14 +755,6 @@
    "question": "Que se passe-t-il si le professionnel n'a pas informé le consommateur de son droit de rétractation ?",
    "reponse": "Le délai est prolongé de **12 mois**.",
    "source": "C. consom., L. 221-20"
-  },
-  {
-   "id": "ue1-ch02-219",
-   "theme": "consommation",
-   "type": "regle",
-   "question": "Quelles sont les principales exceptions au droit de rétractation ?",
-   "reponse": "Bien sur mesure ou personnalisé ; bien périssable ; disque, vidéo ou logiciel descellé ; hébergement, transport de biens, loisir à date déterminée.",
-   "source": "C. consom., L. 221-28"
   },
   {
    "id": "ue1-ch02-226",
@@ -917,28 +885,12 @@
    "source": "C. assur., L. 112-2 ; jurisprudence"
   },
   {
-   "id": "ue1-ch02-277",
-   "theme": "assurance",
-   "type": "regle",
-   "question": "Qu'est-ce qu'une stipulation pour autrui ?",
-   "reponse": "Le mécanisme par lequel une partie, le **stipulant**, obtient de l'autre, le **promettant**, l'engagement d'accomplir une prestation au profit d'un **tiers bénéficiaire**.",
-   "source": "Art. 1205"
-  },
-  {
    "id": "ue1-ch02-284",
    "theme": "distribution",
    "type": "regle",
    "question": "Une clause de non-concurrence pendant la durée d'une franchise est-elle valable ?",
    "reponse": "Oui, si elle est **proportionnée** à la protection des intérêts légitimes du franchiseur (son savoir-faire, l'identité du réseau).",
    "source": "Jurisprudence ; Com., 19 mars 2025, n° 23-22.925 (motifs de la cour d'appel non critiqués)"
-  },
-  {
-   "id": "ue1-ch02-286",
-   "theme": "distribution",
-   "type": "regle",
-   "question": "Quelles sont les quatre conditions de validité d'une clause de non-concurrence après la fin d'un contrat de distribution de commerce de détail ?",
-   "reponse": "1. Biens ou services **concurrents** de ceux du contrat.\n2. Limitée aux **terrains et locaux** exploités pendant le contrat.\n3. **Indispensable** à la protection d'un savoir-faire substantiel, spécifique et secret.\n4. **Un an** au plus après la fin du contrat.",
-   "source": "C. com., L. 341-2"
   },
   {
    "id": "ue1-ch02-287",
@@ -1005,6 +957,40 @@
    "question": "En N−1, la chaîne de restaurants GUSTO signe avec le torréfacteur CAFÉO un contrat-cadre de trois ans : GUSTO achète tout son café chez CAFÉO, au tarif que CAFÉO fixe chaque 1er janvier. Au 1er janvier N, CAFÉO augmente son tarif de 6 % et, à la demande de GUSTO, justifie la hausse par l'indice du café vert, en hausse de 7 % sur l'année. GUSTO soutient que le contrat-cadre est nul faute de prix déterminé et cesse de payer ses commandes.\n\n**GUSTO a-t-elle raison ?**",
    "reponse": "**Problème** : un contrat-cadre dont le prix est fixé par une seule partie est-il nul, et la hausse est-elle abusive ?\n**Règle** : dans un contrat-cadre, les parties peuvent convenir que le prix sera fixé unilatéralement par l'une d'elles, à charge pour elle d'en motiver le montant en cas de contestation (art. 1164). L'indétermination du prix à la conclusion n'entraîne pas la nullité ; seul l'abus dans la fixation est sanctionné, par des dommages-intérêts et, le cas échéant, la résolution.\n**Application** : le contrat-cadre autorise CAFÉO à fixer son tarif. Contestée, elle a motivé la hausse par un indice objectif. 6 % de hausse pour un coût en hausse de 7 % : rien d'abusif.\n**Conclusion** : le contrat-cadre est valable et la hausse n'est pas abusive. GUSTO doit payer ses commandes ; en cessant de payer, c'est elle qui manque à ses obligations.\n**Piège** : la nullité pour prix indéterminé n'existe pas dans le contrat-cadre. Le seul terrain de discussion, c'est l'abus, et ici la hausse est motivée.",
    "source": "Art. 1111, 1164",
+   "quizSeulement": true
+  },
+  {
+   "id": "ue1-ch02-296",
+   "theme": "consommation",
+   "type": "memo",
+   "question": "Quel mémo pour les exceptions au droit de rétractation ?",
+   "reponse": "« **Fait pour toi, ça pourrit, c'est ouvert, c'est daté : pas de retour !** »\nBien **sur mesure** ou personnalisé ; bien **périssable** ; disque, vidéo ou logiciel **descellé** ; hébergement, transport de biens ou loisir **à date déterminée**.",
+   "source": "C. consom., L. 221-28"
+  },
+  {
+   "id": "ue1-ch02-297",
+   "theme": "distribution",
+   "type": "memo",
+   "question": "Quel mémo pour la clause de non-concurrence après la fin d'un contrat de distribution de commerce de détail ?",
+   "reponse": "**Les 4 UN** :\n**UN an** au plus après la fin du contrat ;\n**UN lieu** : les terrains et locaux exploités pendant le contrat ;\n**UN savoir-faire** substantiel, spécifique et secret, qu'elle doit être indispensable à protéger ;\n**UN même produit** : des biens ou services concurrents de ceux du contrat.",
+   "source": "C. com., L. 341-2"
+  },
+  {
+   "id": "ue1-ch02-298",
+   "theme": "vente",
+   "type": "cas",
+   "question": "En février N−3, la SARL GLACIA, glacier, achète à un fournisseur une vitrine réfrigérée neuve, exactement le modèle commandé. En mars N−3, la vitrine cesse de refroidir ; un expert relève un défaut d'origine du compresseur, qui la rend inutilisable. GLACIA en achète une autre et laisse passer le temps. En mai N, elle assigne le fournisseur « pour défaut de conformité », afin de bénéficier du délai de cinq ans.\n\n**L'action de GLACIA peut-elle aboutir ?**",
+   "reponse": "**Problème** : l'acheteur peut-il agir en non-conformité pour un défaut qui rend la chose impropre à son usage, pour échapper au délai de la garantie des vices cachés ?\n**Règle** : la non-conformité vise une chose différente de celle commandée (art. 1604), avec le délai de droit commun de 5 ans. Quand le défaut rend la chose impropre à l'usage auquel on la destine, la garantie des vices cachés est le seul fondement possible (art. 1641), à exercer dans les 2 ans de la découverte (art. 1648).\n**Application** : la vitrine est bien le modèle commandé : pas de chose différente. Le défaut du compresseur, d'origine et invisible à l'achat, la rend inutilisable : c'est un vice caché. Découvert en mars N−3, il devait être invoqué avant mars N−1.\n**Conclusion** : l'action en non-conformité est écartée, et l'action en garantie des vices cachés est prescrite : GLACIA n'obtiendra rien sur ce terrain.\n**Piège** : on ne peut pas « rhabiller » un vice caché en non-conformité pour gagner trois ans. Chose différente de la commande : non-conformité. Chose conforme mais défectueuse : vice caché.",
+   "source": "Art. 1604, 1641, 1648",
+   "quizSeulement": true
+  },
+  {
+   "id": "ue1-ch02-299",
+   "theme": "assurance",
+   "type": "cas",
+   "question": "La SARL MODÉO, boutique de vêtements, est assurée contre « le vol commis avec effraction ». Une nuit de mars N, une partie de son stock disparaît. La police ne relève aucune trace d'effraction : portes, serrures et vitrines sont intactes. L'assureur refuse de payer. MODÉO répond que c'est à l'assureur de prouver l'absence d'effraction, puisque c'est lui qui veut écarter sa garantie.\n\n**Qui doit prouver quoi, et l'assureur doit-il payer ?**",
+   "reponse": "**Problème** : qui supporte la preuve d'une condition de la garantie : l'assuré ou l'assureur ?\n**Règle** : celui qui réclame l'exécution d'une obligation doit la prouver (art. 1353 C. civ.) : l'assuré prouve que le sinistre remplit les conditions de la garantie. L'assureur, lui, prouve les faits qui déclenchent une exclusion, laquelle doit être formelle et limitée (art. L. 113-1 C. assur.).\n**Application** : « avec effraction » définit le risque couvert : c'est une condition de la garantie, pas une exclusion. C'est donc à MODÉO de prouver l'effraction ; or aucune trace n'a été relevée.\n**Conclusion** : faute de preuve de l'effraction, l'assureur ne doit rien. Conseil : faire constater immédiatement les lieux et décrire le mode d'entrée dans la plainte.\n**Piège** : ne confonds pas condition de garantie (preuve par l'assuré) et exclusion (preuve par l'assureur, clause formelle et limitée).",
+   "source": "C. civ., art. 1353 ; C. assur., art. L. 113-1",
    "quizSeulement": true
   }
  ]

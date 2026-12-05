@@ -1,5 +1,5 @@
 {
- "note": "Cartes retirées de l'app le 2026-11-20 (tri sur les annales). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient. Ajout le 2026-11-25 : doublons et détails des mises à jour du pipeline (cartes 251 à 285). | Cartes retirées de l'app le 2026-12-05 (objectif 12-14/20 avec un temps de révision limité : doublons, définitions sans usage dans un cas, arrêts de nuance, détails). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient.",
+ "note": "Cartes retirées de l'app le 2026-11-20 (tri sur les annales). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient. Ajout le 2026-11-25 : doublons et détails des mises à jour du pipeline (cartes 251 à 285). | Cartes retirées de l'app le 2026-12-05 (objectif 12-14/20 avec un temps de révision limité : doublons, définitions sans usage dans un cas, arrêts de nuance, détails). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient. | Cartes retirées le 2026-12-05, seconde passe UE 1 : doublons entre chapitres, listes remplacées par un mémo, détails sans usage probable dans un cas. Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient.",
  "deck": "ue1-ch02",
  "cards": [
   {
@@ -280,6 +280,14 @@
    "type": "regle",
    "question": "Qu'est-ce qu'un vice caché ?",
    "reponse": "Un défaut de la chose qui la rend impropre à son usage, ou diminue tant cet usage que l'acheteur ne l'aurait pas achetée ou l'aurait payée moins cher.",
+   "source": "Art. 1641"
+  },
+  {
+   "id": "ue1-ch02-058",
+   "theme": "vente",
+   "type": "regle",
+   "question": "Quelles sont les trois conditions de la garantie des vices cachés ?",
+   "reponse": "Un défaut **grave**, **caché** et **antérieur** à la vente. Elles sont cumulatives.",
    "source": "Art. 1641"
   },
   {
@@ -947,6 +955,14 @@
    "source": "C. consom., art. liminaire"
   },
   {
+   "id": "ue1-ch02-205",
+   "theme": "consommation",
+   "type": "regle",
+   "question": "Quelle petite entreprise bénéficie des règles du consommateur hors établissement ?",
+   "reponse": "Le professionnel d'au plus 5 salariés qui contracte hors établissement, hors du champ de son activité principale.",
+   "source": "C. consom., L. 221-3"
+  },
+  {
    "id": "ue1-ch02-206",
    "theme": "consommation",
    "type": "regle",
@@ -987,6 +1003,14 @@
    "source": "C. consom., L. 313-34"
   },
   {
+   "id": "ue1-ch02-214",
+   "theme": "consommation",
+   "type": "regle",
+   "question": "Le consommateur doit-il motiver sa rétractation ?",
+   "reponse": "Non : ni motif, ni pénalité.",
+   "source": "C. consom., L. 221-18"
+  },
+  {
    "id": "ue1-ch02-217",
    "theme": "consommation",
    "type": "regle",
@@ -1001,6 +1025,14 @@
    "question": "Un particulier commande en ligne un canapé standard le 12 novembre, livré le 2 décembre. Jusqu'à quand peut-il se rétracter ?",
    "reponse": "Jusqu'au 16 décembre : 14 jours à compter de la réception du bien.",
    "source": "C. consom., L. 221-18"
+  },
+  {
+   "id": "ue1-ch02-219",
+   "theme": "consommation",
+   "type": "regle",
+   "question": "Quelles sont les principales exceptions au droit de rétractation ?",
+   "reponse": "Bien sur mesure ou personnalisé ; bien périssable ; disque, vidéo ou logiciel descellé ; hébergement, transport de biens, loisir à date déterminée.",
+   "source": "C. consom., L. 221-28"
   },
   {
    "id": "ue1-ch02-220",
@@ -1331,6 +1363,14 @@
    "source": "Art. 1123"
   },
   {
+   "id": "ue1-ch02-277",
+   "theme": "assurance",
+   "type": "regle",
+   "question": "Qu'est-ce qu'une stipulation pour autrui ?",
+   "reponse": "Le mécanisme par lequel une partie, le **stipulant**, obtient de l'autre, le **promettant**, l'engagement d'accomplir une prestation au profit d'un **tiers bénéficiaire**.",
+   "source": "Art. 1205"
+  },
+  {
    "id": "ue1-ch02-278",
    "theme": "assurance",
    "type": "regle",
@@ -1385,6 +1425,14 @@
    "question": "Que vaut une clause qui limite l'activité de l'ancien franchisé après la fin d'un contrat de distribution de commerce de détail ?",
    "reponse": "Elle est **réputée non écrite**, sauf si celui qui l'invoque prouve qu'elle remplit quatre conditions cumulatives. Sinon elle tombe en entier.",
    "source": "C. com., L. 341-2 ; Com., 5 juin 2024"
+  },
+  {
+   "id": "ue1-ch02-286",
+   "theme": "distribution",
+   "type": "regle",
+   "question": "Quelles sont les quatre conditions de validité d'une clause de non-concurrence après la fin d'un contrat de distribution de commerce de détail ?",
+   "reponse": "1. Biens ou services **concurrents** de ceux du contrat.\n2. Limitée aux **terrains et locaux** exploités pendant le contrat.\n3. **Indispensable** à la protection d'un savoir-faire substantiel, spécifique et secret.\n4. **Un an** au plus après la fin du contrat.",
+   "source": "C. com., L. 341-2"
   },
   {
    "id": "ue1-ch02-288",

@@ -448,6 +448,24 @@
    "reponse": "**Problème** : l'enregistrement d'un nom de domaine identique à une marque, pour d'autres produits, porte-t-il atteinte à la marque ?\n**Règle** : le nom de domaine est attribué au premier qui le demande. Il peut être contesté s'il porte atteinte à un droit de propriété intellectuelle, comme une marque, ou s'il est enregistré sans intérêt légitime et de mauvaise foi (art. L. 45-2 CPCE). La marque n'est protégée que pour les produits et services désignés au dépôt et les produits similaires (principe de spécialité), sauf marque renommée.\n**Application** : vin et vêtements de sport ne sont pas des produits similaires, et « Orlan » n'est pas une marque renommée : pas de contrefaçon. M. Orlan utilise son propre nom pour une activité réelle : intérêt légitime, bonne foi.\n**Conclusion** : ORLAN SPORT ne peut ni obtenir le transfert du nom de domaine ni faire condamner M. Orlan. Premier arrivé, premier servi.\n**Piège** : « même nom = contrefaçon » est faux : vérifie toujours les produits désignés au dépôt (spécialité) et la renommée de la marque.",
    "source": "CPI, art. L. 713-2, L. 713-3 ; CPCE, art. L. 45-2",
    "quizSeulement": true
+  },
+  {
+   "id": "ue1-ch04-097",
+   "theme": "site",
+   "type": "cas",
+   "question": "L'association AUTO-PASSION exploite un forum où ses membres publient librement leurs avis sur des garages. Elle supprime après coup les messages insultants, selon sa charte. Le 3 avril N, un membre accuse faussement le garage BELMOTOR d'escroquerie. Sans rien signaler au forum, BELMOTOR assigne l'association le 10 avril : « en modérant, elle contrôle les contenus ; elle est donc éditeur et responsable ».\n\n**La responsabilité d'AUTO-PASSION peut-elle être engagée ?**",
+   "reponse": "**Problème** : un forum qui modère les messages perd-il la protection de l'hébergeur ?\n**Règle** : l'hébergeur stocke des contenus fournis par les utilisateurs sans les choisir. Il n'est responsable d'un contenu illicite que si, en ayant eu effectivement connaissance, il n'a pas agi promptement pour le retirer ; il n'a pas d'obligation générale de surveillance. La modération ne lui fait pas perdre cette qualité : il faut un rôle actif sur le contenu (choisir, rédiger, mettre en avant) pour devenir éditeur.\n**Application** : AUTO-PASSION ne choisit ni ne rédige les messages : elle retire seulement après coup ceux qui violent sa charte. Elle reste hébergeur. BELMOTOR n'a jamais signalé le message : l'association n'en avait pas connaissance.\n**Conclusion** : pas de responsabilité d'AUTO-PASSION à ce stade. BELMOTOR doit signaler le message (adresse exacte, raisons) et agir contre son auteur. Si le forum ne le retire pas promptement après le signalement, sa responsabilité devient possible.\n**Piège** : « modérer = éditer » est faux. Avant d'attaquer un hébergeur, cherche le signalement.",
+   "source": "LCEN, art. 6 ; DSA, art. 6 et 7",
+   "quizSeulement": true
+  },
+  {
+   "id": "ue1-ch04-098",
+   "theme": "site",
+   "type": "cas",
+   "question": "En N−2, M. Nadal, développeur indépendant, crée pour l'hôtel L'ESCALE son logiciel de réservation en ligne. Le contrat cède à l'hôtel, par écrit, les droits de reproduction, d'adaptation et de modification du logiciel. En N, l'hôtel fait ajouter par un autre prestataire un module de paiement, en modifiant le code. M. Nadal s'y oppose : « mon droit moral est inaliénable, personne ne touche à mon œuvre sans mon accord ». La modification ne nuit en rien à son honneur ni à sa réputation.\n\n**M. Nadal peut-il s'opposer à la modification ?**",
+   "reponse": "**Problème** : l'auteur d'un logiciel peut-il invoquer son droit moral contre la modification faite par le cessionnaire de ses droits ?\n**Règle** : l'auteur garde un droit moral inaliénable, dont le droit au respect de son œuvre. Mais pour un logiciel, sauf clause plus favorable, il ne peut pas s'opposer à la modification faite par le cessionnaire du droit d'adaptation si elle ne nuit ni à son honneur ni à sa réputation (art. L. 121-7 CPI).\n**Application** : l'hôtel est cessionnaire, par écrit, des droits d'adaptation et de modification. L'ajout d'un module de paiement ne porte atteinte ni à l'honneur ni à la réputation de M. Nadal.\n**Conclusion** : M. Nadal ne peut pas s'y opposer : l'hôtel peut faire modifier le code.\n**Piège** : « droit moral inaliénable = droit de veto » est faux pour le logiciel. Pour le graphisme du site (illustrations, charte), le droit au respect est plus fort : le modifier sans accord serait fautif.",
+   "source": "CPI, art. L. 121-1, L. 121-7, L. 122-6",
+   "quizSeulement": true
   }
  ]
 }

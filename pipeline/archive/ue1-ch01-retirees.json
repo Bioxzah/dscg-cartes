@@ -1,7 +1,15 @@
 {
- "note": "Cartes retirées de l'app le 2026-11-20 (tri sur les annales). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient. | Cartes retirées de l'app le 2026-12-05 (objectif 12-14/20 avec un temps de révision limité : doublons, définitions sans usage dans un cas, arrêts de nuance, détails). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient.",
+ "note": "Cartes retirées de l'app le 2026-11-20 (tri sur les annales). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient. | Cartes retirées de l'app le 2026-12-05 (objectif 12-14/20 avec un temps de révision limité : doublons, définitions sans usage dans un cas, arrêts de nuance, détails). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient. | Cartes retirées le 2026-12-05, seconde passe UE 1 : doublons entre chapitres, listes remplacées par un mémo, détails sans usage probable dans un cas. Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient.",
  "deck": "ue1-ch01",
  "cards": [
+  {
+   "id": "ue1-ch01-001",
+   "theme": "formation",
+   "type": "regle",
+   "question": "Comment se forme un contrat ?",
+   "reponse": "Par la rencontre d'une offre et d'une acceptation par lesquelles les parties manifestent leur volonté de s'engager.",
+   "source": "Art. 1113"
+  },
   {
    "id": "ue1-ch01-003",
    "theme": "formation",
@@ -25,6 +33,14 @@
    "question": "Une offre peut-elle être rétractée avant d'arriver à son destinataire ?",
    "reponse": "Oui, librement.",
    "source": "Art. 1115"
+  },
+  {
+   "id": "ue1-ch01-006",
+   "theme": "formation",
+   "type": "regle",
+   "question": "Combien de temps l'offre doit-elle être maintenue après réception ?",
+   "reponse": "Jusqu'à l'expiration du délai fixé ou, à défaut, pendant un délai raisonnable.",
+   "source": "Art. 1116"
   },
   {
    "id": "ue1-ch01-007",
@@ -115,6 +131,22 @@
    "source": "Art. 1119"
   },
   {
+   "id": "ue1-ch01-025",
+   "theme": "validite",
+   "type": "regle",
+   "question": "Quelles sont les trois conditions de validité du contrat ?",
+   "reponse": "Le consentement des parties, leur capacité, et un contenu licite et certain.",
+   "source": "Art. 1128"
+  },
+  {
+   "id": "ue1-ch01-026",
+   "theme": "validite",
+   "type": "regle",
+   "question": "Quels sont les trois vices du consentement ?",
+   "reponse": "L'erreur, le dol et la violence.",
+   "source": "Art. 1130"
+  },
+  {
    "id": "ue1-ch01-031",
    "theme": "validite",
    "type": "regle",
@@ -163,6 +195,14 @@
    "source": "Art. 1138"
   },
   {
+   "id": "ue1-ch01-042",
+   "theme": "validite",
+   "type": "regle",
+   "question": "Définis la violence.",
+   "reponse": "Une contrainte qui fait craindre à une partie un mal considérable pour elle, sa fortune ou ses proches.",
+   "source": "Art. 1140"
+  },
+  {
    "id": "ue1-ch01-043",
    "theme": "validite",
    "type": "regle",
@@ -201,6 +241,14 @@
    "question": "D'où part le délai de nullité en cas de violence ?",
    "reponse": "Du jour où elle a cessé.",
    "source": "Art. 1144"
+  },
+  {
+   "id": "ue1-ch01-050",
+   "theme": "validite",
+   "type": "regle",
+   "question": "Quelle différence entre capacité et pouvoir ?",
+   "reponse": "La capacité est l'aptitude à contracter. Le pouvoir est le droit d'agir pour autrui.",
+   "source": "Art. 1145, 1153"
   },
   {
    "id": "ue1-ch01-051",
@@ -265,6 +313,14 @@
    "question": "Le défaut d'équivalence des prestations entraîne-t-il la nullité ?",
    "reponse": "Non, sauf si la loi en dispose autrement.",
    "source": "Art. 1168"
+  },
+  {
+   "id": "ue1-ch01-060",
+   "theme": "validite",
+   "type": "regle",
+   "question": "Quand un contrat onéreux est-il nul pour défaut de contrepartie ?",
+   "reponse": "Lorsque, à sa formation, la contrepartie convenue est illusoire ou dérisoire.",
+   "source": "Art. 1169"
   },
   {
    "id": "ue1-ch01-062",
@@ -403,6 +459,14 @@
    "source": "Art. 1162, 1180"
   },
   {
+   "id": "ue1-ch01-092",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Quels sont les cinq remèdes du créancier en cas d'inexécution ?",
+   "reponse": "Refus ou suspension de sa prestation, exécution forcée, réduction du prix, résolution, réparation.",
+   "source": "Art. 1217"
+  },
+  {
    "id": "ue1-ch01-093",
    "theme": "sanctions",
    "type": "regle",
@@ -433,6 +497,14 @@
    "question": "Prix déjà payé et exécution imparfaite : comment obtenir une réduction ?",
    "reponse": "Par accord ou, à défaut, en la demandant au juge.",
    "source": "Art. 1223"
+  },
+  {
+   "id": "ue1-ch01-102",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Quelles sont les trois voies de la résolution ?",
+   "reponse": "La clause résolutoire, la notification du créancier et la décision de justice.",
+   "source": "Art. 1224"
   },
   {
    "id": "ue1-ch01-103",
@@ -523,12 +595,28 @@
    "source": "Art. 1231-2"
   },
   {
+   "id": "ue1-ch01-116",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Quelle exception à la limite du dommage prévisible ?",
+   "reponse": "La faute lourde ou dolosive.",
+   "source": "Art. 1231-3"
+  },
+  {
    "id": "ue1-ch01-117",
    "theme": "sanctions",
    "type": "regle",
    "question": "Même en cas de faute lourde, quel dommage reste exclu ?",
    "reponse": "Celui qui n'est pas une suite immédiate et directe de l'inexécution.",
    "source": "Art. 1231-4"
+  },
+  {
+   "id": "ue1-ch01-118",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Quelles sont les conditions de la force majeure contractuelle ?",
+   "reponse": "Un événement échappant au contrôle du débiteur, qui ne pouvait être raisonnablement prévu à la conclusion, dont les effets ne peuvent être évités, et qui empêche l'exécution.",
+   "source": "Art. 1218"
   },
   {
    "id": "ue1-ch01-119",
@@ -611,6 +699,14 @@
    "source": "Art. 1224"
   },
   {
+   "id": "ue1-ch01-139",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "La cuisine commandée n'est pas terminée. Le client veut faire pression sans rompre. Que lui conseiller ?",
+   "reponse": "L'exception d'inexécution : il retient le solde tant que le menuisier n'a pas fini.\nCondition : une inexécution suffisamment grave.",
+   "source": "Art. 1219"
+  },
+  {
    "id": "ue1-ch01-140",
    "theme": "sanctions",
    "type": "regle",
@@ -625,6 +721,14 @@
    "question": "Le menuisier refuse de finir, le client veut sa cuisine. Que lui conseiller ?",
    "reponse": "L'exécution forcée, après mise en demeure.\nOu faire terminer par un autre artisan, aux frais du premier.",
    "source": "Art. 1221, 1222"
+  },
+  {
+   "id": "ue1-ch01-142",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Le chantier est abandonné depuis trois mois, sans clause résolutoire. Comment le client sort-il du contrat ?",
+   "reponse": "Par notification : mise en demeure, puis lettre de résolution motivée, à ses risques.\nOu en demandant la résolution au juge.",
+   "source": "Art. 1226, 1227"
   },
   {
    "id": "ue1-ch01-143",
@@ -675,6 +779,14 @@
    "source": "Art. 1103"
   },
   {
+   "id": "ue1-ch01-152",
+   "theme": "reste",
+   "type": "regle",
+   "question": "À quels moments s'applique la bonne foi ?",
+   "reponse": "À la négociation, à la formation et à l'exécution.",
+   "source": "Art. 1104"
+  },
+  {
    "id": "ue1-ch01-153",
    "theme": "reste",
    "type": "regle",
@@ -713,6 +825,14 @@
    "question": "Qu'est-ce qu'un contrat-cadre ?",
    "reponse": "Un accord fixant les caractéristiques générales de relations futures, précisées par des contrats d'application.",
    "source": "Art. 1111"
+  },
+  {
+   "id": "ue1-ch01-162",
+   "theme": "reste",
+   "type": "regle",
+   "question": "Quelle responsabilité entraîne une rupture fautive des pourparlers ?",
+   "reponse": "Une responsabilité extracontractuelle, car aucun contrat n'est conclu.",
+   "source": "Art. 1112, 1240"
   },
   {
    "id": "ue1-ch01-163",
@@ -785,6 +905,14 @@
    "question": "Bénéficiaire muet après action interrogatoire : quel effet ?",
    "reponse": "Il ne peut plus demander la nullité ni la substitution.",
    "source": "Art. 1123"
+  },
+  {
+   "id": "ue1-ch01-177",
+   "theme": "reste",
+   "type": "regle",
+   "question": "Qu'est-ce qu'une promesse unilatérale ?",
+   "reponse": "Un contrat par lequel le promettant donne au bénéficiaire le droit d'opter pour un contrat dont les éléments essentiels sont déterminés.",
+   "source": "Art. 1124"
   },
   {
    "id": "ue1-ch01-178",
@@ -875,6 +1003,14 @@
    "source": "Art. 1205"
   },
   {
+   "id": "ue1-ch01-191",
+   "theme": "reste",
+   "type": "regle",
+   "question": "Stipulation pour autrui : quel droit a le bénéficiaire ?",
+   "reponse": "Un droit direct contre le promettant.",
+   "source": "Art. 1206"
+  },
+  {
    "id": "ue1-ch01-192",
    "theme": "reste",
    "type": "regle",
@@ -921,6 +1057,14 @@
    "question": "Quel est le principe de modification du contrat ?",
    "reponse": "Il ne se modifie que par consentement mutuel ou pour les causes prévues par la loi.",
    "source": "Art. 1193"
+  },
+  {
+   "id": "ue1-ch01-198",
+   "theme": "reste",
+   "type": "regle",
+   "question": "Quelles sont les conditions de l'imprévision ?",
+   "reponse": "1. Changement de circonstances imprévisible à la conclusion.\n2. Exécution excessivement onéreuse.\n3. Risque non accepté par la partie.",
+   "source": "Art. 1195"
   },
   {
    "id": "ue1-ch01-200",
@@ -1025,6 +1169,14 @@
    "question": "Un fournisseur engagé à prix fixe sur cinq ans voit ses coûts tripler après une crise imprévisible. Que peut-il faire ?",
    "reponse": "Demander une renégociation, en continuant de livrer.\nEn cas d'échec et faute d'accord, il peut saisir le juge, qui révise le contrat ou y met fin.",
    "source": "Art. 1195"
+  },
+  {
+   "id": "ue1-ch01-217",
+   "theme": "reste",
+   "type": "regle",
+   "question": "Un dirigeant promet que sa société signera un bail. La société refuse. Quelles conséquences ?",
+   "reponse": "C'est un porte-fort : le dirigeant doit des dommages-intérêts.\nLa société, elle, n'est pas engagée.",
+   "source": "Art. 1204"
   },
   {
    "id": "ue1-ch01-218",

@@ -95,14 +95,6 @@
    "source": "RGPD, art. 4, 8) et 28"
   },
   {
-   "id": "ue1-ch03-009",
-   "theme": "champ",
-   "type": "regle",
-   "question": "Une entreprise établie en France fait traiter ses fichiers sur des serveurs aux États-Unis. Le RGPD s'applique-t-il ?",
-   "reponse": "Oui. Le critère est l'**établissement** du responsable ou du sous-traitant dans l'Union, peu importe où le traitement a lieu.",
-   "source": "RGPD, art. 3, 1"
-  },
-  {
    "id": "ue1-ch03-010",
    "theme": "champ",
    "type": "regle",
@@ -125,22 +117,6 @@
    "question": "Que faut-il pour qu'un traitement de données soit licite ?",
    "reponse": "Une **finalité** déterminée, explicite et légitime, et l'une des **six bases légales** du RGPD, choisie avant le traitement.",
    "source": "RGPD, art. 5, 1, b) et 6"
-  },
-  {
-   "id": "ue1-ch03-013",
-   "theme": "licite",
-   "type": "regle",
-   "question": "Quelles sont les trois bases légales tirées de la volonté de la personne ou de la loi ?",
-   "reponse": "Le **consentement** de la personne.\nL'exécution d'un **contrat** (ou de mesures précontractuelles) auquel elle est partie.\nUne **obligation légale** du responsable.",
-   "source": "RGPD, art. 6, 1, a) à c)"
-  },
-  {
-   "id": "ue1-ch03-014",
-   "theme": "licite",
-   "type": "regle",
-   "question": "Quelles sont les trois autres bases légales d'un traitement ?",
-   "reponse": "La sauvegarde des **intérêts vitaux** d'une personne.\nUne **mission d'intérêt public**.\nLes **intérêts légitimes** du responsable, sauf si les droits de la personne prévalent.",
-   "source": "RGPD, art. 6, 1, d) à f)"
   },
   {
    "id": "ue1-ch03-015",
@@ -199,14 +175,6 @@
    "source": "RGPD, art. 4, 11) ; consid. 32"
   },
   {
-   "id": "ue1-ch03-027",
-   "theme": "licite",
-   "type": "regle",
-   "question": "La personne peut-elle retirer son consentement, et avec quel effet ?",
-   "reponse": "Oui, **à tout moment**, aussi simplement qu'elle l'a donné. Le retrait vaut pour l'avenir : il ne rend pas illicite le traitement antérieur.",
-   "source": "RGPD, art. 7, 3"
-  },
-  {
    "id": "ue1-ch03-028",
    "theme": "licite",
    "type": "regle",
@@ -229,22 +197,6 @@
    "question": "Quel est le régime des données sensibles ?",
    "reponse": "**Interdiction de principe**, sauf exceptions limitatives : consentement **explicite**, obligations du droit du travail, intérêts vitaux, données **manifestement** rendues publiques par la personne, défense en justice, médecine du travail…",
    "source": "RGPD, art. 9"
-  },
-  {
-   "id": "ue1-ch03-034",
-   "theme": "licite",
-   "type": "regle",
-   "question": "Quelles données sensibles touchent aux opinions et aux appartenances ?",
-   "reponse": "L'origine raciale ou ethnique, les opinions politiques, les convictions religieuses ou philosophiques, l'appartenance syndicale.",
-   "source": "RGPD, art. 9, 1"
-  },
-  {
-   "id": "ue1-ch03-035",
-   "theme": "licite",
-   "type": "regle",
-   "question": "Quelles données sensibles touchent au corps et à l'intimité ?",
-   "reponse": "Les données génétiques, biométriques (pour identifier une personne), de santé, et celles sur la vie ou l'orientation sexuelle.",
-   "source": "RGPD, art. 9, 1"
   },
   {
    "id": "ue1-ch03-037",
@@ -279,14 +231,6 @@
    "source": "RGPD, art. 12, 3 et 5"
   },
   {
-   "id": "ue1-ch03-041",
-   "theme": "droits",
-   "type": "regle",
-   "question": "Que permet le droit de rectification ?",
-   "reponse": "Faire **corriger** sans tarder les données inexactes et **compléter** les données incomplètes.",
-   "source": "RGPD, art. 16"
-  },
-  {
    "id": "ue1-ch03-042",
    "theme": "droits",
    "type": "regle",
@@ -301,22 +245,6 @@
    "question": "Quand le responsable peut-il refuser l'effacement ?",
    "reponse": "Si la conservation est nécessaire à la liberté d'expression et d'information, au respect d'une **obligation légale**, à des archives ou à la recherche, ou à la **défense de droits en justice**.",
    "source": "RGPD, art. 17, 3"
-  },
-  {
-   "id": "ue1-ch03-045",
-   "theme": "droits",
-   "type": "regle",
-   "question": "Qu'est-ce que le droit à la limitation du traitement ?",
-   "reponse": "Faire **geler** les données : conservées mais plus utilisées, le temps de vérifier leur exactitude ou une opposition, ou à la place d'un effacement.",
-   "source": "RGPD, art. 18"
-  },
-  {
-   "id": "ue1-ch03-046",
-   "theme": "droits",
-   "type": "regle",
-   "question": "À quelles conditions joue le droit à la portabilité ?",
-   "reponse": "Traitement **automatisé** fondé sur le **consentement** ou le **contrat**, et données que la personne a **elle-même fournies**. Elle les reçoit dans un format lisible par machine et peut les faire transmettre à un autre responsable.",
-   "source": "RGPD, art. 20"
   },
   {
    "id": "ue1-ch03-047",
@@ -343,14 +271,6 @@
    "source": "RGPD, art. 12, 15, 17 ; C. com., L. 123-22"
   },
   {
-   "id": "ue1-ch03-052",
-   "theme": "conformite",
-   "type": "regle",
-   "question": "Que signifie la protection des données dès la conception et par défaut ?",
-   "reponse": "Intégrer la protection **dès le projet** (pseudonymisation, minimisation), et ne traiter **par défaut** que les données nécessaires, sans action de l'utilisateur.\nEx. : géolocalisation désactivée par défaut.",
-   "source": "RGPD, art. 25"
-  },
-  {
    "id": "ue1-ch03-053",
    "theme": "conformite",
    "type": "regle",
@@ -373,14 +293,6 @@
    "question": "Que doit prévoir le contrat entre le responsable et son sous-traitant ?",
    "reponse": "Traitement sur **instructions** documentées ; **confidentialité** ; **sécurité** ; restitution ou destruction des données en **fin de contrat**.",
    "source": "RGPD, art. 28, 3"
-  },
-  {
-   "id": "ue1-ch03-056",
-   "theme": "conformite",
-   "type": "regle",
-   "question": "Qu'est-ce qu'une violation de données personnelles ?",
-   "reponse": "Une atteinte à la sécurité qui entraîne la **destruction**, la **perte**, l'**altération**, la **divulgation** ou l'**accès non autorisé** à des données.\nEx. : piratage, ordinateur volé, e-mail mal adressé.",
-   "source": "RGPD, art. 4, 12)"
   },
   {
    "id": "ue1-ch03-058",
@@ -421,14 +333,6 @@
    "question": "Quand une analyse d'impact (AIPD) est-elle obligatoire ?",
    "reponse": "Avant un traitement à **risque élevé**, notamment : profilage produisant des effets importants ; données sensibles ou pénales à **grande échelle** ; surveillance systématique à grande échelle d'un lieu public.",
    "source": "RGPD, art. 35, 1 et 3"
-  },
-  {
-   "id": "ue1-ch03-063",
-   "theme": "conformite",
-   "type": "regle",
-   "question": "Que contient une AIPD, et que faire si le risque reste élevé ?",
-   "reponse": "Description, nécessité et proportionnalité, évaluation des risques, mesures prévues. Risque résiduel élevé : **consulter la CNIL avant** de lancer le traitement.",
-   "source": "RGPD, art. 35, 7 et 36"
   },
   {
    "id": "ue1-ch03-064",
@@ -503,14 +407,6 @@
    "source": "RGPD, art. 83, 5 et 6"
   },
   {
-   "id": "ue1-ch03-075",
-   "theme": "sanctions",
-   "type": "regle",
-   "question": "Qu'est-ce que la procédure de sanction simplifiée de la CNIL ?",
-   "reponse": "Pour les affaires simples : rappel à l'ordre, amende jusqu'à **20 000 €**, astreinte jusqu'à 100 € par jour (**100 000 €** et 500 € par jour si le CA mondial dépasse 50 M€). La sanction n'est pas rendue publique.",
-   "source": "Loi 78-17, art. 22-1"
-  },
-  {
    "id": "ue1-ch03-077",
    "theme": "sanctions",
    "type": "regle",
@@ -583,6 +479,48 @@
    "question": "La SAS FITMOOV édite une application gratuite de coaching sportif. Pour créer son compte, l'utilisateur doit cocher la case « J'accepte que mes données de géolocalisation soient partagées avec nos partenaires publicitaires » ; sans cette case, l'inscription est bloquée. M. Diallo coche la case, puis découvre qu'il reçoit des publicités ciblées selon ses trajets. FITMOOV répond qu'il a donné son consentement par un acte positif clair.\n\n**Le partage des données de M. Diallo est-il licite ?**",
    "reponse": "**Problème** : un consentement exigé pour accéder à un service, alors qu'il n'est pas nécessaire à ce service, est-il valable ?\n**Règle** : le consentement doit être libre, spécifique, éclairé et univoque, exprimé par un acte positif clair (art. 4 et 7). Il n'est en principe pas libre quand l'exécution d'un contrat ou la fourniture d'un service est subordonnée à un consentement au traitement de données qui n'est pas nécessaire à ce service (art. 7 § 4). Sans consentement valable, le traitement n'a pas de base légale et il est illicite.\n**Application** : M. Diallo a bien coché la case : l'acte positif existe. Mais le partage de sa géolocalisation avec des annonceurs n'est pas nécessaire au coaching sportif, et refuser bloque l'inscription : le consentement n'est pas libre.\n**Conclusion** : partage illicite. FITMOOV doit le cesser, rendre la case facultative et séparée, et effacer les données partagées sans base. M. Diallo peut saisir la CNIL (amende jusqu'à 20 M€ ou 4 % du CA) et demander réparation de son préjudice.\n**Piège** : « il a coché, donc il a consenti » : l'acte positif ne suffit pas. Vérifie les quatre qualités, et d'abord la liberté : pas de chantage au service.",
    "source": "RGPD, art. 4 (11), 6, 7, 82, 83",
+   "quizSeulement": true
+  },
+  {
+   "id": "ue1-ch03-096",
+   "theme": "licite",
+   "type": "memo",
+   "question": "Quel mémo pour les six bases légales d'un traitement ?",
+   "reponse": "**C C O V P L** : « **C**e **C**ommerçant **O**btient **V**os **P**récieuses **L**istes. »\n**C**onsentement ; **C**ontrat (ou mesures précontractuelles) ; **O**bligation légale ; intérêts **V**itaux ; mission d'intérêt **P**ublic ; intérêts **L**égitimes, sauf si les droits de la personne prévalent.\nUne seule suffit, choisie avant le traitement.",
+   "source": "RGPD, art. 6"
+  },
+  {
+   "id": "ue1-ch03-097",
+   "theme": "droits",
+   "type": "memo",
+   "question": "Quel mémo pour les droits de la personne et le délai de réponse ?",
+   "reponse": "**I A R P E L O** : « **I a Rien, PELO !** »\nInformation, Accès, Rectification, Portabilité, Effacement, Limitation, Opposition.\nLa réponse : « **Un mois, deux de rab, zéro euro, et toujours un pourquoi** » : un mois, prolongeable de deux si la demande est complexe (en prévenant), gratuit, refus motivé.",
+   "source": "RGPD, art. 12 à 21"
+  },
+  {
+   "id": "ue1-ch03-098",
+   "theme": "sanctions",
+   "type": "memo",
+   "question": "Quel mémo pour la CNIL : ses missions, et qui décide quoi ?",
+   "reponse": "« **Les IaCs Anticipent** » : **I**nformer, **a**ccompagner, **C**ontrôler, **s**anctionner, **A**nticiper les innovations.\nAprès un contrôle : le **président** est le **mini-boss** (avertissement, mise en demeure : jamais de dégâts) ; la **formation restreinte** est le **boss final** (rappel à l'ordre, injonction sous astreinte, limitation, amende).",
+   "source": "Loi 78-17, art. 8 et 20"
+  },
+  {
+   "id": "ue1-ch03-099",
+   "theme": "droits",
+   "type": "cas",
+   "question": "En janvier N, M. Leroy, ancien client de l'agence VOYAGIA, lui demande la copie de ses données ; VOYAGIA la lui envoie gratuitement trois semaines plus tard. M. Leroy envoie ensuite chaque lundi, pendant dix semaines, exactement la même demande. Agacé, le directeur décide de ne plus répondre du tout : « il a déjà tout reçu ».\n\n**VOYAGIA peut-elle ignorer ces demandes ?**",
+   "reponse": "**Problème** : le responsable peut-il ne pas répondre à des demandes d'accès répétées ?\n**Règle** : le responsable répond gratuitement dans un mois. Une demande manifestement infondée ou excessive, notamment par son caractère répétitif, peut être refusée ou donner lieu à des frais raisonnables ; c'est au responsable de prouver ce caractère (art. 12 § 5). S'il ne donne pas suite, il en informe la personne dans le mois, avec ses raisons et la possibilité de saisir la CNIL ou le juge (art. 12 § 4).\n**Application** : la première demande a été satisfaite. Les dix suivantes, identiques et hebdomadaires, alors que rien n'a changé dans le traitement, sont répétitives : excessives. VOYAGIA peut les refuser, mais pas en silence.\n**Conclusion** : VOYAGIA peut refuser, par une réponse motivée dans le mois qui rappelle le droit de saisir la CNIL, en gardant la preuve du caractère répétitif. Le silence pur l'expose à une plainte et à une sanction.\n**Piège** : deux erreurs : « toute demande doit être satisfaite » (faux, l'abus peut être refusé) et « refuser, c'est ne pas répondre » (faux, le refus est motivé et prouvé). Toujours un pourquoi.",
+   "source": "RGPD, art. 12, 15",
+   "quizSeulement": true
+  },
+  {
+   "id": "ue1-ch03-100",
+   "theme": "sanctions",
+   "type": "cas",
+   "question": "Après un contrôle, la présidente de la CNIL met en demeure la SARL PROSPECTA, qui démarche des particuliers par téléphone, de fixer une durée de conservation et de supprimer sous deux mois les données des prospects inactifs depuis plus de trois ans. Le gérant range le courrier : « Ce n'est pas une sanction, il n'y a pas d'amende : on verra plus tard. »\n\n**Que risque PROSPECTA si elle ne fait rien ?**",
+   "reponse": "**Problème** : une mise en demeure de la CNIL, qui n'est pas une sanction, peut-elle être ignorée sans risque ?\n**Règle** : le président de la CNIL peut adresser un avertissement (traitement en projet) ou une mise en demeure de se conformer dans un délai (traitement en place) : ce sont des mesures correctrices, pas des sanctions. Si la mise en demeure n'est pas respectée, il saisit la formation restreinte, qui peut prononcer un rappel à l'ordre, une injonction sous astreinte jusqu'à 100 000 € par jour, la limitation ou l'interdiction du traitement et une amende jusqu'à 20 M€ ou 4 % du CA mondial, décision qui peut être rendue publique.\n**Application** : PROSPECTA garde sans limite des données de prospects : manquement au principe de limitation de la conservation. Le délai de deux mois court. Ne rien faire, c'est passer du mini-boss au boss final.\n**Conclusion** : PROSPECTA doit se conformer dans les deux mois et pouvoir le prouver. Sinon : saisine de la formation restreinte et sanction, potentiellement publique.\n**Piège** : « pas une sanction » ne veut pas dire « pas de risque ». La mise en demeure est le dernier checkpoint avant le boss.",
+   "source": "Loi 78-17, art. 20 ; RGPD, art. 5, 58, 83",
    "quizSeulement": true
   }
  ]

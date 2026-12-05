@@ -35,28 +35,12 @@
  },
  "cards": [
   {
-   "id": "ue1-ch01-001",
-   "theme": "formation",
-   "type": "regle",
-   "question": "Comment se forme un contrat ?",
-   "reponse": "Par la rencontre d'une offre et d'une acceptation par lesquelles les parties manifestent leur volonté de s'engager.",
-   "source": "Art. 1113"
-  },
-  {
    "id": "ue1-ch01-002",
    "theme": "formation",
    "type": "regle",
    "question": "Quelles sont les deux exigences d'une offre ?",
    "reponse": "1. Comporter les éléments essentiels du contrat envisagé.\n2. Exprimer la volonté de son auteur d'être lié en cas d'acceptation.",
    "source": "Art. 1114"
-  },
-  {
-   "id": "ue1-ch01-006",
-   "theme": "formation",
-   "type": "regle",
-   "question": "Combien de temps l'offre doit-elle être maintenue après réception ?",
-   "reponse": "Jusqu'à l'expiration du délai fixé ou, à défaut, pendant un délai raisonnable.",
-   "source": "Art. 1116"
   },
   {
    "id": "ue1-ch01-012",
@@ -105,22 +89,6 @@
    "question": "Une offre « valable 15 jours » est retirée au 5e jour. Le destinataire accepte au 10e. Y a-t-il un contrat ?",
    "reponse": "Non : le retrait empêche le contrat de se former.\nMais il est fautif : dommages-intérêts, sans les gains attendus du contrat.",
    "source": "Art. 1116"
-  },
-  {
-   "id": "ue1-ch01-025",
-   "theme": "validite",
-   "type": "regle",
-   "question": "Quelles sont les trois conditions de validité du contrat ?",
-   "reponse": "Le consentement des parties, leur capacité, et un contenu licite et certain.",
-   "source": "Art. 1128"
-  },
-  {
-   "id": "ue1-ch01-026",
-   "theme": "validite",
-   "type": "regle",
-   "question": "Quels sont les trois vices du consentement ?",
-   "reponse": "L'erreur, le dol et la violence.",
-   "source": "Art. 1130"
   },
   {
    "id": "ue1-ch01-027",
@@ -195,36 +163,12 @@
    "source": "Art. 1112-1, 1137"
   },
   {
-   "id": "ue1-ch01-042",
-   "theme": "validite",
-   "type": "regle",
-   "question": "Définis la violence.",
-   "reponse": "Une contrainte qui fait craindre à une partie un mal considérable pour elle, sa fortune ou ses proches.",
-   "source": "Art. 1140"
-  },
-  {
    "id": "ue1-ch01-049",
    "theme": "validite",
    "type": "regle",
    "question": "Quel est le délai de l'action en nullité pour vice du consentement ?",
    "reponse": "Cinq ans.",
    "source": "Art. 2224"
-  },
-  {
-   "id": "ue1-ch01-050",
-   "theme": "validite",
-   "type": "regle",
-   "question": "Quelle différence entre capacité et pouvoir ?",
-   "reponse": "La capacité est l'aptitude à contracter. Le pouvoir est le droit d'agir pour autrui.",
-   "source": "Art. 1145, 1153"
-  },
-  {
-   "id": "ue1-ch01-060",
-   "theme": "validite",
-   "type": "regle",
-   "question": "Quand un contrat onéreux est-il nul pour défaut de contrepartie ?",
-   "reponse": "Lorsque, à sa formation, la contrepartie convenue est illusoire ou dérisoire.",
-   "source": "Art. 1169"
   },
   {
    "id": "ue1-ch01-061",
@@ -315,14 +259,6 @@
    "source": "Art. 1156"
   },
   {
-   "id": "ue1-ch01-092",
-   "theme": "sanctions",
-   "type": "regle",
-   "question": "Quels sont les cinq remèdes du créancier en cas d'inexécution ?",
-   "reponse": "Refus ou suspension de sa prestation, exécution forcée, réduction du prix, résolution, réparation.",
-   "source": "Art. 1217"
-  },
-  {
    "id": "ue1-ch01-094",
    "theme": "sanctions",
    "type": "regle",
@@ -363,14 +299,6 @@
    "source": "Art. 1223"
   },
   {
-   "id": "ue1-ch01-102",
-   "theme": "sanctions",
-   "type": "regle",
-   "question": "Quelles sont les trois voies de la résolution ?",
-   "reponse": "La clause résolutoire, la notification du créancier et la décision de justice.",
-   "source": "Art. 1224"
-  },
-  {
    "id": "ue1-ch01-105",
    "theme": "sanctions",
    "type": "regle",
@@ -385,22 +313,6 @@
    "question": "Quels dommages sont réparables en cas d'inexécution ordinaire ?",
    "reponse": "Ceux prévus ou prévisibles à la conclusion du contrat.",
    "source": "Art. 1231-3"
-  },
-  {
-   "id": "ue1-ch01-116",
-   "theme": "sanctions",
-   "type": "regle",
-   "question": "Quelle exception à la limite du dommage prévisible ?",
-   "reponse": "La faute lourde ou dolosive.",
-   "source": "Art. 1231-3"
-  },
-  {
-   "id": "ue1-ch01-118",
-   "theme": "sanctions",
-   "type": "regle",
-   "question": "Quelles sont les conditions de la force majeure contractuelle ?",
-   "reponse": "Un événement échappant au contrôle du débiteur, qui ne pouvait être raisonnablement prévu à la conclusion, dont les effets ne peuvent être évités, et qui empêche l'exécution.",
-   "source": "Art. 1218"
   },
   {
    "id": "ue1-ch01-124",
@@ -491,22 +403,6 @@
    "source": "Art. 1231-1, 1240"
   },
   {
-   "id": "ue1-ch01-139",
-   "theme": "sanctions",
-   "type": "regle",
-   "question": "La cuisine commandée n'est pas terminée. Le client veut faire pression sans rompre. Que lui conseiller ?",
-   "reponse": "L'exception d'inexécution : il retient le solde tant que le menuisier n'a pas fini.\nCondition : une inexécution suffisamment grave.",
-   "source": "Art. 1219"
-  },
-  {
-   "id": "ue1-ch01-142",
-   "theme": "sanctions",
-   "type": "regle",
-   "question": "Le chantier est abandonné depuis trois mois, sans clause résolutoire. Comment le client sort-il du contrat ?",
-   "reponse": "Par notification : mise en demeure, puis lettre de résolution motivée, à ses risques.\nOu en demandant la résolution au juge.",
-   "source": "Art. 1226, 1227"
-  },
-  {
    "id": "ue1-ch01-144",
    "theme": "sanctions",
    "type": "regle",
@@ -531,14 +427,6 @@
    "source": "Art. 1170 ; Chronopost"
   },
   {
-   "id": "ue1-ch01-152",
-   "theme": "reste",
-   "type": "regle",
-   "question": "À quels moments s'applique la bonne foi ?",
-   "reponse": "À la négociation, à la formation et à l'exécution.",
-   "source": "Art. 1104"
-  },
-  {
    "id": "ue1-ch01-158",
    "theme": "reste",
    "type": "regle",
@@ -561,14 +449,6 @@
    "question": "Quels indices peuvent révéler une rupture fautive des pourparlers ?",
    "reponse": "Négociations avancées et longues, rupture soudaine, absence de motif, déloyauté, frais engagés.",
    "source": "Jurisprudence"
-  },
-  {
-   "id": "ue1-ch01-162",
-   "theme": "reste",
-   "type": "regle",
-   "question": "Quelle responsabilité entraîne une rupture fautive des pourparlers ?",
-   "reponse": "Une responsabilité extracontractuelle, car aucun contrat n'est conclu.",
-   "source": "Art. 1112, 1240"
   },
   {
    "id": "ue1-ch01-165",
@@ -603,14 +483,6 @@
    "source": "Art. 1123"
   },
   {
-   "id": "ue1-ch01-177",
-   "theme": "reste",
-   "type": "regle",
-   "question": "Qu'est-ce qu'une promesse unilatérale ?",
-   "reponse": "Un contrat par lequel le promettant donne au bénéficiaire le droit d'opter pour un contrat dont les éléments essentiels sont déterminés.",
-   "source": "Art. 1124"
-  },
-  {
    "id": "ue1-ch01-179",
    "theme": "reste",
    "type": "regle",
@@ -625,22 +497,6 @@
    "question": "Quelle différence essentielle entre pacte et promesse ?",
    "reponse": "Dans le pacte, le promettant reste libre de contracter. Dans la promesse, il a déjà consenti.",
    "source": "Art. 1123, 1124"
-  },
-  {
-   "id": "ue1-ch01-191",
-   "theme": "reste",
-   "type": "regle",
-   "question": "Stipulation pour autrui : quel droit a le bénéficiaire ?",
-   "reponse": "Un droit direct contre le promettant.",
-   "source": "Art. 1206"
-  },
-  {
-   "id": "ue1-ch01-198",
-   "theme": "reste",
-   "type": "regle",
-   "question": "Quelles sont les conditions de l'imprévision ?",
-   "reponse": "1. Changement de circonstances imprévisible à la conclusion.\n2. Exécution excessivement onéreuse.\n3. Risque non accepté par la partie.",
-   "source": "Art. 1195"
   },
   {
    "id": "ue1-ch01-199",
@@ -681,14 +537,6 @@
    "question": "Malgré un pacte de préférence, un bailleur vend son local à un tiers qui ignorait tout. Que peut faire le locataire bénéficiaire ?",
    "reponse": "Demander des dommages-intérêts au bailleur.\nNi nullité ni substitution : le tiers ne connaissait pas le pacte.",
    "source": "Art. 1123"
-  },
-  {
-   "id": "ue1-ch01-217",
-   "theme": "reste",
-   "type": "regle",
-   "question": "Un dirigeant promet que sa société signera un bail. La société refuse. Quelles conséquences ?",
-   "reponse": "C'est un porte-fort : le dirigeant doit des dommages-intérêts.\nLa société, elle, n'est pas engagée.",
-   "source": "Art. 1204"
   },
   {
    "id": "ue1-ch01-219",
@@ -811,6 +659,48 @@
    "question": "Le 1er avril N, la SAS ORIA consent à M. Faure une promesse unilatérale de vente de son local commercial pour 300 000 €, avec une option à lever avant le 30 juin. Le 15 mai, ORIA, qui a reçu une meilleure offre, écrit à M. Faure qu'elle retire sa promesse. Le 2 juin, M. Faure lève l'option par lettre recommandée et demande la signature de l'acte. ORIA répond qu'il ne pourra obtenir que des dommages-intérêts.\n\n**M. Faure peut-il obtenir la vente ?**",
    "reponse": "**Problème** : le promettant qui se rétracte pendant le délai d'option empêche-t-il la formation de la vente ?\n**Règle** : dans la promesse unilatérale, le promettant a déjà consenti au contrat ; le bénéficiaire n'a plus qu'à lever l'option. La révocation de la promesse pendant le délai d'option n'empêche pas la formation du contrat promis (art. 1124 al. 2), dont l'exécution forcée peut être demandée.\n**Application** : ORIA s'est rétractée le 15 mai, avant la fin du délai. M. Faure a levé l'option le 2 juin, avant le 30 juin : la levée est régulière.\n**Conclusion** : la vente est formée le 2 juin. M. Faure peut exiger la signature de l'acte et le transfert du local (exécution forcée), plus des dommages-intérêts pour le retard.\n**Piège** : la réponse d'ORIA reprend l'ancienne jurisprudence (dommages-intérêts seulement), abandonnée par la réforme de 2016. Ne confonds pas avec le pacte de préférence, où le promettant reste libre de ne pas contracter.",
    "source": "Art. 1123, 1124 ; 3e civ., 23 juin 2021",
+   "quizSeulement": true
+  },
+  {
+   "id": "ue1-ch01-242",
+   "theme": "sanctions",
+   "type": "memo",
+   "question": "Quel mémo pour les cinq remèdes du créancier face à une inexécution ?",
+   "reponse": "**Combo E-E-R-R-R !**, comme une manette de jeu de baston :\n**E**xception d'inexécution (je suspends ma prestation), **E**xécution forcée, **R**éduction du prix, **R**ésolution, **R**éparation (dommages-intérêts).\nLes remèdes compatibles se cumulent ; les dommages-intérêts peuvent toujours s'ajouter.",
+   "source": "Art. 1217"
+  },
+  {
+   "id": "ue1-ch01-243",
+   "theme": "sanctions",
+   "type": "memo",
+   "question": "Quel mémo pour les trois façons d'obtenir la résolution du contrat ?",
+   "reponse": "**Trois façons de quitter la partie** :\nla **clause** résolutoire, la sortie de secours prévue d'avance ;\nla **notification**, le *rage quit* : après mise en demeure, à tes risques ;\nle **juge**, l'arbitre qui tranche.",
+   "source": "Art. 1224 à 1230"
+  },
+  {
+   "id": "ue1-ch01-244",
+   "theme": "reste",
+   "type": "memo",
+   "question": "Quel mémo pour l'imprévision ?",
+   "reponse": "**I O R** : « **I**mprévu, **O**néreux, **R**isque pas pris. »\nChangement de circonstances **imprévisible** à la conclusion, exécution **excessivement onéreuse**, risque **non accepté**.\nPendant la renégo, le serveur tourne : **on continue d'exécuter**. Pas d'accord : le juge révise ou met fin.",
+   "source": "Art. 1195"
+  },
+  {
+   "id": "ue1-ch01-245",
+   "theme": "reste",
+   "type": "cas",
+   "question": "Depuis N−2, la société IMPRIMA loue à la SARL PAPYRUS une presse numérique, 2 000 € par mois. Le contrat prévoit : « À défaut de paiement, huit jours après une mise en demeure restée sans effet, le contrat sera résolu de plein droit. » Pendant un an, PAPYRUS paie souvent avec deux ou trois semaines de retard, sans aucune réaction d'IMPRIMA. Le 6 mars N, IMPRIMA, qui a trouvé un locataire prêt à payer plus cher, met PAPYRUS en demeure ; PAPYRUS paie le 15 mars, un jour après le délai. IMPRIMA invoque la clause résolutoire. PAPYRUS, elle, demande au juge de baisser le loyer, qu'elle trouve excessif.\n\n**Que peut décider le juge sur ces deux demandes ?**",
+   "reponse": "**Problème** : la bonne foi permet-elle au juge de paralyser une clause résolutoire, et de modifier le prix convenu ?\n**Règle** : les contrats sont exécutés de bonne foi (art. 1104). Le juge peut sanctionner l'usage déloyal d'une prérogative contractuelle, comme une clause résolutoire mise en œuvre de mauvaise foi. Mais il ne peut pas porter atteinte à la substance des droits et obligations convenus : ni réécrire le contrat, ni baisser un prix (Com., 10 juillet 2007, Les Maréchaux).\n**Application** : IMPRIMA a toléré un an de retards bien plus longs, puis invoque la clause pour un jour de retard, dans le seul but de relouer plus cher : mise en œuvre déloyale. Le loyer de 2 000 € est une obligation convenue, il relève de la substance du contrat.\n**Conclusion** : le juge peut écarter la clause résolutoire : le contrat continue. Il refuse en revanche de baisser le loyer.\n**Piège** : la bonne foi sanctionne la façon d'exercer un droit, jamais le contenu du contrat. Deux demandes, deux réponses opposées.",
+   "source": "Art. 1104, 1225 ; Com., 10 juillet 2007 (Les Maréchaux)",
+   "quizSeulement": true
+  },
+  {
+   "id": "ue1-ch01-246",
+   "theme": "reste",
+   "type": "cas",
+   "question": "En N−3, M. Vidal consent à la SARL ATELIER BOIS, sa locataire, un pacte de préférence sur l'entrepôt qu'elle occupe. En N−1, le gérant d'ATELIER BOIS lui écrit qu'il n'a « pas les moyens d'acheter avant longtemps ». En mai N, sans rien proposer à sa locataire, M. Vidal vend l'entrepôt 400 000 € à la société LOGIMAX : elle a lu le bail et connaît le pacte, et M. Vidal lui a montré le courriel du gérant. En juin N, ATELIER BOIS, qui vient d'obtenir un prêt, demande à être substituée à LOGIMAX.\n\n**ATELIER BOIS peut-elle obtenir la substitution ?**",
+   "reponse": "**Problème** : le bénéficiaire d'un pacte de préférence violé peut-il prendre la place d'un acquéreur qui connaissait seulement l'existence du pacte ?\n**Règle** : le bénéficiaire d'un pacte violé obtient réparation de son préjudice. Il peut aussi agir en nullité ou demander à être substitué au tiers, mais seulement si le tiers connaissait à la fois l'existence du pacte et l'intention du bénéficiaire de s'en prévaloir (art. 1123 al. 2 ; Ch. mixte, 26 mai 2006).\n**Application** : M. Vidal a vendu sans proposer d'abord l'entrepôt à sa locataire : le pacte est violé. LOGIMAX connaissait le pacte, mais rien ne lui indiquait qu'ATELIER BOIS voulait s'en prévaloir : le courriel qu'on lui a montré disait le contraire.\n**Conclusion** : ni substitution ni nullité. ATELIER BOIS peut seulement demander des dommages-intérêts à M. Vidal.\n**Piège** : connaître le pacte ne suffit pas : il faut aussi connaître l'intention du bénéficiaire. Le tiers qui hésite peut lever le doute par l'action interrogatoire.",
+   "source": "Art. 1123 ; Ch. mixte, 26 mai 2006",
    "quizSeulement": true
   }
  ]
