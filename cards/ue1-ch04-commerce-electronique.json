@@ -789,6 +789,33 @@
    "question": "Qu'est-ce qu'une IA à haut risque, et quand ses obligations s'appliquent-elles ?",
    "reponse": "Une IA à fort impact sur la santé, la sécurité ou les droits fondamentaux (recrutement, éducation, crédit, justice). Obligations (gestion des risques, contrôle humain) reportées au **2 décembre 2027** par l'omnibus de 2026.",
    "source": "AI Act, art. 6 ; règl. (UE) 2026/1744"
+  },
+  {
+   "id": "ue1-ch04-094",
+   "theme": "commande",
+   "type": "cas",
+   "question": "La SARL LE COMPTOIR, restaurant, achète ses fournitures sur la plateforme du grossiste PROXIMAG, réservée aux professionnels. À l'ouverture de son compte, elle a accepté des conditions générales qui prévoient : « Entre professionnels, la commande est ferme dès le clic sur Commander, sans récapitulatif préalable. » Le 10 mai N, le gérant commande par erreur 100 cartons de serviettes au lieu de 10, pour 3 000 €. Il refuse de payer : le contrat n'a pas été valablement conclu, faute de « double clic ».\n\n**LE COMPTOIR est-il engagé ?**",
+   "reponse": "**Problème** : le contrat électronique conclu sans récapitulatif ni double clic est-il valable entre professionnels ?\n**Règle** : le contrat électronique n'est valablement conclu que si le client a pu vérifier le détail de sa commande et son prix total, et corriger ses erreurs, avant de la confirmer (art. 1127-2). Mais entre professionnels, une convention peut écarter cette exigence et les informations sur les étapes de la commande (art. 1127-3). Jamais face à un consommateur.\n**Application** : LE COMPTOIR et PROXIMAG sont deux professionnels ; la clause dérogatoire a été acceptée à l'ouverture du compte. L'absence de récapitulatif est donc permise. L'erreur de quantité vient de la seule négligence du gérant.\n**Conclusion** : LE COMPTOIR est engagé et doit payer les 3 000 €. Il peut seulement négocier un retour avec PROXIMAG.\n**Piège** : le double clic n'est pas d'ordre public entre professionnels. Avant d'annuler une commande en ligne, qualifie les parties : pro ou conso ?",
+   "source": "Art. 1127-1, 1127-2, 1127-3",
+   "quizSeulement": true
+  },
+  {
+   "id": "ue1-ch04-095",
+   "theme": "apres",
+   "type": "cas",
+   "question": "La SARL L'ATELIER, salon de coiffure de 3 salariés, commande le 2 février N sur le site de la société WEBFLASH la création de son site internet, pour 2 400 €. Le 9 février, la gérante trouve moins cher ailleurs et écrit à WEBFLASH qu'elle exerce son droit de rétractation de 14 jours : « une entreprise de moins de 5 salariés, qui achète hors de son activité principale, est protégée comme un consommateur ».\n\n**L'ATELIER peut-il se rétracter ?**",
+   "reponse": "**Problème** : une petite entreprise qui contracte en ligne, hors de son activité principale, bénéficie-t-elle du droit de rétractation ?\n**Règle** : le droit de rétractation de 14 jours protège le consommateur, personne physique, pour un contrat à distance ou hors établissement avec un professionnel. Il est étendu au professionnel d'au plus 5 salariés, pour un contrat hors de son activité principale, mais seulement si le contrat est conclu hors établissement, par exemple après démarchage dans ses locaux (art. L. 221-3 C. consom.).\n**Application** : L'ATELIER est une société, pas un consommateur. Elle a bien 3 salariés, et un site internet sort de son activité de coiffure. Mais elle a commandé en ligne : c'est un contrat à distance, pas hors établissement.\n**Conclusion** : pas de droit de rétractation. Le contrat reste ferme, sauf faculté de résiliation prévue par les CGV de WEBFLASH.\n**Piège** : la gérante coche deux conditions sur trois. L'extension aux petites entreprises ne vaut que hors établissement : un démarcheur dans le salon, oui ; une commande sur un site, non.",
+   "source": "C. consom., art. liminaire, L. 221-3, L. 221-18",
+   "quizSeulement": true
+  },
+  {
+   "id": "ue1-ch04-096",
+   "theme": "domaine",
+   "type": "cas",
+   "question": "La société ORLAN SPORT a déposé en N−5 la marque « Orlan » à l'INPI pour des vêtements de sport ; la marque n'est pas connue du grand public. En N−1, M. Orlan, caviste, enregistre le nom de domaine orlan.fr pour vendre son vin en ligne. ORLAN SPORT le met en demeure de lui transférer le nom de domaine et menace de l'assigner en contrefaçon.\n\n**ORLAN SPORT peut-elle obtenir le nom de domaine et la condamnation de M. Orlan ?**",
+   "reponse": "**Problème** : l'enregistrement d'un nom de domaine identique à une marque, pour d'autres produits, porte-t-il atteinte à la marque ?\n**Règle** : le nom de domaine est attribué au premier qui le demande. Il peut être contesté s'il porte atteinte à un droit de propriété intellectuelle, comme une marque, ou s'il est enregistré sans intérêt légitime et de mauvaise foi (art. L. 45-2 CPCE). La marque n'est protégée que pour les produits et services désignés au dépôt et les produits similaires (principe de spécialité), sauf marque renommée.\n**Application** : vin et vêtements de sport ne sont pas des produits similaires, et « Orlan » n'est pas une marque renommée : pas de contrefaçon. M. Orlan utilise son propre nom pour une activité réelle : intérêt légitime, bonne foi.\n**Conclusion** : ORLAN SPORT ne peut ni obtenir le transfert du nom de domaine ni faire condamner M. Orlan. Premier arrivé, premier servi.\n**Piège** : « même nom = contrefaçon » est faux : vérifie toujours les produits désignés au dépôt (spécialité) et la renommée de la marque.",
+   "source": "CPI, art. L. 713-2, L. 713-3 ; CPCE, art. L. 45-2",
+   "quizSeulement": true
   }
  ]
 }
