@@ -1,0 +1,182 @@
+{
+ "note": "Cartes retirées de l'app le 2026-12-05 (doublons, arrêts de nuance, points périphériques pour un cas). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient.",
+ "deck": "ue1-ch03",
+ "cards": [
+  {
+   "id": "ue1-ch03-008",
+   "theme": "champ",
+   "type": "regle",
+   "question": "Que retient l'arrêt Wirtschaftsakademie (CJUE, 5 juin 2018) ?",
+   "reponse": "La notion de responsable est **large** : l'administrateur d'une page sur un réseau social est **responsable conjoint** avec le réseau des données de ses visiteurs.",
+   "source": "CJUE, 5 juin 2018, C-210/16 ; RGPD, art. 26"
+  },
+  {
+   "id": "ue1-ch03-019",
+   "theme": "licite",
+   "type": "regle",
+   "question": "Que signifie le principe d'exactitude ?",
+   "reponse": "Les données sont **exactes** et, si nécessaire, tenues à jour. Les données inexactes sont rectifiées ou effacées sans tarder.",
+   "source": "RGPD, art. 5, 1, d)"
+  },
+  {
+   "id": "ue1-ch03-021",
+   "theme": "licite",
+   "type": "regle",
+   "question": "Que recouvre le principe d'intégrité et de confidentialité ?",
+   "reponse": "La **sécurité** : des mesures techniques et organisationnelles contre l'accès non autorisé, la perte, la destruction ou l'altération des données.",
+   "source": "RGPD, art. 5, 1, f) et 32"
+  },
+  {
+   "id": "ue1-ch03-022",
+   "theme": "licite",
+   "type": "regle",
+   "question": "Qu'est-ce que le principe d'accountability ?",
+   "reponse": "Le responsable doit respecter le RGPD **et pouvoir le démontrer** : documentation, registre, analyses d'impact, contrats.",
+   "source": "RGPD, art. 5, 2 et 24"
+  },
+  {
+   "id": "ue1-ch03-023",
+   "theme": "licite",
+   "type": "regle",
+   "question": "Qu'exigent la loyauté et la transparence d'un traitement ?",
+   "reponse": "Pas de collecte cachée. Une information **concise, claire et aisément accessible** : une longue politique de confidentialité éparpillée ne suffit pas.",
+   "source": "RGPD, art. 5, 1, a) et 12"
+  },
+  {
+   "id": "ue1-ch03-029",
+   "theme": "licite",
+   "type": "regle",
+   "question": "Que retient l'arrêt Planet49 (CJUE, 1er octobre 2019) ?",
+   "reponse": "Une **case précochée** ne permet pas de recueillir un consentement valable : il faut un acte actif de la personne.",
+   "source": "CJUE, 1er oct. 2019, C-673/17"
+  },
+  {
+   "id": "ue1-ch03-030",
+   "theme": "licite",
+   "type": "regle",
+   "question": "Que retient la décision Google LLC (Conseil d'État, 19 juin 2020) ?",
+   "reponse": "Elle confirme l'amende CNIL de **50 M€** : information éparpillée et peu accessible, consentement à la publicité ciblée ni spécifique ni univoque (cases précochées, accord global).",
+   "source": "CE, 19 juin 2020, n° 430810"
+  },
+  {
+   "id": "ue1-ch03-036",
+   "theme": "licite",
+   "type": "regle",
+   "question": "Une entreprise peut-elle tenir un fichier des condamnations pénales de ses clients ?",
+   "reponse": "Non, sauf texte. Ces données ne sont pas « sensibles », mais leur traitement n'est possible que sous le **contrôle de l'autorité publique** ou si la **loi** l'autorise.",
+   "source": "RGPD, art. 10"
+  },
+  {
+   "id": "ue1-ch03-044",
+   "theme": "droits",
+   "type": "regle",
+   "question": "Que retient l'arrêt Google Spain (CJUE, 13 mai 2014) ?",
+   "reponse": "Un moteur de recherche peut devoir **déréférencer** des liens affichés sur le nom d'une personne, après mise en balance avec le droit du public à l'information : le droit à l'oubli.",
+   "source": "CJUE, 13 mai 2014, C-131/12"
+  },
+  {
+   "id": "ue1-ch03-050",
+   "theme": "droits",
+   "type": "regle",
+   "question": "Que retient l'arrêt SCHUFA (CJUE, 7 décembre 2023) ?",
+   "reponse": "Le calcul d'un **score de solvabilité** est une décision automatisée encadrée lorsqu'il joue un **rôle déterminant** dans l'octroi d'un crédit par un tiers.",
+   "source": "CJUE, 7 déc. 2023, C-634/21 ; RGPD, art. 22"
+  },
+  {
+   "id": "ue1-ch03-057",
+   "theme": "conformite",
+   "type": "regle",
+   "question": "Quand et dans quel délai notifier une violation de données à la CNIL ?",
+   "reponse": "Sauf si elle est **peu susceptible** d'engendrer un risque, dans les **72 heures** après en avoir pris connaissance. Au-delà, le retard doit être motivé.",
+   "source": "RGPD, art. 33, 1"
+  },
+  {
+   "id": "ue1-ch03-065",
+   "theme": "conformite",
+   "type": "regle",
+   "question": "Quelles sont les missions et les garanties du DPO ?",
+   "reponse": "Informer, conseiller (dont sur les AIPD), contrôler la conformité, coopérer avec la CNIL. Il est **indépendant** : pas d'instructions, pas de sanction pour ses missions.",
+   "source": "RGPD, art. 38 et 39"
+  },
+  {
+   "id": "ue1-ch03-074",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Comment la CNIL fixe-t-elle le montant d'une amende ?",
+   "reponse": "Selon la **gravité** et la **durée** du manquement, le nombre de personnes touchées, son caractère **intentionnel ou négligent**, et les mesures prises pour réduire le dommage et coopérer.",
+   "source": "RGPD, art. 83, 2"
+  },
+  {
+   "id": "ue1-ch03-076",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Quelle autorité est compétente pour un traitement transfrontalier dans l'Union ?",
+   "reponse": "L'autorité de l'**établissement principal** du responsable, dite **chef de file** (guichet unique). Elle coopère avec les autres autorités concernées.",
+   "source": "RGPD, art. 56 et 60"
+  },
+  {
+   "id": "ue1-ch03-078",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Que retient l'arrêt Österreichische Post (CJUE, 4 mai 2023) ?",
+   "reponse": "La simple violation du RGPD **ne suffit pas** : il faut prouver un dommage. Mais le dommage moral n'a pas à atteindre un **seuil de gravité**.",
+   "source": "CJUE, 4 mai 2023, C-300/21"
+  },
+  {
+   "id": "ue1-ch03-080",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Une personne peut-elle confier la défense de ses droits à une association ?",
+   "reponse": "Oui : elle **mandate** une association à but non lucratif active dans la protection des données pour réclamer auprès de la CNIL, agir en justice et demander réparation.",
+   "source": "RGPD, art. 80"
+  },
+  {
+   "id": "ue1-ch03-082",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Le détournement de la finalité d'un fichier est-il pénalement sanctionné ?",
+   "reponse": "Oui : utiliser les données pour un autre but que celui déclaré ou prévu est un délit puni de **5 ans et 300 000 €**.",
+   "source": "C. pén., art. 226-21"
+  },
+  {
+   "id": "ue1-ch03-083",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Hors RGPD, quel texte protège la vie privée, et avec quelles sanctions ?",
+   "reponse": "Le Code civil : chacun a droit au **respect de sa vie privée**. Le juge ordonne toute mesure pour faire cesser l'atteinte, et accorde des dommages-intérêts.",
+   "source": "C. civ., art. 9"
+  },
+  {
+   "id": "ue1-ch03-086",
+   "theme": "methode",
+   "type": "regle",
+   "question": "Que retient l'arrêt de la chambre sociale du 25 novembre 2020 sur l'adresse IP ?",
+   "reponse": "L'adresse IP est une **donnée personnelle** et sa collecte un traitement. La preuve illicite n'est pas écartée d'office : retenue si **indispensable** et l'atteinte **proportionnée**.",
+   "source": "Cass. soc., 25 nov. 2020, n° 17-19.523"
+  },
+  {
+   "id": "ue1-ch03-087",
+   "theme": "methode",
+   "type": "regle",
+   "question": "Que retient l'arrêt Norra Stockholm Bygg (CJUE, 2 mars 2023) ?",
+   "reponse": "Produire des données personnelles dans un procès est un traitement : le juge vérifie la **nécessité** et la **proportionnalité** de la communication (minimisation).",
+   "source": "CJUE, 2 mars 2023, C-268/21"
+  },
+  {
+   "id": "ue1-ch03-089",
+   "theme": "droits",
+   "type": "regle",
+   "question": "Que doit indiquer un formulaire de collecte sur les réponses obligatoires ?",
+   "reponse": "Quelles données sont **obligatoires** (exigées par la loi ou par le contrat) et les **conséquences d'un refus** de les fournir. En pratique : un astérisque sur chaque champ obligatoire, les autres étant facultatifs.",
+   "source": "RGPD, art. 13, 2, e)"
+  },
+  {
+   "id": "ue1-ch03-090",
+   "theme": "licite",
+   "type": "regle",
+   "question": "Que retient l'arrêt OT (CJUE, 1er août 2022) sur les données sensibles ?",
+   "reponse": "Une donnée banale qui permet de **déduire** une donnée sensible est elle-même sensible.\nEx. : le nom du conjoint, qui révèle l'orientation sexuelle.",
+   "source": "CJUE, gr. ch., 1er août 2022, C-184/20 ; RGPD, art. 9, 1"
+  }
+ ]
+}
