@@ -1,7 +1,15 @@
 {
- "note": "Cartes retirées de l'app le 2026-12-05 (doublons, arrêts de nuance, points périphériques pour un cas). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient.",
+ "note": "Cartes retirées de l'app le 2026-12-05 (doublons, arrêts de nuance, points périphériques pour un cas). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient. | Cartes retirées de l'app le 2026-12-05 (objectif 12-14/20 avec un temps de révision limité : doublons, définitions sans usage dans un cas, arrêts de nuance, détails). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient.",
  "deck": "ue1-ch03",
  "cards": [
+  {
+   "id": "ue1-ch03-005",
+   "theme": "champ",
+   "type": "regle",
+   "question": "Quel traitement de données personnelles échappe au RGPD par nature ?",
+   "reponse": "Celui fait par une personne physique pour une activité **strictement personnelle ou domestique** : le carnet d'adresses familial, les photos de vacances.",
+   "source": "RGPD, art. 2, 2, c)"
+  },
   {
    "id": "ue1-ch03-008",
    "theme": "champ",
@@ -43,6 +51,14 @@
    "source": "RGPD, art. 5, 1, a) et 12"
   },
   {
+   "id": "ue1-ch03-026",
+   "theme": "licite",
+   "type": "regle",
+   "question": "Qui doit prouver que le consentement a été donné ?",
+   "reponse": "Le **responsable du traitement**.",
+   "source": "RGPD, art. 7, 1"
+  },
+  {
    "id": "ue1-ch03-029",
    "theme": "licite",
    "type": "regle",
@@ -59,6 +75,14 @@
    "source": "CE, 19 juin 2020, n° 430810"
   },
   {
+   "id": "ue1-ch03-031",
+   "theme": "licite",
+   "type": "regle",
+   "question": "À partir de quel âge un mineur peut-il consentir seul au traitement de ses données par un service en ligne ?",
+   "reponse": "**15 ans**. Avant, il faut le consentement conjoint du mineur et du titulaire de l'autorité parentale.",
+   "source": "Loi 78-17, art. 45 ; RGPD, art. 8"
+  },
+  {
    "id": "ue1-ch03-036",
    "theme": "licite",
    "type": "regle",
@@ -73,6 +97,14 @@
    "question": "Que retient l'arrêt Google Spain (CJUE, 13 mai 2014) ?",
    "reponse": "Un moteur de recherche peut devoir **déréférencer** des liens affichés sur le nom d'une personne, après mise en balance avec le droit du public à l'information : le droit à l'oubli.",
    "source": "CJUE, 13 mai 2014, C-131/12"
+  },
+  {
+   "id": "ue1-ch03-049",
+   "theme": "droits",
+   "type": "regle",
+   "question": "Une personne peut-elle subir une décision prise uniquement par un algorithme ?",
+   "reponse": "Non si elle produit des effets juridiques ou importants, sauf **contrat**, **loi** ou **consentement explicite**. En cas de contrat ou de consentement, elle a droit à une **intervention humaine** et peut contester.",
+   "source": "RGPD, art. 22"
   },
   {
    "id": "ue1-ch03-050",
@@ -123,12 +155,28 @@
    "source": "CJUE, 4 mai 2023, C-300/21"
   },
   {
+   "id": "ue1-ch03-079",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Quand le sous-traitant doit-il réparer le dommage causé par un traitement ?",
+   "reponse": "S'il a manqué à ses **obligations propres** (sécurité, notification au responsable…) ou agi **hors des instructions** du responsable.",
+   "source": "RGPD, art. 82, 2"
+  },
+  {
    "id": "ue1-ch03-080",
    "theme": "sanctions",
    "type": "regle",
    "question": "Une personne peut-elle confier la défense de ses droits à une association ?",
    "reponse": "Oui : elle **mandate** une association à but non lucratif active dans la protection des données pour réclamer auprès de la CNIL, agir en justice et demander réparation.",
    "source": "RGPD, art. 80"
+  },
+  {
+   "id": "ue1-ch03-081",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Quelle peine encourt l'auteur d'une collecte de données par un moyen frauduleux, déloyal ou illicite ?",
+   "reponse": "**5 ans d'emprisonnement et 300 000 € d'amende**. Une société encourt une amende cinq fois plus élevée (1,5 M€).",
+   "source": "C. pén., art. 226-18 et 131-38"
   },
   {
    "id": "ue1-ch03-082",

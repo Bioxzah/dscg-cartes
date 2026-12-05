@@ -127,60 +127,12 @@
       "source": ""
     },
     {
-      "id": "ue4-ch13-011",
-      "theme": "origines",
-      "type": "regle",
-      "question": "Quelle est l'origine anglo-saxonne du mot audit ?",
-      "reponse": "*To audit* : inspecter, investiguer. L'auditeur **observe physiquement** (inventaire, visite des sites).",
-      "source": ""
-    },
-    {
-      "id": "ue4-ch13-012",
-      "theme": "origines",
-      "type": "memo",
-      "question": "Deux qualités et deux défauts de l'auditeur selon le prof ?",
-      "reponse": "Qualités : **clairvoyance** et **discernement**.\nDéfauts : **naïveté** (tout croire) et **suspicion** (ne rien croire).",
-      "source": ""
-    },
-    {
-      "id": "ue4-ch13-013",
-      "theme": "cadre",
-      "type": "regle",
-      "question": "Quel texte crée l'Ordre des experts-comptables ?",
-      "reponse": "L'**ordonnance du 19 septembre 1945**, toujours le texte de base de la profession.",
-      "source": "Ord. 45-2138"
-    },
-    {
-      "id": "ue4-ch13-014",
-      "theme": "cadre",
-      "type": "regle",
-      "question": "Qu'apporte la loi comptable du 30 avril 1983 ?",
-      "reponse": "Le référentiel comptable (le **PCG**), et l'obligation d'un document qui décrit les procédures et l'organisation comptables.",
-      "source": "Loi 83-353"
-    },
-    {
-      "id": "ue4-ch13-015",
-      "theme": "cadre",
-      "type": "regle",
-      "question": "Qu'apporte la loi de sécurité financière d'août 2003 ?",
-      "reponse": "Elle crée le **H3C**, autorité publique de contrôle des CAC, et impose au président des SA un rapport sur le contrôle interne.",
-      "source": "Loi 2003-706"
-    },
-    {
       "id": "ue4-ch13-016",
       "theme": "cadre",
       "type": "regle",
       "question": "Que devient le H3C le 1er janvier 2024, et pourquoi ?",
       "reponse": "Il devient la **H2A** (Haute autorité de l'audit), à la suite de l'ordonnance du 6 décembre 2023 qui transpose la CSRD. Elle supervise désormais aussi les **auditeurs de durabilité**.",
       "source": "Ord. 2023-1142"
-    },
-    {
-      "id": "ue4-ch13-017",
-      "theme": "cadre",
-      "type": "regle",
-      "question": "Qu'a changé la réforme européenne de l'audit de 2016 ?",
-      "reponse": "Elle renforce l'**indépendance** des CAC, surtout dans les entités d'intérêt public : durée des mandats, services interdits, rôle du comité d'audit.",
-      "source": "Ord. 2016-315"
     },
     {
       "id": "ue4-ch13-018",
@@ -199,36 +151,12 @@
       "source": ""
     },
     {
-      "id": "ue4-ch13-020",
-      "theme": "acteurs",
-      "type": "regle",
-      "question": "Quelles institutions encadrent les experts-comptables ?",
-      "reponse": "L'**Ordre** : le Conseil national (**CNOEC**) et les conseils régionaux (**CROEC**).",
-      "source": "Ord. 1945"
-    },
-    {
       "id": "ue4-ch13-021",
       "theme": "acteurs",
       "type": "regle",
       "question": "Quelles institutions encadrent les commissaires aux comptes ?",
       "reponse": "Supervision publique : la **H2A**.\nProfession : la Compagnie nationale (**CNCC**) et les compagnies régionales (**CRCC**).",
       "source": "C. com."
-    },
-    {
-      "id": "ue4-ch13-022",
-      "theme": "acteurs",
-      "type": "regle",
-      "question": "Qui peut certifier les informations de durabilité ?",
-      "reponse": "Un **CAC** formé à la durabilité, ou un **organisme tiers indépendant (OTI)**, inscrit sur la liste tenue par la **H2A**.",
-      "source": "Ord. 2023-1142"
-    },
-    {
-      "id": "ue4-ch13-023",
-      "theme": "acteurs",
-      "type": "regle",
-      "question": "Conditions d'accès : EC et CAC ?",
-      "reponse": "**EC** : DEC, puis inscription au tableau de l'Ordre.\n**CAC** : DEC (ou certificat d'aptitude) et stage, puis inscription sur la liste tenue par la H2A.",
-      "source": ""
     },
     {
       "id": "ue4-ch13-024",
@@ -303,14 +231,6 @@
       "source": ""
     },
     {
-      "id": "ue4-ch13-033",
-      "theme": "missions",
-      "type": "regle",
-      "question": "Audit des comptes sociaux ou consolidés ?",
-      "reponse": "**Sociaux** : une seule société, selon le PCG.\n**Consolidés** : le groupe vu comme une seule entité ; deux CAC obligatoires.",
-      "source": ""
-    },
-    {
       "id": "ue4-ch13-034",
       "theme": "missions",
       "type": "regle",
@@ -343,14 +263,6 @@
       "source": "Dir. 2022/2464, ord. 2023-1142"
     },
     {
-      "id": "ue4-ch13-038",
-      "theme": "durabilite",
-      "type": "regle",
-      "question": "Rapport de durabilité : quelles entreprises sont visées, aujourd'hui et après Omnibus I ?",
-      "reponse": "**Aujourd'hui en France** : les **grandes entreprises**, qui dépassent 2 des 3 seuils : **250 salariés**, **50 M€** de CA, **25 M€** de bilan. EIP de plus de 500 salariés depuis l'exercice 2024 ; autres grandes entreprises reportées aux exercices ouverts en **2027**.\n**Omnibus I** (en vigueur le 18 mars 2026) : seulement **plus de 1 000 salariés et plus de 450 M€** de CA (critères cumulés). À transposer avant le 19 mars 2027, pas encore fait en France.",
-      "source": "C. com. L. 232-6-3, L. 230-1, D. 230-1 ; loi 2025-391 ; dir. 2026/470"
-    },
-    {
       "id": "ue4-ch13-039",
       "theme": "durabilite",
       "type": "regle",
@@ -359,43 +271,11 @@
       "source": "ESRS"
     },
     {
-      "id": "ue4-ch13-040",
-      "theme": "cadre",
-      "type": "regle",
-      "question": "Quel est le statut de la H2A ?",
-      "reponse": "**Autorité publique indépendante** dotée de la personnalité morale : elle peut agir en justice, conclure des contrats et a un budget propre. Indépendante de l'État et de la profession.",
-      "source": "Ord. 2023-1142"
-    },
-    {
-      "id": "ue4-ch13-041",
-      "theme": "cadre",
-      "type": "regle",
-      "question": "Comment la H2A est-elle organisée ?",
-      "reponse": "Un **collège** de 14 membres (magistrats, AMF, ACPR, Trésor, personnalités qualifiées) qui fixe les règles et **engage les poursuites**.\nUne **commission des sanctions** de 5 membres, distincte, qui **juge**.",
-      "source": "C. com."
-    },
-    {
-      "id": "ue4-ch13-042",
-      "theme": "cadre",
-      "type": "memo",
-      "question": "Pourquoi la H2A a-t-elle un collège et une commission des sanctions séparés ?",
-      "reponse": "Pour que **celui qui poursuit ne soit pas celui qui juge**. Les membres de la commission des sanctions ne peuvent pas siéger au collège.",
-      "source": ""
-    },
-    {
       "id": "ue4-ch13-043",
       "theme": "cadre",
       "type": "regle",
       "question": "Quelles sont les missions de la H2A envers les CAC ?",
       "reponse": "Tenir la **liste** des CAC (inscription), adopter les **normes** (NEP), fixer les orientations de la **formation** continue, **contrôler** la qualité des cabinets, mener des **enquêtes** et **sanctionner**.",
-      "source": "C. com."
-    },
-    {
-      "id": "ue4-ch13-044",
-      "theme": "cadre",
-      "type": "regle",
-      "question": "Quelles sanctions un CAC risque-t-il devant la H2A ?",
-      "reponse": "Avertissement, blâme, interdiction temporaire d'exercer, radiation de la liste, et sanction pécuniaire (jusqu'à 250 000 € pour une personne physique).",
       "source": "C. com."
     },
     {
@@ -412,22 +292,6 @@
       "type": "regle",
       "question": "Quelles sont les missions du comité d'audit ?",
       "reponse": "Suivre l'élaboration de l'**information financière** (et de durabilité), l'efficacité du **contrôle interne** et de la gestion des risques, le **contrôle légal** des comptes, et l'**indépendance** du CAC.",
-      "source": "C. com."
-    },
-    {
-      "id": "ue4-ch13-047",
-      "theme": "cadre",
-      "type": "regle",
-      "question": "Quel rôle a le comité d'audit dans le choix du CAC d'une EIP ?",
-      "reponse": "Il émet une **recommandation**, après une procédure d'**appel d'offres**. C'est l'assemblée qui nomme.",
-      "source": "Règl. UE 537/2014"
-    },
-    {
-      "id": "ue4-ch13-048",
-      "theme": "cadre",
-      "type": "regle",
-      "question": "Que sont les SACC, et quel est le rôle du comité d'audit à leur égard ?",
-      "reponse": "**Services autres que la certification des comptes** que le CAC propose à l'entité qu'il audite. Le comité d'audit les **autorise ou non**, pour protéger l'indépendance du CAC.",
       "source": "C. com."
     },
     {

@@ -79,14 +79,6 @@
    "source": "RGPD, art. 4, 2)"
   },
   {
-   "id": "ue1-ch03-005",
-   "theme": "champ",
-   "type": "regle",
-   "question": "Quel traitement de données personnelles échappe au RGPD par nature ?",
-   "reponse": "Celui fait par une personne physique pour une activité **strictement personnelle ou domestique** : le carnet d'adresses familial, les photos de vacances.",
-   "source": "RGPD, art. 2, 2, c)"
-  },
-  {
    "id": "ue1-ch03-006",
    "theme": "champ",
    "type": "regle",
@@ -207,14 +199,6 @@
    "source": "RGPD, art. 4, 11) ; consid. 32"
   },
   {
-   "id": "ue1-ch03-026",
-   "theme": "licite",
-   "type": "regle",
-   "question": "Qui doit prouver que le consentement a été donné ?",
-   "reponse": "Le **responsable du traitement**.",
-   "source": "RGPD, art. 7, 1"
-  },
-  {
    "id": "ue1-ch03-027",
    "theme": "licite",
    "type": "regle",
@@ -229,14 +213,6 @@
    "question": "Quand un consentement n'est-il pas libre ?",
    "reponse": "Quand le service ou le contrat est **subordonné** à un consentement inutile à son exécution, ou en cas de **déséquilibre** marqué (employeur face au salarié).",
    "source": "RGPD, art. 7, 4 ; consid. 43"
-  },
-  {
-   "id": "ue1-ch03-031",
-   "theme": "licite",
-   "type": "regle",
-   "question": "À partir de quel âge un mineur peut-il consentir seul au traitement de ses données par un service en ligne ?",
-   "reponse": "**15 ans**. Avant, il faut le consentement conjoint du mineur et du titulaire de l'autorité parentale.",
-   "source": "Loi 78-17, art. 45 ; RGPD, art. 8"
   },
   {
    "id": "ue1-ch03-032",
@@ -357,14 +333,6 @@
    "question": "Un client peut-il s'opposer à recevoir de la prospection commerciale ?",
    "reponse": "Oui, **à tout moment et sans motif** : le droit est absolu. Le traitement à cette fin doit cesser.",
    "source": "RGPD, art. 21, 2 et 3"
-  },
-  {
-   "id": "ue1-ch03-049",
-   "theme": "droits",
-   "type": "regle",
-   "question": "Une personne peut-elle subir une décision prise uniquement par un algorithme ?",
-   "reponse": "Non si elle produit des effets juridiques ou importants, sauf **contrat**, **loi** ou **consentement explicite**. En cas de contrat ou de consentement, elle a droit à une **intervention humaine** et peut contester.",
-   "source": "RGPD, art. 22"
   },
   {
    "id": "ue1-ch03-051",
@@ -549,22 +517,6 @@
    "question": "À quelles conditions la victime d'une violation du RGPD obtient-elle des dommages-intérêts ?",
    "reponse": "Une **violation du RGPD**, un **dommage** matériel ou moral, un **lien de causalité**. Le responsable s'exonère s'il prouve que le dommage ne lui est pas imputable.",
    "source": "RGPD, art. 82"
-  },
-  {
-   "id": "ue1-ch03-079",
-   "theme": "sanctions",
-   "type": "regle",
-   "question": "Quand le sous-traitant doit-il réparer le dommage causé par un traitement ?",
-   "reponse": "S'il a manqué à ses **obligations propres** (sécurité, notification au responsable…) ou agi **hors des instructions** du responsable.",
-   "source": "RGPD, art. 82, 2"
-  },
-  {
-   "id": "ue1-ch03-081",
-   "theme": "sanctions",
-   "type": "regle",
-   "question": "Quelle peine encourt l'auteur d'une collecte de données par un moyen frauduleux, déloyal ou illicite ?",
-   "reponse": "**5 ans d'emprisonnement et 300 000 € d'amende**. Une société encourt une amende cinq fois plus élevée (1,5 M€).",
-   "source": "C. pén., art. 226-18 et 131-38"
   },
   {
    "id": "ue1-ch03-084",

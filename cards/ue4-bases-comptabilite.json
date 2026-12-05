@@ -1286,45 +1286,6 @@
    "bonne": 1
   },
   {
-   "id": "ue4-bases-085",
-   "theme": "partie-double",
-   "type": "qcm",
-   "question": "Le compte 101 Capital a normalement un solde…",
-   "reponse": "**Capitaux propres** (classe 1), au passif : **créditeur**.",
-   "source": "PCG",
-   "choix": [
-    "débiteur",
-    "créditeur"
-   ],
-   "bonne": 1
-  },
-  {
-   "id": "ue4-bases-086",
-   "theme": "partie-double",
-   "type": "qcm",
-   "question": "Le compte 164 Emprunts a normalement un solde…",
-   "reponse": "Une **dette** envers la banque, au passif : **créditeur**.",
-   "source": "PCG",
-   "choix": [
-    "débiteur",
-    "créditeur"
-   ],
-   "bonne": 1
-  },
-  {
-   "id": "ue4-bases-087",
-   "theme": "partie-double",
-   "type": "qcm",
-   "question": "Le compte 2154 Matériel industriel a normalement un solde…",
-   "reponse": "Une **immobilisation** (classe 2), à l'actif : **débiteur**.",
-   "source": "PCG",
-   "choix": [
-    "débiteur",
-    "créditeur"
-   ],
-   "bonne": 0
-  },
-  {
    "id": "ue4-bases-088",
    "theme": "partie-double",
    "type": "qcm",
@@ -1338,32 +1299,6 @@
    "bonne": 1
   },
   {
-   "id": "ue4-bases-089",
-   "theme": "partie-double",
-   "type": "qcm",
-   "question": "Le compte 44571 TVA collectée a normalement un solde…",
-   "reponse": "TVA due à l'État : **dette**, **créditeur**.",
-   "source": "PCG",
-   "choix": [
-    "débiteur",
-    "créditeur"
-   ],
-   "bonne": 1
-  },
-  {
-   "id": "ue4-bases-090",
-   "theme": "partie-double",
-   "type": "qcm",
-   "question": "Le compte 44566 TVA déductible a normalement un solde…",
-   "reponse": "TVA que l'État nous doit : **créance**, **débiteur**.",
-   "source": "PCG",
-   "choix": [
-    "débiteur",
-    "créditeur"
-   ],
-   "bonne": 0
-  },
-  {
    "id": "ue4-bases-091",
    "theme": "partie-double",
    "type": "qcm",
@@ -1375,32 +1310,6 @@
     "créditeur"
    ],
    "bonne": 1
-  },
-  {
-   "id": "ue4-bases-092",
-   "theme": "partie-double",
-   "type": "qcm",
-   "question": "Le compte 37 Stocks de marchandises a normalement un solde…",
-   "reponse": "Un **stock** (classe 3), à l'actif : **débiteur**.",
-   "source": "PCG",
-   "choix": [
-    "débiteur",
-    "créditeur"
-   ],
-   "bonne": 0
-  },
-  {
-   "id": "ue4-bases-093",
-   "theme": "partie-double",
-   "type": "qcm",
-   "question": "Le compte 661 Charges d'intérêts a normalement un solde…",
-   "reponse": "Compte de **charges** : **débiteur**.",
-   "source": "PCG",
-   "choix": [
-    "débiteur",
-    "créditeur"
-   ],
-   "bonne": 0
   },
   {
    "id": "ue4-bases-094",

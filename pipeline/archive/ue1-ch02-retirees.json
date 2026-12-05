@@ -1,7 +1,31 @@
 {
- "note": "Cartes retirées de l'app le 2026-11-20 (tri sur les annales). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient. Ajout le 2026-11-25 : doublons et détails des mises à jour du pipeline (cartes 251 à 285).",
+ "note": "Cartes retirées de l'app le 2026-11-20 (tri sur les annales). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient. Ajout le 2026-11-25 : doublons et détails des mises à jour du pipeline (cartes 251 à 285). | Cartes retirées de l'app le 2026-12-05 (objectif 12-14/20 avec un temps de révision limité : doublons, définitions sans usage dans un cas, arrêts de nuance, détails). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient.",
  "deck": "ue1-ch02",
  "cards": [
+  {
+   "id": "ue1-ch02-001",
+   "theme": "qualification",
+   "type": "regle",
+   "question": "Qu'est-ce qu'un contrat spécial ?",
+   "reponse": "Un contrat que la loi nomme et organise (vente, assurance, entreprise…). Ses règles propres s'ajoutent au droit commun des contrats et l'emportent sur lui.",
+   "source": "Art. 1105"
+  },
+  {
+   "id": "ue1-ch02-003",
+   "theme": "qualification",
+   "type": "regle",
+   "question": "Quand une règle spéciale et une règle de droit commun portent sur la même question, laquelle s'applique ?",
+   "reponse": "La règle spéciale. Le droit commun comble seulement ce qu'elle ne règle pas.",
+   "source": "Art. 1105"
+  },
+  {
+   "id": "ue1-ch02-005",
+   "theme": "qualification",
+   "type": "regle",
+   "question": "Un restaurant commande un comptoir fabriqué aux mesures et selon les plans de son architecte. Vente ou entreprise ?",
+   "reponse": "Contrat d'entreprise : l'ouvrage est un travail spécifique, réalisé pour les besoins particuliers du client.",
+   "source": "Art. 1710, 1787"
+  },
   {
    "id": "ue1-ch02-006",
    "theme": "qualification",
@@ -75,12 +99,76 @@
    "source": "C. com., L. 110-3"
   },
   {
+   "id": "ue1-ch02-017",
+   "theme": "cadre",
+   "type": "regle",
+   "question": "Qu'est-ce qu'un contrat d'application ?",
+   "reponse": "Le contrat qui déclenche une opération concrète dans le cadre fixé : une commande, une livraison, une prestation précise.",
+   "source": "Art. 1111"
+  },
+  {
    "id": "ue1-ch02-018",
    "theme": "cadre",
    "type": "regle",
    "question": "Que prévoit souvent un contrat-cadre ?",
    "reponse": "Durée, produits, territoire, modalités de commande et de livraison, exclusivité, révision du prix, résiliation.",
    "source": "Art. 1111"
+  },
+  {
+   "id": "ue1-ch02-019",
+   "theme": "cadre",
+   "type": "regle",
+   "question": "Les clauses du contrat-cadre s'appliquent-elles aux commandes ?",
+   "reponse": "Oui, sauf stipulation contraire : elles continuent de régir chaque contrat d'application.",
+   "source": "Art. 1111"
+  },
+  {
+   "id": "ue1-ch02-022",
+   "theme": "cadre",
+   "type": "regle",
+   "question": "Un contrat-cadre est-il nul parce que le prix n'était pas fixé à sa conclusion ?",
+   "reponse": "Non. L'indétermination du prix n'affecte pas sa validité ; seul l'abus dans la fixation est sanctionné.",
+   "source": "Ass. plén., 1er déc. 1995"
+  },
+  {
+   "id": "ue1-ch02-023",
+   "theme": "cadre",
+   "type": "regle",
+   "question": "Un torréfacteur, autorisé par le contrat-cadre à fixer son tarif, l'augmente de 40 % pour les seuls cafés qui refusent sa nouvelle machine. Recours ?",
+   "reponse": "Abus dans la fixation du prix : dommages-intérêts, voire résolution du contrat-cadre.",
+   "source": "Art. 1164"
+  },
+  {
+   "id": "ue1-ch02-024",
+   "theme": "cadre",
+   "type": "regle",
+   "question": "Un client conteste la hausse annuelle de 3 % appliquée par son fournisseur, conforme au contrat-cadre. Que doit faire le fournisseur ?",
+   "reponse": "Motiver le montant, par exemple par l'évolution de ses coûts ou d'un indice. Hausse justifiée : pas d'abus.",
+   "source": "Art. 1164"
+  },
+  {
+   "id": "ue1-ch02-027",
+   "theme": "cadre",
+   "type": "regle",
+   "question": "Un fournisseur livre en retard une seule commande sur deux ans de relation sans incident. Le client peut-il rompre le contrat-cadre ?",
+   "reponse": "En principe non : le manquement est limité à un contrat d'application et ne paraît pas assez grave pour résoudre le cadre.",
+   "source": "Art. 1224"
+  },
+  {
+   "id": "ue1-ch02-029",
+   "theme": "cadre",
+   "type": "regle",
+   "question": "Une partie a-t-elle droit au renouvellement d'un contrat à durée déterminée ?",
+   "reponse": "Non. Si l'exécution se poursuit après le terme, un nouveau contrat à durée indéterminée naît.",
+   "source": "Art. 1212, 1215"
+  },
+  {
+   "id": "ue1-ch02-032",
+   "theme": "vente",
+   "type": "regle",
+   "question": "Qu'est-ce que la vente ?",
+   "reponse": "La convention par laquelle l'un s'oblige à livrer une chose et l'autre à la payer.",
+   "source": "Art. 1582"
   },
   {
    "id": "ue1-ch02-034",
@@ -107,12 +195,124 @@
    "source": "Art. 1196, 1583"
   },
   {
+   "id": "ue1-ch02-037",
+   "theme": "vente",
+   "type": "regle",
+   "question": "Quelle exigence pèse sur le prix de vente ?",
+   "reponse": "Il doit être déterminé ou déterminable par les parties, et réel (ni dérisoire ni fictif).",
+   "source": "Art. 1591, 1169"
+  },
+  {
+   "id": "ue1-ch02-041",
+   "theme": "vente",
+   "type": "regle",
+   "question": "Une machine vendue et payée brûle chez le vendeur la veille de son enlèvement, sans faute de sa part. Qui supporte la perte ?",
+   "reponse": "L'acheteur, devenu propriétaire dès l'accord : les risques suivent la propriété, sauf clause ou mise en demeure du vendeur de livrer.",
+   "source": "Art. 1196"
+  },
+  {
    "id": "ue1-ch02-042",
    "theme": "vente",
    "type": "regle",
    "question": "Vente à distance à un consommateur : quand les risques passent-ils à l'acheteur ?",
    "reponse": "Au moment où le consommateur (ou un tiers qu'il désigne) prend physiquement possession du bien.",
    "source": "C. consom., L. 216-4"
+  },
+  {
+   "id": "ue1-ch02-044",
+   "theme": "vente",
+   "type": "regle",
+   "question": "En quoi consiste l'obligation de délivrance ?",
+   "reponse": "Mettre à disposition de l'acheteur la chose convenue, avec ses accessoires, au temps convenu.",
+   "source": "Art. 1604, 1615"
+  },
+  {
+   "id": "ue1-ch02-048",
+   "theme": "vente",
+   "type": "regle",
+   "question": "Quelles obligations pèsent sur l'acheteur ?",
+   "reponse": "Payer le prix, au jour et au lieu de la délivrance sauf clause, et prendre livraison.",
+   "source": "Art. 1650, 1651"
+  },
+  {
+   "id": "ue1-ch02-051",
+   "theme": "vente",
+   "type": "regle",
+   "question": "Une clause peut-elle dispenser le vendeur de garantir son fait personnel ?",
+   "reponse": "Non. Toute clause contraire est sans effet : le vendeur ne peut jamais troubler lui-même l'acheteur.",
+   "source": "Art. 1628"
+  },
+  {
+   "id": "ue1-ch02-053",
+   "theme": "vente",
+   "type": "regle",
+   "question": "De quel trouble d'un tiers le vendeur répond-il ?",
+   "reponse": "D'un trouble de droit, dont la cause existait avant la vente et que l'acheteur ignorait.",
+   "source": "Art. 1626"
+  },
+  {
+   "id": "ue1-ch02-054",
+   "theme": "vente",
+   "type": "regle",
+   "question": "Que doit le vendeur en cas d'éviction totale ?",
+   "reponse": "La restitution du prix, des fruits, des frais, et des dommages-intérêts.",
+   "source": "Art. 1630"
+  },
+  {
+   "id": "ue1-ch02-055",
+   "theme": "vente",
+   "type": "regle",
+   "question": "L'entreprise a acheté un véhicule ; son vrai propriétaire, à qui il avait été volé, le récupère. Fondement ?",
+   "reponse": "La garantie d'éviction du fait d'un tiers : trouble juridique antérieur à la vente. Restitution du prix et dommages-intérêts.",
+   "source": "Art. 1626, 1630"
+  },
+  {
+   "id": "ue1-ch02-056",
+   "theme": "vente",
+   "type": "memo",
+   "question": "Quelle question pose-t-on pour séparer éviction et vice caché ?",
+   "reponse": "L'acheteur est-il troublé **en droit** (éviction) ou la chose est-elle **défectueuse** (vice caché) ?",
+   "source": "Art. 1626, 1641"
+  },
+  {
+   "id": "ue1-ch02-057",
+   "theme": "vente",
+   "type": "regle",
+   "question": "Qu'est-ce qu'un vice caché ?",
+   "reponse": "Un défaut de la chose qui la rend impropre à son usage, ou diminue tant cet usage que l'acheteur ne l'aurait pas achetée ou l'aurait payée moins cher.",
+   "source": "Art. 1641"
+  },
+  {
+   "id": "ue1-ch02-061",
+   "theme": "vente",
+   "type": "regle",
+   "question": "Un défaut purement esthétique est-il un vice caché ?",
+   "reponse": "En général non : il doit être assez grave pour compromettre l'usage attendu. Un défaut qui touche la sécurité l'est.",
+   "source": "Art. 1641"
+  },
+  {
+   "id": "ue1-ch02-063",
+   "theme": "vente",
+   "type": "regle",
+   "question": "Les compétences de l'acheteur comptent-elles pour juger du caractère caché ?",
+   "reponse": "Oui. On attend plus d'un professionnel de la même spécialité que d'un profane.",
+   "source": "Art. 1642 ; jurisprudence"
+  },
+  {
+   "id": "ue1-ch02-064",
+   "theme": "vente",
+   "type": "regle",
+   "question": "Que signifie l'antériorité du vice ?",
+   "reponse": "Le défaut doit exister, au moins en germe, au moment de la vente. Elle se prouve souvent par expertise.",
+   "source": "Art. 1641"
+  },
+  {
+   "id": "ue1-ch02-065",
+   "theme": "vente",
+   "type": "regle",
+   "question": "Un camion acheté d'occasion tombe en panne après un accident survenu deux mois après la vente. Vice caché ?",
+   "reponse": "Non : le défaut est postérieur à la vente. Sauf à prouver qu'il trouve sa cause dans un défaut antérieur.",
+   "source": "Art. 1641"
   },
   {
    "id": "ue1-ch02-067",
@@ -139,6 +339,22 @@
    "source": "Art. 1648 ; art. 2232"
   },
   {
+   "id": "ue1-ch02-071",
+   "theme": "vente",
+   "type": "regle",
+   "question": "Une imprimerie veut garder la presse affectée d'un vice caché, réparable, mais payer moins. Quelle action ?",
+   "reponse": "L'action estimatoire : elle garde la machine et obtient une réduction du prix.",
+   "source": "Art. 1644"
+  },
+  {
+   "id": "ue1-ch02-073",
+   "theme": "vente",
+   "type": "regle",
+   "question": "Que doit le vendeur de bonne foi qui ignorait le vice ?",
+   "reponse": "Seulement la restitution du prix et le remboursement des frais occasionnés par la vente.",
+   "source": "Art. 1646"
+  },
+  {
    "id": "ue1-ch02-075",
    "theme": "vente",
    "type": "regle",
@@ -155,11 +371,35 @@
    "source": "Com., 17 janv. 2024"
   },
   {
+   "id": "ue1-ch02-079",
+   "theme": "vente",
+   "type": "regle",
+   "question": "Un particulier vend sa voiture « en l'état, sans garantie ». Le moteur casse un mois après, il ignorait le défaut. L'acheteur peut-il agir ?",
+   "reponse": "Non : la clause de non-garantie joue, car le vendeur non professionnel est de bonne foi.",
+   "source": "Art. 1643"
+  },
+  {
    "id": "ue1-ch02-082",
    "theme": "vente",
    "type": "regle",
    "question": "Le sous-acquéreur peut-il agir contre le vendeur d'origine pour un vice caché ?",
    "reponse": "Oui : il dispose d'une action contractuelle directe contre le fabricant ou tout vendeur antérieur.",
+   "source": "Jurisprudence"
+  },
+  {
+   "id": "ue1-ch02-084",
+   "theme": "entreprise",
+   "type": "regle",
+   "question": "Qu'est-ce qui distingue le prestataire du salarié ?",
+   "reponse": "Son indépendance : il n'est soumis à aucun lien de subordination.",
+   "source": "Soc., 13 nov. 1996"
+  },
+  {
+   "id": "ue1-ch02-085",
+   "theme": "entreprise",
+   "type": "regle",
+   "question": "Dans quel délai le prestataire doit-il exécuter ?",
+   "reponse": "Dans le délai convenu ou, à défaut, dans un délai raisonnable.",
    "source": "Jurisprudence"
   },
   {
@@ -171,12 +411,68 @@
    "source": "Jurisprudence"
   },
   {
+   "id": "ue1-ch02-089",
+   "theme": "entreprise",
+   "type": "regle",
+   "question": "D'où vient l'obligation de coopération du client ?",
+   "reponse": "De l'exigence de bonne foi dans l'exécution des contrats.",
+   "source": "Art. 1104"
+  },
+  {
+   "id": "ue1-ch02-090",
+   "theme": "entreprise",
+   "type": "regle",
+   "question": "Un client remet ses pièces comptables avec trois mois de retard et reproche au cabinet un bilan tardif. Que répondre ?",
+   "reponse": "Le client a manqué à son obligation de coopération : il a contribué au retard, la responsabilité du cabinet est écartée ou réduite.",
+   "source": "Art. 1104, 1231-1"
+  },
+  {
+   "id": "ue1-ch02-091",
+   "theme": "entreprise",
+   "type": "regle",
+   "question": "Quelles sont les conditions de la responsabilité contractuelle du prestataire ?",
+   "reponse": "Une inexécution, un préjudice et un lien de causalité. Puis examiner les clauses (limitative, pénale).",
+   "source": "Art. 1231-1"
+  },
+  {
+   "id": "ue1-ch02-092",
+   "theme": "entreprise",
+   "type": "regle",
+   "question": "Obligation de moyens : que doit prouver le client ?",
+   "reponse": "Un manque de diligence ou de prudence du prestataire.",
+   "source": "Art. 1231-1 ; jurisprudence"
+  },
+  {
+   "id": "ue1-ch02-093",
+   "theme": "entreprise",
+   "type": "regle",
+   "question": "Obligation de résultat : que doit prouver le client ?",
+   "reponse": "Seulement que le résultat promis n'est pas atteint. Le prestataire ne s'exonère qu'en prouvant une cause d'exonération : force majeure, ou fait du client qui a contribué au dommage (partage de responsabilité).",
+   "source": "Art. 1231-1"
+  },
+  {
+   "id": "ue1-ch02-096",
+   "theme": "entreprise",
+   "type": "regle",
+   "question": "Un consultant conseille une stratégie qui n'apporte pas la hausse de ventes espérée. Le client peut-il être indemnisé ?",
+   "reponse": "Seulement s'il prouve une faute : le conseil relève d'une obligation de moyens, le succès n'est pas garanti.",
+   "source": "Art. 1231-1"
+  },
+  {
    "id": "ue1-ch02-097",
    "theme": "entreprise",
    "type": "regle",
    "question": "Le garagiste réparateur est-il tenu d'une obligation de moyens ou de résultat ?",
    "reponse": "De résultat pour la réparation qui lui est confiée.",
    "source": "Jurisprudence"
+  },
+  {
+   "id": "ue1-ch02-098",
+   "theme": "entreprise",
+   "type": "regle",
+   "question": "Le prix est-il nécessaire à la formation du contrat d'entreprise ?",
+   "reponse": "Non. À défaut d'accord, le prestataire le fixe et doit le motiver en cas de contestation. Abus : dommages-intérêts, voire résolution.",
+   "source": "Art. 1165"
   },
   {
    "id": "ue1-ch02-099",
@@ -193,6 +489,78 @@
    "question": "Qui supporte la perte de l'ouvrage avant livraison si l'entrepreneur a fourni la matière ?",
    "reponse": "L'entrepreneur.",
    "source": "Art. 1788"
+  },
+  {
+   "id": "ue1-ch02-102",
+   "theme": "entreprise",
+   "type": "regle",
+   "question": "Sous quelles formes la réception peut-elle intervenir ?",
+   "reponse": "Expresse (procès-verbal), tacite (prise de possession et paiement qui montrent la volonté d'accepter) ou judiciaire.",
+   "source": "Art. 1792-6 ; jurisprudence"
+  },
+  {
+   "id": "ue1-ch02-104",
+   "theme": "entreprise",
+   "type": "regle",
+   "question": "Le client signe la réception sans réserve alors qu'une fissure était visible. Peut-il ensuite la reprocher à l'entrepreneur ?",
+   "reponse": "Non : un défaut apparent non réservé est couvert par la réception.",
+   "source": "Art. 1792-6"
+  },
+  {
+   "id": "ue1-ch02-105",
+   "theme": "entreprise",
+   "type": "regle",
+   "question": "Que couvre la garantie de parfait achèvement ?",
+   "reponse": "Pendant **1 an** après la réception, tous les désordres réservés ou signalés.",
+   "source": "Art. 1792-6"
+  },
+  {
+   "id": "ue1-ch02-106",
+   "theme": "entreprise",
+   "type": "regle",
+   "question": "Que couvre la garantie de bon fonctionnement ?",
+   "reponse": "Pendant **2 ans** après la réception, les éléments d'équipement dissociables de l'ouvrage.",
+   "source": "Art. 1792-3"
+  },
+  {
+   "id": "ue1-ch02-108",
+   "theme": "entreprise",
+   "type": "regle",
+   "question": "Quatre ans après la réception, des infiltrations rendent un entrepôt inutilisable. Quel fondement ?",
+   "reponse": "La garantie décennale : dommage qui rend l'ouvrage impropre à sa destination, dans les dix ans de la réception.",
+   "source": "Art. 1792"
+  },
+  {
+   "id": "ue1-ch02-111",
+   "theme": "entreprise",
+   "type": "regle",
+   "question": "Quels sont les trois acteurs de la sous-traitance ?",
+   "reponse": "Le maître de l'ouvrage (le client), l'entrepreneur principal et le sous-traitant.",
+   "source": "Loi 31 déc. 1975"
+  },
+  {
+   "id": "ue1-ch02-114",
+   "theme": "entreprise",
+   "type": "regle",
+   "question": "Quelle est la sanction si l'entrepreneur principal ne fait pas accepter son sous-traitant ?",
+   "reponse": "Il ne peut pas invoquer le contrat de sous-traitance contre le sous-traitant, mais reste tenu envers lui.",
+   "source": "Loi 31 déc. 1975, art. 3"
+  },
+  {
+   "id": "ue1-ch02-118",
+   "theme": "entreprise",
+   "type": "regle",
+   "question": "Un charpentier sous-traitant accepté attend 18 000 €. Un mois après sa mise en demeure, l'entreprise générale n'a pas payé ; le client lui doit encore 10 000 €. Combien obtenir du client ?",
+   "reponse": "10 000 € au plus : l'action directe est limitée à ce que le client doit encore à l'entrepreneur principal.",
+   "source": "Loi 31 déc. 1975, art. 12, 13"
+  },
+  {
+   "id": "ue1-ch02-119",
+   "theme": "entreprise",
+   "type": "regle",
+   "question": "Le client a tout payé à l'entreprise générale avant de recevoir la copie de la mise en demeure du sous-traitant. Action directe ?",
+   "reponse": "Elle est sans objet : le client ne doit plus rien à l'entrepreneur principal à cette date.",
+   "source": "Loi 31 déc. 1975, art. 13"
   },
   {
    "id": "ue1-ch02-121",
@@ -219,12 +587,44 @@
    "source": "Loi 31 déc. 1975, art. 12, 14-1"
   },
   {
+   "id": "ue1-ch02-126",
+   "theme": "distribution",
+   "type": "regle",
+   "question": "Quels sont les quatre contrats de distribution étudiés ?",
+   "reponse": "La franchise, la concession exclusive, la distribution exclusive et la distribution sélective.",
+   "source": "Cours"
+  },
+  {
    "id": "ue1-ch02-127",
    "theme": "distribution",
    "type": "regle",
    "question": "Quel est le point commun des contrats de distribution ?",
    "reponse": "Ils organisent durablement la commercialisation des produits d'un fournisseur par un distributeur indépendant, qui supporte son propre risque.",
    "source": "Doctrine"
+  },
+  {
+   "id": "ue1-ch02-130",
+   "theme": "distribution",
+   "type": "regle",
+   "question": "Qu'est-ce que le savoir-faire ?",
+   "reponse": "Un ensemble d'informations pratiques non brevetées, issues de l'expérience du fournisseur et testées par lui, **secret, substantiel et identifié**.",
+   "source": "Règl. UE 2022/720, art. 1"
+  },
+  {
+   "id": "ue1-ch02-131",
+   "theme": "distribution",
+   "type": "regle",
+   "question": "Le franchisé est-il un salarié du franchiseur ?",
+   "reponse": "Non : il est un commerçant indépendant, qui exploite pour son compte et supporte son risque économique.",
+   "source": "Doctrine"
+  },
+  {
+   "id": "ue1-ch02-133",
+   "theme": "distribution",
+   "type": "regle",
+   "question": "Un contrat dit « de franchise » ne prévoit ni formation ni manuel, seulement l'usage d'une enseigne. Qu'en penser ?",
+   "reponse": "Sans savoir-faire transmis, ce n'est pas une franchise. Le franchisé peut contester le contrat faute de contrepartie réelle.",
+   "source": "Art. 1169 ; jurisprudence"
   },
   {
    "id": "ue1-ch02-138",
@@ -249,6 +649,22 @@
    "question": "Quelle est la durée maximale d'une clause d'approvisionnement exclusif ?",
    "reponse": "Dix ans.",
    "source": "C. com., L. 330-1"
+  },
+  {
+   "id": "ue1-ch02-143",
+   "theme": "distribution",
+   "type": "regle",
+   "question": "Que contient le document d'information précontractuelle ?",
+   "reponse": "Des informations sincères sur le fournisseur, son expérience, l'état du réseau, le marché local et les comptes.",
+   "source": "C. com., L. 330-3, R. 330-1"
+  },
+  {
+   "id": "ue1-ch02-145",
+   "theme": "distribution",
+   "type": "regle",
+   "question": "Un franchisé a reçu le document 8 jours avant de signer. Il découvre qu'on lui a caché la fermeture de la moitié du réseau et prouve qu'il n'aurait pas signé. Recours ?",
+   "reponse": "Nullité relative pour dol (silence intentionnel déterminant), avec dommages-intérêts. Le retard seul n'aurait pas suffi.",
+   "source": "C. com., L. 330-3 ; art. 1137"
   },
   {
    "id": "ue1-ch02-147",
@@ -291,12 +707,76 @@
    "source": "C. com., L. 341-2"
   },
   {
+   "id": "ue1-ch02-157",
+   "theme": "distribution",
+   "type": "regle",
+   "question": "Après neuf ans, un fabricant réduit de 60 % ses commandes à un distributeur avec un mois de préavis. Recours ?",
+   "reponse": "Rupture brutale partielle d'une relation établie : dommages-intérêts égaux à la marge perdue sur le préavis raisonnable manquant.",
+   "source": "C. com., L. 442-1, II"
+  },
+  {
+   "id": "ue1-ch02-159",
+   "theme": "assurance",
+   "type": "regle",
+   "question": "Qu'est-ce que le contrat d'assurance ?",
+   "reponse": "Le contrat par lequel l'assureur s'engage, contre une prime, à couvrir un risque déterminé, indépendant de la volonté des parties.",
+   "source": "C. assur. ; doctrine"
+  },
+  {
+   "id": "ue1-ch02-161",
+   "theme": "assurance",
+   "type": "regle",
+   "question": "Quelle est la sanction d'une assurance sur une chose déjà détruite à la signature ?",
+   "reponse": "La nullité du contrat : l'aléa fait défaut.",
+   "source": "C. assur., L. 121-15"
+  },
+  {
    "id": "ue1-ch02-163",
    "theme": "assurance",
    "type": "regle",
    "question": "Quels documents composent la police d'assurance ?",
    "reponse": "Proposition, conditions générales, conditions particulières, avenants, notice d'information.",
    "source": "C. assur., L. 112-2 s."
+  },
+  {
+   "id": "ue1-ch02-164",
+   "theme": "assurance",
+   "type": "regle",
+   "question": "Conditions générales et particulières se contredisent : laquelle l'emporte ?",
+   "reponse": "Les conditions particulières, qui individualisent le risque de l'assuré.",
+   "source": "Art. 1119"
+  },
+  {
+   "id": "ue1-ch02-165",
+   "theme": "assurance",
+   "type": "regle",
+   "question": "Qu'est-ce qu'une exclusion de garantie ?",
+   "reponse": "Une clause qui retire de la garantie certains événements, circonstances ou dommages.",
+   "source": "C. assur., L. 113-1"
+  },
+  {
+   "id": "ue1-ch02-167",
+   "theme": "assurance",
+   "type": "regle",
+   "question": "La police exclut « les dommages résultant d'une négligence de l'assuré ». L'assureur refuse un sinistre sur ce fondement. Valable ?",
+   "reponse": "Non : l'exclusion n'est ni formelle ni limitée, elle doit être écartée. L'assureur doit sa garantie.",
+   "source": "C. assur., L. 113-1"
+  },
+  {
+   "id": "ue1-ch02-170",
+   "theme": "assurance",
+   "type": "regle",
+   "question": "Qu'est-ce que la franchise en assurance ?",
+   "reponse": "La part du dommage qui reste à la charge de l'assuré.",
+   "source": "Doctrine"
+  },
+  {
+   "id": "ue1-ch02-171",
+   "theme": "assurance",
+   "type": "regle",
+   "question": "Qu'est-ce que le plafond de garantie ?",
+   "reponse": "Le montant maximal versé par l'assureur pour un sinistre ou une période.",
+   "source": "Doctrine"
   },
   {
    "id": "ue1-ch02-173",
@@ -315,12 +795,36 @@
    "source": "C. assur., L. 121-5"
   },
   {
+   "id": "ue1-ch02-175",
+   "theme": "assurance",
+   "type": "regle",
+   "question": "Qu'est-ce que le principe indemnitaire ?",
+   "reponse": "En assurance de dommages, l'indemnité ne peut pas dépasser la valeur de la chose assurée : l'assuré ne doit pas s'enrichir.",
+   "source": "C. assur., L. 121-1"
+  },
+  {
    "id": "ue1-ch02-177",
    "theme": "assurance",
    "type": "regle",
    "question": "L'assureur peut-il reprocher une information sur laquelle il n'a posé aucune question ?",
    "reponse": "Non : il ne peut invoquer que les réponses aux questions qu'il a posées.",
    "source": "Ch. mixte, 7 févr. 2014"
+  },
+  {
+   "id": "ue1-ch02-181",
+   "theme": "assurance",
+   "type": "regle",
+   "question": "Un restaurant a oublié de bonne foi de déclarer sa friteuse. Il payait 3 000 € au lieu de 4 000 €. Un incendie cause 80 000 € de dommages. Indemnité ?",
+   "reponse": "60 000 € : réduction proportionnelle (3 000 / 4 000 = 75 %).",
+   "source": "C. assur., L. 113-9"
+  },
+  {
+   "id": "ue1-ch02-182",
+   "theme": "assurance",
+   "type": "regle",
+   "question": "Même incendie, mais le restaurateur avait sciemment caché la friteuse pour payer moins. Que touche-t-il ?",
+   "reponse": "Rien : fausse déclaration intentionnelle, contrat nul. L'assureur garde les primes.",
+   "source": "C. assur., L. 113-8"
   },
   {
    "id": "ue1-ch02-183",
@@ -379,6 +883,38 @@
    "source": "C. assur., L. 113-2"
   },
   {
+   "id": "ue1-ch02-192",
+   "theme": "assurance",
+   "type": "regle",
+   "question": "Que couvre l'assurance responsabilité civile de l'entreprise ?",
+   "reponse": "Dans les limites de la police, les conséquences pécuniaires des dommages causés aux tiers.",
+   "source": "C. assur., L. 124-1"
+  },
+  {
+   "id": "ue1-ch02-194",
+   "theme": "assurance",
+   "type": "regle",
+   "question": "Que signifie IARD ?",
+   "reponse": "Incendie, Accidents, Risques Divers : les assurances de dommages aux biens et des risques liés à l'activité.",
+   "source": "Cours"
+  },
+  {
+   "id": "ue1-ch02-195",
+   "theme": "assurance",
+   "type": "regle",
+   "question": "Que couvre la garantie perte d'exploitation ?",
+   "reponse": "Les conséquences financières d'un sinistre garanti qui interrompt l'activité : marge perdue, frais supplémentaires, selon la police.",
+   "source": "Cours"
+  },
+  {
+   "id": "ue1-ch02-196",
+   "theme": "assurance",
+   "type": "regle",
+   "question": "Qu'est-ce que l'assurance homme clé ?",
+   "reponse": "Une assurance qui protège l'entreprise contre les conséquences financières de la disparition ou de l'indisponibilité d'une personne essentielle.",
+   "source": "Cours"
+  },
+  {
    "id": "ue1-ch02-198",
    "theme": "assurance",
    "type": "regle",
@@ -409,6 +945,22 @@
    "question": "Qu'est-ce qu'un non-professionnel ?",
    "reponse": "Une **personne morale** qui n'agit pas à des fins professionnelles, par exemple une association ou un syndicat de copropriétaires.",
    "source": "C. consom., art. liminaire"
+  },
+  {
+   "id": "ue1-ch02-206",
+   "theme": "consommation",
+   "type": "regle",
+   "question": "Un démarcheur fait signer, dans son atelier, un contrat de site internet à un menuisier sans salarié. Le menuisier peut-il se rétracter ?",
+   "reponse": "Oui : contrat hors établissement, hors de son activité principale, et 5 salariés au plus. Il dispose de 14 jours.",
+   "source": "C. consom., L. 221-3, L. 221-18"
+  },
+  {
+   "id": "ue1-ch02-209",
+   "theme": "consommation",
+   "type": "regle",
+   "question": "Qui prouve que l'information précontractuelle a été donnée au consommateur ?",
+   "reponse": "Le professionnel.",
+   "source": "C. consom., L. 111-5"
   },
   {
    "id": "ue1-ch02-210",
@@ -443,6 +995,14 @@
    "source": "C. consom., L. 221-18"
   },
   {
+   "id": "ue1-ch02-218",
+   "theme": "consommation",
+   "type": "regle",
+   "question": "Un particulier commande en ligne un canapé standard le 12 novembre, livré le 2 décembre. Jusqu'à quand peut-il se rétracter ?",
+   "reponse": "Jusqu'au 16 décembre : 14 jours à compter de la réception du bien.",
+   "source": "C. consom., L. 221-18"
+  },
+  {
    "id": "ue1-ch02-220",
    "theme": "consommation",
    "type": "regle",
@@ -464,6 +1024,14 @@
    "type": "regle",
    "question": "Un service entièrement exécuté avant la fin du délai ouvre-t-il un droit de rétractation ?",
    "reponse": "Non, s'il a été exécuté avec l'accord préalable exprès du consommateur, qui a renoncé à son droit.",
+   "source": "C. consom., L. 221-28"
+  },
+  {
+   "id": "ue1-ch02-223",
+   "theme": "consommation",
+   "type": "regle",
+   "question": "Un client commande en ligne un costume fait à ses mesures puis veut se rétracter. Le peut-il ?",
+   "reponse": "Non : un bien confectionné selon les spécifications du consommateur est exclu du droit de rétractation.",
    "source": "C. consom., L. 221-28"
   },
   {
@@ -507,6 +1075,70 @@
    "source": "C. consom., R. 632-1"
   },
   {
+   "id": "ue1-ch02-231",
+   "theme": "consommation",
+   "type": "regle",
+   "question": "Les conditions d'un vendeur en ligne prévoient : « Le vendeur n'est responsable d'aucun retard de livraison. » Le client livré avec un mois de retard peut-il agir ?",
+   "reponse": "Oui : la clause supprime son droit à réparation, elle est sur liste noire et réputée non écrite.",
+   "source": "C. consom., R. 212-1"
+  },
+  {
+   "id": "ue1-ch02-232",
+   "theme": "consommation",
+   "type": "regle",
+   "question": "Le refus de vente à un consommateur est-il interdit ?",
+   "reponse": "Oui, sauf **motif légitime** (indisponibilité réelle, demande anormale). Sanction : amende contraventionnelle.",
+   "source": "C. consom., L. 121-11"
+  },
+  {
+   "id": "ue1-ch02-233",
+   "theme": "consommation",
+   "type": "regle",
+   "question": "Un magasin refuse de vendre l'unique article exposé en vitrine, en stock, sans raison. Et si le stock est vraiment épuisé ?",
+   "reponse": "Sans raison : refus de vente interdit. Stock réellement épuisé : motif légitime, refus permis.",
+   "source": "C. consom., L. 121-11"
+  },
+  {
+   "id": "ue1-ch02-234",
+   "theme": "consommation",
+   "type": "regle",
+   "question": "Qu'est-ce que la vente forcée ?",
+   "reponse": "Exiger le paiement d'un bien ou service fourni sans commande préalable du consommateur. C'est interdit et constitue un délit.",
+   "source": "C. consom., L. 121-12"
+  },
+  {
+   "id": "ue1-ch02-236",
+   "theme": "consommation",
+   "type": "regle",
+   "question": "La vente par lot ou subordonnée est-elle interdite ?",
+   "reponse": "Seulement si elle constitue une pratique commerciale déloyale.",
+   "source": "C. consom., L. 121-11"
+  },
+  {
+   "id": "ue1-ch02-237",
+   "theme": "consommation",
+   "type": "regle",
+   "question": "La vente avec prime est-elle interdite ?",
+   "reponse": "Seulement si elle constitue une pratique commerciale déloyale, par exemple en trompant sur la valeur de la prime.",
+   "source": "C. consom., L. 121-19"
+  },
+  {
+   "id": "ue1-ch02-238",
+   "theme": "consommation",
+   "type": "regle",
+   "question": "Qu'est-ce qu'une pratique commerciale déloyale ?",
+   "reponse": "Une pratique contraire à la diligence professionnelle qui altère, ou peut altérer, de manière substantielle le comportement économique du consommateur. Exemples : trompeuse, agressive.",
+   "source": "C. consom., L. 121-1"
+  },
+  {
+   "id": "ue1-ch02-242",
+   "theme": "consommation",
+   "type": "regle",
+   "question": "Un téléphone neuf acheté chez un revendeur s'éteint seul au bout de huit mois. Que peut exiger le particulier ?",
+   "reponse": "La réparation ou le remplacement au titre de la garantie légale de conformité, sans prouver l'origine du défaut (présumé antérieur).",
+   "source": "C. consom., L. 217-3, L. 217-7"
+  },
+  {
    "id": "ue1-ch02-251",
    "theme": "cadre",
    "type": "regle",
@@ -529,6 +1161,14 @@
    "question": "Que retient la chambre commerciale le 17 janvier 2024 sur le vendeur professionnel ?",
    "reponse": "Il est irréfragablement présumé connaître le vice et doit tous les dommages-intérêts. Mais il faut d'abord vérifier qu'il vend **habituellement** ce type de bien : être un professionnel ne suffit pas.",
    "source": "Com., 17 janv. 2024, n° 21-23.909"
+  },
+  {
+   "id": "ue1-ch02-254",
+   "theme": "vente",
+   "type": "regle",
+   "question": "Que décide la 3e chambre civile le 5 juin 2025 sur la clause de non-garantie des vices cachés ?",
+   "reponse": "Le vendeur qui connaissait le vice lors de la conclusion de la vente ne peut pas se prévaloir de la clause de non-garantie.",
+   "source": "3e civ., 5 juin 2025, n° 23-14.619 ; art. 1643"
   },
   {
    "id": "ue1-ch02-255",
@@ -563,12 +1203,68 @@
    "source": "Ass. plén., 12 juill. 1991, Besse"
   },
   {
+   "id": "ue1-ch02-259",
+   "theme": "distribution",
+   "type": "regle",
+   "question": "Que décide l'arrêt Metro (CJCE, 25 octobre 1977) ?",
+   "reponse": "La distribution sélective est licite si les revendeurs sont choisis sur des critères **qualitatifs, objectifs**, fixés de manière uniforme et appliqués **sans discrimination**.",
+   "source": "CJCE, 25 oct. 1977, Metro, aff. 26/76"
+  },
+  {
+   "id": "ue1-ch02-260",
+   "theme": "distribution",
+   "type": "regle",
+   "question": "Que juge la chambre commerciale le 7 mars 2018 sur l'information d'un franchisé déçu par son prévisionnel ?",
+   "reponse": "Pas de manquement du franchiseur : le compte prévisionnel avait été établi par l'expert-comptable du franchisé, à partir de chiffres exacts fournis par le franchiseur. Pourvoi rejeté.",
+   "source": "Com., 7 mars 2018, n° 16-25.654 (inédit)"
+  },
+  {
    "id": "ue1-ch02-261",
    "theme": "distribution",
    "type": "regle",
    "question": "Le Code européen de déontologie de la franchise s'impose-t-il au franchiseur ?",
    "reponse": "Pas par lui-même : c'est un recueil de bonnes pratiques de la profession, pas un usage ayant force obligatoire. Il ne s'impose que si le contrat y renvoie.",
    "source": "Doctrine ; fiche du professeur (Com., 7 mars 2018)"
+  },
+  {
+   "id": "ue1-ch02-263",
+   "theme": "assurance",
+   "type": "regle",
+   "question": "Que doit remettre l'assureur avant la conclusion du contrat d'assurance ?",
+   "reponse": "Une **fiche d'information sur le prix et les garanties** (sauf assurance vie), et un exemplaire du projet de contrat et de ses annexes, ou une notice qui décrit précisément les **garanties et leurs exclusions** ainsi que les obligations de l'assuré.",
+   "source": "C. assur., L. 112-2"
+  },
+  {
+   "id": "ue1-ch02-265",
+   "theme": "consommation",
+   "type": "regle",
+   "question": "Quand un commerçant peut-il organiser des soldes ?",
+   "reponse": "Pendant les deux périodes annuelles dont les dates et la durée sont fixées par arrêté (entre trois et six semaines ; **quatre semaines** aujourd'hui). Le mot « soldes » est réservé à ces opérations.",
+   "source": "C. com., L. 310-3 ; arrêté du 27 mai 2019, art. 3"
+  },
+  {
+   "id": "ue1-ch02-266",
+   "theme": "consommation",
+   "type": "regle",
+   "question": "Quels produits peuvent être vendus en soldes ?",
+   "reponse": "Seulement ceux proposés à la vente et payés depuis **au moins un mois** au début des soldes. Sinon : amende.",
+   "source": "C. com., L. 310-3, L. 310-5"
+  },
+  {
+   "id": "ue1-ch02-267",
+   "theme": "consommation",
+   "type": "regle",
+   "question": "Qu'est-ce qu'une liquidation de stock ?",
+   "reponse": "Une vente à prix réduits annoncée par publicité, pour écouler le stock à la suite d'une cessation ou d'un changement d'activité. Depuis le 28 mai 2026, elle n'a plus de régime spécial : seule l'interdiction des pratiques commerciales trompeuses l'encadre.",
+   "source": "Loi n° 2026-403 du 26 mai 2026 (abrogation de C. com., L. 310-1) ; C. consom., L. 121-2"
+  },
+  {
+   "id": "ue1-ch02-268",
+   "theme": "consommation",
+   "type": "regle",
+   "question": "Quelles formalités encadrent une liquidation, et quelle sanction si elles manquent ?",
+   "reponse": "**Aucune depuis le 28 mai 2026** : déclaration en mairie, inventaire, durée de deux mois au plus et amende de 15 000 € sont supprimés. Une fausse liquidation reste une **pratique commerciale trompeuse** (2 ans d'emprisonnement et 300 000 € d'amende).",
+   "source": "Loi n° 2026-403 du 26 mai 2026 ; C. consom., L. 121-2, L. 132-2"
   },
   {
    "id": "ue1-ch02-269",
@@ -619,12 +1315,36 @@
    "source": "Ch. mixte, 26 mai 2006, n° 03-19.376"
   },
   {
+   "id": "ue1-ch02-275",
+   "theme": "vente",
+   "type": "regle",
+   "question": "Comment le tiers qui veut acheter peut-il se protéger contre un pacte de préférence ?",
+   "reponse": "Par l'**action interrogatoire** : il demande par écrit au bénéficiaire de confirmer, dans un délai raisonnable qu'il fixe, l'existence du pacte et s'il entend s'en prévaloir.",
+   "source": "Art. 1123"
+  },
+  {
    "id": "ue1-ch02-276",
    "theme": "mecanismes",
    "type": "regle",
    "question": "Le bénéficiaire d'un pacte de préférence, interrogé par écrit par le tiers, ne répond pas dans le délai. Conséquence ?",
    "reponse": "Il ne peut plus agir en nullité ni en substitution, si l'écrit l'en avait averti. Il garde ses dommages-intérêts contre le promettant.",
    "source": "Art. 1123"
+  },
+  {
+   "id": "ue1-ch02-278",
+   "theme": "assurance",
+   "type": "regle",
+   "question": "Quels sont les droits du tiers bénéficiaire d'une stipulation pour autrui ?",
+   "reponse": "Il a dès la stipulation un **droit direct** contre le promettant. Le stipulant peut révoquer tant que le bénéficiaire n'a pas accepté ; après acceptation, c'est irrévocable.",
+   "source": "Art. 1206"
+  },
+  {
+   "id": "ue1-ch02-279",
+   "theme": "assurance",
+   "type": "regle",
+   "question": "Pourquoi l'assurance vie au profit d'un proche est-elle une stipulation pour autrui ?",
+   "reponse": "Le souscripteur (stipulant) obtient de l'assureur (promettant) le versement d'un capital à un tiers bénéficiaire, qui a un droit direct contre l'assureur.",
+   "source": "Art. 1205 ; C. assur., L. 132-8, L. 132-9"
   },
   {
    "id": "ue1-ch02-280",
@@ -643,6 +1363,14 @@
    "source": "Com., 19 mars 2025, n° 23-22.925"
   },
   {
+   "id": "ue1-ch02-282",
+   "theme": "distribution",
+   "type": "regle",
+   "question": "Où passe la frontière entre acte préparatoire permis et violation de la clause de non-concurrence d'un franchisé ?",
+   "reponse": "Préparer est permis : créer une société, déposer une marque, signer un bail pour l'après-contrat. Il y a violation dès que l'activité concurrente **commence réellement** avant la fin du contrat ou de l'engagement de non-concurrence. C'est au franchiseur de le prouver.",
+   "source": "Com., 19 mars 2025, n° 23-22.925 ; art. 1353"
+  },
+  {
    "id": "ue1-ch02-283",
    "theme": "distribution",
    "type": "regle",
@@ -657,6 +1385,14 @@
    "question": "Que vaut une clause qui limite l'activité de l'ancien franchisé après la fin d'un contrat de distribution de commerce de détail ?",
    "reponse": "Elle est **réputée non écrite**, sauf si celui qui l'invoque prouve qu'elle remplit quatre conditions cumulatives. Sinon elle tombe en entier.",
    "source": "C. com., L. 341-2 ; Com., 5 juin 2024"
+  },
+  {
+   "id": "ue1-ch02-288",
+   "theme": "distribution",
+   "type": "regle",
+   "question": "Hors réseau de magasins de commerce de détail, à quelles conditions une clause de non-concurrence après la fin d'un contrat de distribution est-elle valable ?",
+   "reponse": "Elle doit être limitée dans le **temps** et dans l'**espace**, et **proportionnée** aux intérêts légitimes à protéger (le réseau, la clientèle du territoire). Sinon, elle est nulle.",
+   "source": "Jurisprudence constante de la chambre commerciale"
   }
  ]
 }

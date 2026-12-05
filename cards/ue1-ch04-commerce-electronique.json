@@ -47,51 +47,11 @@
  },
  "cards": [
   {
-   "id": "ue1-ch04-001",
-   "theme": "commande",
-   "type": "regle",
-   "question": "Qu'est-ce qu'un contrat conclu à distance ?",
-   "reponse": "Un contrat entre un professionnel et un consommateur, conclu **sans leur présence physique simultanée**, par une ou plusieurs techniques de communication à distance, dans un système organisé de vente à distance.",
-   "source": "C. consom., L. 221-1"
-  },
-  {
-   "id": "ue1-ch04-002",
-   "theme": "commande",
-   "type": "regle",
-   "question": "Le contrat conclu sur internet échappe-t-il au droit commun des contrats ?",
-   "reponse": "Non. Consentement, capacité, contenu licite et certain, force obligatoire restent exigés. Le Code civil et le Code de la consommation **ajoutent** des règles propres à la voie électronique.",
-   "source": "Art. 1127-1 s. ; C. consom., L. 221-1 s."
-  },
-  {
-   "id": "ue1-ch04-003",
-   "theme": "commande",
-   "type": "regle",
-   "question": "Que doit indiquer celui qui propose un contrat par voie électronique, selon le Code civil ?",
-   "reponse": "Les étapes de conclusion, les moyens de repérer et corriger ses erreurs de saisie, les langues proposées, l'archivage éventuel du contrat, les règles professionnelles applicables.",
-   "source": "Art. 1127-1"
-  },
-  {
-   "id": "ue1-ch04-004",
-   "theme": "commande",
-   "type": "regle",
-   "question": "Sous quelle forme le vendeur en ligne doit-il mettre ses conditions contractuelles à disposition ?",
-   "reponse": "D'une manière qui permet au client de les **conserver et de les reproduire**, par exemple un PDF téléchargeable.",
-   "source": "Art. 1127-1"
-  },
-  {
    "id": "ue1-ch04-005",
    "theme": "commande",
    "type": "regle",
    "question": "Qu'exige la règle du « double clic » pour qu'un contrat électronique soit valablement conclu ?",
    "reponse": "Avant de confirmer, le client doit avoir pu **vérifier le détail de sa commande et son prix total**, et **corriger ses erreurs**. Il confirme ensuite pour exprimer son acceptation définitive.",
-   "source": "Art. 1127-2"
-  },
-  {
-   "id": "ue1-ch04-006",
-   "theme": "commande",
-   "type": "regle",
-   "question": "Un site enregistre la commande en un clic, sans récapitulatif ni possibilité de correction. Conséquence ?",
-   "reponse": "Le contrat n'est **pas valablement conclu** : la vérification et la correction sont une condition de validité du contrat électronique.",
    "source": "Art. 1127-2"
   },
   {
@@ -103,14 +63,6 @@
    "source": "Art. 1127-2"
   },
   {
-   "id": "ue1-ch04-008",
-   "theme": "commande",
-   "type": "regle",
-   "question": "Quand une commande ou un accusé de réception électronique est-il considéré comme reçu ?",
-   "reponse": "Dès que son destinataire **peut y avoir accès**, même s'il ne l'a pas encore lu.",
-   "source": "Art. 1127-2"
-  },
-  {
    "id": "ue1-ch04-009",
    "theme": "commande",
    "type": "regle",
@@ -119,60 +71,12 @@
    "source": "Art. 1127-3"
   },
   {
-   "id": "ue1-ch04-010",
-   "theme": "commande",
-   "type": "regle",
-   "question": "Un contrat conclu uniquement par échange de courriels est-il soumis au double clic ?",
-   "reponse": "Non : les contrats conclus **exclusivement par courriels** échappent aux informations sur les étapes et au double clic.",
-   "source": "Art. 1127-3"
-  },
-  {
-   "id": "ue1-ch04-011",
-   "theme": "commande",
-   "type": "regle",
-   "question": "Avant la commande en ligne, que doit rappeler le professionnel au consommateur ?",
-   "reponse": "Les **caractéristiques essentielles**, le **prix**, la **durée** du contrat et, s'il y a lieu, la durée minimale d'engagement. De façon lisible et compréhensible.",
-   "source": "C. consom., L. 221-14"
-  },
-  {
    "id": "ue1-ch04-012",
    "theme": "commande",
    "type": "regle",
    "question": "Que doit indiquer le bouton qui valide une commande en ligne d'un consommateur ?",
    "reponse": "Une mention claire : « **commande avec obligation de paiement** » ou une formule analogue, sans ambiguïté. Le consommateur doit reconnaître explicitement qu'il s'engage à payer.",
    "source": "C. consom., L. 221-14"
-  },
-  {
-   "id": "ue1-ch04-013",
-   "theme": "commande",
-   "type": "regle",
-   "question": "Un bouton « Continuer » ou « Valider » suffit-il à engager le consommateur à payer ?",
-   "reponse": "Non : il ne lui fait pas comprendre que le clic déclenche un paiement. Il faut « Payer », « Commander et payer » ou une formule analogue.",
-   "source": "C. consom., L. 221-14"
-  },
-  {
-   "id": "ue1-ch04-014",
-   "theme": "commande",
-   "type": "regle",
-   "question": "Quand le site doit-il afficher les moyens de paiement acceptés et les restrictions de livraison ?",
-   "reponse": "Clairement et lisiblement, **au plus tard au début du processus de commande**.",
-   "source": "C. consom., L. 221-14"
-  },
-  {
-   "id": "ue1-ch04-015",
-   "theme": "commande",
-   "type": "regle",
-   "question": "Dans un contrat à distance, quelles informations le professionnel ajoute-t-il aux informations générales dues à tout consommateur ?",
-   "reponse": "L'existence du **droit de rétractation** (conditions, délai, formulaire type) ou son absence, le coût du renvoi du bien à la charge du consommateur, et ses coordonnées complètes.",
-   "source": "C. consom., L. 221-5"
-  },
-  {
-   "id": "ue1-ch04-016",
-   "theme": "commande",
-   "type": "regle",
-   "question": "Quelle sanction encourt le professionnel qui manque aux obligations d'information, de bouton de paiement ou de confirmation du contrat à distance ?",
-   "reponse": "Une **amende administrative** (DGCCRF) de 15 000 € au plus pour une personne physique, 75 000 € pour une personne morale. S'y ajoutent les sanctions civiles propres à chaque règle.",
-   "source": "C. consom., L. 242-10"
   },
   {
    "id": "ue1-ch04-017",
@@ -197,14 +101,6 @@
    "question": "Quelle est la valeur d'un écrit électronique comme preuve ?",
    "reponse": "La **même force probante** que l'écrit papier, si l'on peut identifier la personne dont il émane et s'il est conservé de façon à en garantir l'**intégrité**.",
    "source": "Art. 1366"
-  },
-  {
-   "id": "ue1-ch04-020",
-   "theme": "preuve",
-   "type": "regle",
-   "question": "À quoi sert la signature d'un acte ?",
-   "reponse": "Elle **identifie** son auteur et **manifeste son consentement** aux obligations qui découlent de l'acte.",
-   "source": "Art. 1367"
   },
   {
    "id": "ue1-ch04-021",
@@ -247,22 +143,6 @@
    "source": "Art. 1366, 1367 ; décret 2017-1416"
   },
   {
-   "id": "ue1-ch04-026",
-   "theme": "apres",
-   "type": "regle",
-   "question": "Quand le professionnel doit-il confirmer au consommateur un contrat conclu à distance ?",
-   "reponse": "Sur un **support durable**, dans un délai raisonnable, **au plus tard à la livraison** du bien ou **avant le début** du service. Avec le formulaire type de rétractation s'il y a lieu.",
-   "source": "C. consom., L. 221-13"
-  },
-  {
-   "id": "ue1-ch04-027",
-   "theme": "apres",
-   "type": "regle",
-   "question": "Qu'est-ce qu'un support durable ?",
-   "reponse": "Tout instrument qui permet de **stocker** des informations personnellement adressées, de s'y reporter et de les **reproduire à l'identique**. Ex. : courriel, PDF ; pas une page web modifiable.",
-   "source": "C. consom., art. liminaire"
-  },
-  {
    "id": "ue1-ch04-028",
    "theme": "apres",
    "type": "regle",
@@ -279,84 +159,12 @@
    "source": "C. consom., L. 216-6, L. 216-7"
   },
   {
-   "id": "ue1-ch04-030",
-   "theme": "apres",
-   "type": "regle",
-   "question": "Un contrat en ligne d'au moins 120 € : quelle obligation de conservation pèse sur le professionnel ?",
-   "reponse": "Conserver l'écrit qui constate le contrat **10 ans** et en garantir l'**accès** au consommateur à tout moment, sur demande.",
-   "source": "C. consom., L. 213-1, D. 213-1"
-  },
-  {
-   "id": "ue1-ch04-031",
-   "theme": "apres",
-   "type": "regle",
-   "question": "D'où part le délai de conservation de 10 ans d'un contrat en ligne ?",
-   "reponse": "De la conclusion si la livraison est immédiate. Sinon, conservation jusqu'à la livraison ou l'exécution, **puis 10 ans** à compter de celle-ci.",
-   "source": "C. consom., D. 213-1, D. 213-2"
-  },
-  {
-   "id": "ue1-ch04-032",
-   "theme": "apres",
-   "type": "regle",
-   "question": "Le défaut de conservation d'un contrat en ligne de 500 € entraîne-t-il sa nullité ?",
-   "reponse": "Non : l'écrit n'est **pas une condition de validité** de la vente (consensualisme). La conservation est une obligation du professionnel, qui sert la preuve.",
-   "source": "Art. 1172 ; C. consom., L. 213-1"
-  },
-  {
-   "id": "ue1-ch04-033",
-   "theme": "apres",
-   "type": "regle",
-   "question": "Comment le consommateur exerce-t-il son droit de rétractation ?",
-   "reponse": "Avant la fin du délai, par le **formulaire type** ou toute autre **déclaration dénuée d'ambiguïté**, et, pour un contrat conclu en ligne, par la **fonctionnalité de rétractation** du site. Il prouve l'avoir exercé.",
-   "source": "C. consom., L. 221-21, L. 221-22"
-  },
-  {
-   "id": "ue1-ch04-034",
-   "theme": "apres",
-   "type": "regle",
-   "question": "Depuis le 19 juin 2026, que doit proposer un site marchand pour la rétractation ?",
-   "reponse": "Une **fonctionnalité de rétractation** en ligne, **gratuite**, facile d'accès pendant tout le délai, avec un accusé de réception sur support durable.",
-   "source": "C. consom., L. 221-21 (ord. 2026-2 du 5 janv. 2026)"
-  },
-  {
-   "id": "ue1-ch04-035",
-   "theme": "apres",
-   "type": "regle",
-   "question": "Après sa rétractation, dans quel délai le consommateur renvoie-t-il le bien ?",
-   "reponse": "Au plus tard **14 jours** après avoir communiqué sa décision, sauf si le professionnel propose de venir le chercher.",
-   "source": "C. consom., L. 221-23"
-  },
-  {
-   "id": "ue1-ch04-036",
-   "theme": "apres",
-   "type": "regle",
-   "question": "Le professionnel peut-il attendre avant de rembourser un bien dont le consommateur s'est rétracté ?",
-   "reponse": "Oui : jusqu'à **récupération du bien** ou jusqu'à la **preuve de son expédition**, la date retenue étant la première des deux.",
-   "source": "C. consom., L. 221-24"
-  },
-  {
-   "id": "ue1-ch04-037",
-   "theme": "apres",
-   "type": "regle",
-   "question": "Le consommateur qui se rétracte répond-il de l'usure du bien ?",
-   "reponse": "Oui, de la **dépréciation** due à des manipulations autres que celles nécessaires pour établir sa nature, ses caractéristiques et son bon fonctionnement.",
-   "source": "C. consom., L. 221-23"
-  },
-  {
    "id": "ue1-ch04-038",
    "theme": "apres",
    "type": "regle",
    "question": "Un service commencé, à la demande expresse du consommateur, pendant le délai de rétractation : que doit-il s'il se rétracte ensuite ?",
    "reponse": "Un montant **proportionnel** au service fourni jusqu'à sa rétractation.",
    "source": "C. consom., L. 221-25"
-  },
-  {
-   "id": "ue1-ch04-039",
-   "theme": "apres",
-   "type": "regle",
-   "question": "Un consommateur télécharge un jeu vidéo acheté en ligne. Peut-il se rétracter ?",
-   "reponse": "Non, si le téléchargement a commencé avec son **accord préalable exprès** et sa **renonciation** au droit de rétractation (contenu numérique sans support matériel).",
-   "source": "C. consom., L. 221-28, 13°"
   },
   {
    "id": "ue1-ch04-040",
@@ -367,28 +175,12 @@
    "source": "C. consom., L. 221-3, L. 221-18"
   },
   {
-   "id": "ue1-ch04-041",
-   "theme": "apres",
-   "type": "regle",
-   "question": "Un abonnement souscrit en ligne : comment le consommateur doit-il pouvoir le résilier ?",
-   "reponse": "Par une **fonctionnalité gratuite** de résiliation en ligne (« résilier votre contrat »), facile d'accès. Le professionnel confirme la réception et la date de fin. Sanction : amende administrative.",
-   "source": "C. consom., L. 215-1-1"
-  },
-  {
    "id": "ue1-ch04-042",
    "theme": "apres",
    "type": "cas",
    "question": "Le 2 mars N, Mme Okafor, particulière, s'inscrit en ligne à une formation d'anglais de 20 séances à distance, pour 600 €. À sa demande expresse, les séances commencent dès le 4 mars. Après 5 séances, le 10 mars, elle utilise la fonctionnalité « Renoncer au contrat » du site. L'organisme refuse tout remboursement, au motif que la formation a commencé.\n\n**Mme Okafor peut-elle se rétracter, et que lui doit-on ?**",
    "reponse": "**Problème** : le consommateur peut-il se rétracter d'un service commencé à sa demande pendant le délai, et que doit-il alors ?\n**Règle** : pour un service conclu à distance, le consommateur dispose de 14 jours à compter de la conclusion pour se rétracter sans motif (C. consom., art. L. 221-18). S'il a demandé que le service commence pendant ce délai, il peut encore se rétracter mais paie un montant proportionnel au service fourni (art. L. 221-25). Seul un service pleinement exécuté avant la fin du délai, avec renonciation expresse, échappe à la rétractation (art. L. 221-28). Le professionnel rembourse dans les 14 jours (art. L. 221-24).\n**Application** : contrat conclu le 2 mars, rétractation le 10 mars : dans le délai. La formation n'est pas pleinement exécutée (5 séances sur 20). Les 5 séances suivies représentent 5/20 du prix.\n**Conclusion** : la rétractation est valable. Mme Okafor doit 150 € ; l'organisme lui rembourse 450 € dans les 14 jours.",
    "source": "C. consom., L. 221-18, L. 221-24, L. 221-25, L. 221-28"
-  },
-  {
-   "id": "ue1-ch04-043",
-   "theme": "domaine",
-   "type": "regle",
-   "question": "Qu'est-ce qu'un nom de domaine ?",
-   "reponse": "L'**adresse lisible** d'un site internet, qui correspond à une adresse IP. Il comporte un nom et une extension : « entreprise.fr ».",
-   "source": "CPCE, L. 45"
   },
   {
    "id": "ue1-ch04-044",
@@ -399,36 +191,12 @@
    "source": "CPCE, L. 45-1 s."
   },
   {
-   "id": "ue1-ch04-045",
-   "theme": "domaine",
-   "type": "regle",
-   "question": "Quand un nom de domaine en « .fr » peut-il être refusé ou supprimé ?",
-   "reponse": "Notamment s'il risque de porter atteinte à un **droit de propriété intellectuelle** ou de la **personnalité**, sauf si le demandeur a un **intérêt légitime** et agit de **bonne foi**.",
-   "source": "CPCE, L. 45-2"
-  },
-  {
    "id": "ue1-ch04-046",
    "theme": "domaine",
    "type": "regle",
    "question": "Comment le titulaire d'une marque obtient-il la suppression ou le transfert d'un nom de domaine « .fr » qui la reprend ?",
    "reponse": "Auprès de l'**AFNIC** (procédure extrajudiciaire, rapide) ou devant le juge, s'il démontre son intérêt à agir et une atteinte sans intérêt légitime ni bonne foi du titulaire.",
    "source": "CPCE, L. 45-6"
-  },
-  {
-   "id": "ue1-ch04-047",
-   "theme": "domaine",
-   "type": "regle",
-   "question": "Enregistrer un nom de domaine donne-t-il un droit opposable au titulaire d'une marque antérieure ?",
-   "reponse": "Non. L'enregistrement ne neutralise pas les **droits antérieurs** : il faut faire une recherche d'antériorité avant de choisir son nom.",
-   "source": "CPI, L. 713-2 ; CPCE, L. 45-2"
-  },
-  {
-   "id": "ue1-ch04-048",
-   "theme": "domaine",
-   "type": "regle",
-   "question": "Qu'est-ce qu'une marque ?",
-   "reponse": "Un signe servant à **distinguer** les produits ou services d'une personne de ceux d'autres personnes, et représentable clairement et précisément dans le registre.",
-   "source": "CPI, L. 711-1"
   },
   {
    "id": "ue1-ch04-049",
@@ -479,14 +247,6 @@
    "source": "CPI, L. 112-1"
   },
   {
-   "id": "ue1-ch04-055",
-   "theme": "domaine",
-   "type": "regle",
-   "question": "Combien de temps durent les droits d'auteur ?",
-   "reponse": "Droits **patrimoniaux** (exploiter, céder) : la vie de l'auteur plus **70 ans**. Droits **moraux** (paternité, respect de l'œuvre) : perpétuels, inaliénables.",
-   "source": "CPI, L. 121-1, L. 123-1"
-  },
-  {
    "id": "ue1-ch04-056",
    "theme": "domaine",
    "type": "regle",
@@ -519,22 +279,6 @@
    "source": "Art. 1240 ; Com., 26 juin 2024"
   },
   {
-   "id": "ue1-ch04-060",
-   "theme": "domaine",
-   "type": "regle",
-   "question": "Que retient la chambre commerciale le 26 juin 2024 sur le parasitisme ?",
-   "reponse": "Celui qui se dit victime doit d'abord **identifier la valeur économique individualisée** qu'il invoque, puis prouver la volonté du tiers de s'inscrire dans son sillage.",
-   "source": "Com., 26 juin 2024, n° 23-13.535 et n° 22-17.647"
-  },
-  {
-   "id": "ue1-ch04-061",
-   "theme": "domaine",
-   "type": "regle",
-   "question": "Que retient la chambre commerciale le 26 mars 2025 (Meta c/ Cargo Media, « Facebook ») ?",
-   "reponse": "Un même acte peut être à la fois une **contrefaçon de marque** et une **concurrence déloyale** s'il atteint aussi le nom commercial ou le nom de domaine. Préjudice distinct réparé, sans double indemnisation.",
-   "source": "Com., 26 mars 2025, n° 23-13.589"
-  },
-  {
    "id": "ue1-ch04-062",
    "theme": "domaine",
    "type": "memo",
@@ -559,28 +303,12 @@
    "source": "Art. 1240 ; Com., 26 juin 2024"
   },
   {
-   "id": "ue1-ch04-065",
-   "theme": "site",
-   "type": "regle",
-   "question": "Entre professionnels, quand le vendeur doit-il communiquer ses conditions générales de vente ?",
-   "reponse": "À **tout acheteur professionnel qui les demande**, sur support durable. Elles sont le **socle unique** de la négociation commerciale. Refus : amende administrative (15 000 € / 75 000 €).",
-   "source": "C. com., L. 441-1"
-  },
-  {
    "id": "ue1-ch04-066",
    "theme": "site",
    "type": "regle",
    "question": "Un lien « CGV » en bas de page suffit-il à les rendre opposables à l'acheteur en ligne ?",
    "reponse": "Pas forcément : il faut prouver qu'il les a **connues et acceptées**. Bonne pratique : une **case non précochée** « J'accepte les CGV », avec un lien accessible avant la commande.",
    "source": "Art. 1119, 1127-1"
-  },
-  {
-   "id": "ue1-ch04-067",
-   "theme": "site",
-   "type": "regle",
-   "question": "Quelle différence entre CGV et CGU ?",
-   "reponse": "**CGV** : les conditions d'une vente ou d'une prestation (prix, livraison, garanties).\n**CGU** : les règles d'utilisation d'un service ou d'une plateforme (compte, comportements interdits, modération). Un site peut avoir les deux.",
-   "source": "Cours"
   },
   {
    "id": "ue1-ch04-068",
@@ -615,52 +343,12 @@
    "source": "DSA, art. 8 ; LCEN, art. 6"
   },
   {
-   "id": "ue1-ch04-072",
-   "theme": "site",
-   "type": "regle",
-   "question": "Que retient la 1re chambre civile le 12 juillet 2012 (Google, Bac Films) sur l'hébergeur ?",
-   "reponse": "On ne peut pas lui imposer d'empêcher toute remise en ligne future d'un contenu déjà retiré : ce serait une **surveillance générale**. Chaque nouvelle mise en ligne exige une **nouvelle notification**.",
-   "source": "1re civ., 12 juill. 2012, n° 11-13.666 et 11-13.669"
-  },
-  {
-   "id": "ue1-ch04-073",
-   "theme": "site",
-   "type": "regle",
-   "question": "Que doit contenir un signalement pour donner à l'hébergeur connaissance d'un contenu illicite ?",
-   "reponse": "L'**emplacement exact** du contenu (URL), les **raisons** de son caractère illicite, l'identité du notifiant et une déclaration de bonne foi : assez précis pour que l'illicéité apparaisse sans examen juridique approfondi.",
-   "source": "DSA, art. 16"
-  },
-  {
-   "id": "ue1-ch04-074",
-   "theme": "site",
-   "type": "regle",
-   "question": "Que retient la 1re chambre civile le 23 novembre 2022 (site espagnol de GPA) ?",
-   "reponse": "Un site qui propose à un public français l'accès à la **GPA**, interdite en France, est **manifestement illicite**. Informé, l'hébergeur devait le rendre promptement inaccessible en France : il engage sa responsabilité.",
-   "source": "1re civ., 23 nov. 2022, n° 21-10.220"
-  },
-  {
    "id": "ue1-ch04-075",
    "theme": "site",
    "type": "regle",
    "question": "Une plateforme qui modère les commentaires perd-elle la qualité d'hébergeur ?",
    "reponse": "Non : la modération ne suffit pas. Elle devient éditeur seulement si elle joue un **rôle actif** sur le contenu (choix, rédaction, mise en avant éditoriale).",
    "source": "DSA, art. 6 et 7 ; jurisprudence"
-  },
-  {
-   "id": "ue1-ch04-076",
-   "theme": "site",
-   "type": "regle",
-   "question": "De quoi répond l'éditeur d'un site ?",
-   "reponse": "De **tout le contenu** qu'il publie ou contrôle, sans le régime protecteur de l'hébergeur : responsabilité **civile** (dommages-intérêts) et **pénale** (diffamation, contrefaçon, pratique commerciale trompeuse).",
-   "source": "Art. 1240 ; loi 29 juill. 1881"
-  },
-  {
-   "id": "ue1-ch04-077",
-   "theme": "site",
-   "type": "regle",
-   "question": "Quelles mentions légales un site professionnel doit-il afficher ?",
-   "reponse": "L'identité de l'éditeur (dénomination, siège, téléphone, RCS, capital), le **directeur de la publication** et l'identité de l'**hébergeur**. Omission : délit puni d'un an d'emprisonnement et 75 000 € d'amende.",
-   "source": "LCEN, art. 1-1 et 19"
   },
   {
    "id": "ue1-ch04-078",
@@ -703,14 +391,6 @@
    "source": "CPI, L. 113-9"
   },
   {
-   "id": "ue1-ch04-083",
-   "theme": "site",
-   "type": "regle",
-   "question": "Qu'est-ce qu'une œuvre collective, et à qui appartient-elle ?",
-   "reponse": "Une œuvre créée à l'**initiative** d'une personne qui l'édite et la divulgue sous son nom, où les apports des auteurs se fondent dans l'ensemble. Elle appartient à cette personne, investie des droits d'auteur.",
-   "source": "CPI, L. 113-2, L. 113-5"
-  },
-  {
    "id": "ue1-ch04-084",
    "theme": "site",
    "type": "cas",
@@ -735,60 +415,12 @@
    "source": "Règl. (UE) 2022/2065"
   },
   {
-   "id": "ue1-ch04-087",
-   "theme": "regulation",
-   "type": "regle",
-   "question": "Quelle autorité régule les plateformes en France ?",
-   "reponse": "L'**ARCOM**, née en 2022 de la fusion du CSA et de la Hadopi. Elle coordonne l'application du DSA en France et ses pouvoirs ont été renforcés par la loi SREN.",
-   "source": "Loi 2021-1382 ; loi 2024-449 (SREN)"
-  },
-  {
-   "id": "ue1-ch04-088",
-   "theme": "regulation",
-   "type": "regle",
-   "question": "Que risque l'hébergeur qui ne retire pas en 24 heures un contenu pédopornographique signalé par les autorités ?",
-   "reponse": "**Un an d'emprisonnement et 250 000 € d'amende** (loi SREN du 21 mai 2024).",
-   "source": "Loi 2024-449 du 21 mai 2024 (SREN)"
-  },
-  {
-   "id": "ue1-ch04-089",
-   "theme": "regulation",
-   "type": "regle",
-   "question": "Quelle peine complémentaire la loi SREN prévoit-elle contre l'auteur de cyberharcèlement ?",
-   "reponse": "La **suspension de ses comptes** sur les réseaux sociaux, jusqu'à **6 mois** (1 an en récidive).",
-   "source": "C. pén., 131-35-1 (loi SREN)"
-  },
-  {
    "id": "ue1-ch04-090",
    "theme": "regulation",
    "type": "memo",
    "question": "Quels sont les quatre niveaux de risque du règlement européen sur l'IA ?",
    "reponse": "**Inacceptable** → interdit.\n**Élevé** → autorisé sous conditions strictes.\n**Limité** → obligation de transparence.\n**Minimal** → libre.",
    "source": "Règl. (UE) 2024/1689 (AI Act)"
-  },
-  {
-   "id": "ue1-ch04-091",
-   "theme": "regulation",
-   "type": "regle",
-   "question": "Donne trois exemples d'IA à risque inacceptable, donc interdites.",
-   "reponse": "La **notation sociale**, l'exploitation de la **vulnérabilité** des personnes, l'identification biométrique à distance **en temps réel** dans l'espace public à des fins répressives (sauf exceptions). Interdites depuis le 2 février 2025.",
-   "source": "AI Act, art. 5"
-  },
-  {
-   "id": "ue1-ch04-092",
-   "theme": "regulation",
-   "type": "regle",
-   "question": "Qu'impose le règlement sur l'IA pour un chatbot ou une IA générative (risque limité) ?",
-   "reponse": "La **transparence** : informer l'utilisateur qu'il échange avec une IA et signaler les contenus générés ou manipulés (hypertrucages).",
-   "source": "AI Act, art. 50"
-  },
-  {
-   "id": "ue1-ch04-093",
-   "theme": "regulation",
-   "type": "regle",
-   "question": "Qu'est-ce qu'une IA à haut risque, et quand ses obligations s'appliquent-elles ?",
-   "reponse": "Une IA à fort impact sur la santé, la sécurité ou les droits fondamentaux (recrutement, éducation, crédit, justice). Obligations (gestion des risques, contrôle humain) reportées au **2 décembre 2027** par l'omnibus de 2026.",
-   "source": "AI Act, art. 6 ; règl. (UE) 2026/1744"
   },
   {
    "id": "ue1-ch04-094",

@@ -1,5 +1,5 @@
 {
- "note": "Cartes retirées de l'app le 2026-11-20 (tri sur les annales). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient.",
+ "note": "Cartes retirées de l'app le 2026-11-20 (tri sur les annales). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient. | Cartes retirées de l'app le 2026-12-05 (objectif 12-14/20 avec un temps de révision limité : doublons, définitions sans usage dans un cas, arrêts de nuance, détails). Pour en remettre une : la recopier telle quelle dans le paquet, avec le même id ; la progression revient.",
  "deck": "ue1-ch01",
  "cards": [
   {
@@ -27,6 +27,22 @@
    "source": "Art. 1115"
   },
   {
+   "id": "ue1-ch01-007",
+   "theme": "formation",
+   "type": "regle",
+   "question": "Une rétractation irrégulière de l'offre empêche-t-elle la conclusion du contrat ?",
+   "reponse": "Oui. Le contrat n'est pas conclu, même si le destinataire voulait accepter.",
+   "source": "Art. 1116"
+  },
+  {
+   "id": "ue1-ch01-008",
+   "theme": "formation",
+   "type": "regle",
+   "question": "Quelle responsabilité entraîne la rétractation irrégulière d'une offre, et quelle limite d'indemnisation ?",
+   "reponse": "Une responsabilité extracontractuelle, sans compenser la perte des avantages attendus du contrat.",
+   "source": "Art. 1116"
+  },
+  {
    "id": "ue1-ch01-009",
    "theme": "formation",
    "type": "regle",
@@ -35,12 +51,36 @@
    "source": "Art. 1117"
   },
   {
+   "id": "ue1-ch01-010",
+   "theme": "formation",
+   "type": "regle",
+   "question": "Offre sans délai, réponse quatre mois plus tard. Quel réflexe ?",
+   "reponse": "Vérifier si le délai raisonnable est dépassé. Si oui, l'offre est caduque et aucun contrat ne se forme.",
+   "source": "Art. 1116, 1117"
+  },
+  {
+   "id": "ue1-ch01-011",
+   "theme": "formation",
+   "type": "regle",
+   "question": "Définis l'acceptation.",
+   "reponse": "La manifestation de volonté de son auteur d'être lié dans les termes de l'offre.",
+   "source": "Art. 1118"
+  },
+  {
    "id": "ue1-ch01-013",
    "theme": "formation",
    "type": "regle",
    "question": "Une acceptation peut-elle être rétractée ?",
    "reponse": "Oui, tant qu'elle n'est pas parvenue à l'offrant et si la rétractation lui parvient avant elle.",
    "source": "Art. 1118"
+  },
+  {
+   "id": "ue1-ch01-015",
+   "theme": "formation",
+   "type": "regle",
+   "question": "Quelles sont les exceptions au principe selon lequel le silence ne vaut pas acceptation ?",
+   "reponse": "La loi, les usages, les relations d'affaires et les circonstances particulières.",
+   "source": "Art. 1120"
   },
   {
    "id": "ue1-ch01-019",
@@ -107,6 +147,14 @@
    "source": "Art. 1137, al. 3"
   },
   {
+   "id": "ue1-ch01-039",
+   "theme": "validite",
+   "type": "regle",
+   "question": "L'erreur provoquée par un dol doit-elle être excusable ?",
+   "reponse": "Elle est toujours excusable.",
+   "source": "Art. 1139"
+  },
+  {
    "id": "ue1-ch01-040",
    "theme": "validite",
    "type": "regle",
@@ -131,6 +179,22 @@
    "source": "Art. 1141"
   },
   {
+   "id": "ue1-ch01-045",
+   "theme": "validite",
+   "type": "regle",
+   "question": "Quelles sont les quatre conditions de l'abus de dépendance ?",
+   "reponse": "1. Un état de dépendance.\n2. Un abus.\n3. Un engagement qui n'aurait pas été pris sans cette contrainte.\n4. Un avantage manifestement excessif.",
+   "source": "Art. 1143"
+  },
+  {
+   "id": "ue1-ch01-047",
+   "theme": "validite",
+   "type": "regle",
+   "question": "D'où part le délai de nullité en cas d'erreur ou de dol ?",
+   "reponse": "Du jour de leur découverte.",
+   "source": "Art. 1144"
+  },
+  {
    "id": "ue1-ch01-048",
    "theme": "validite",
    "type": "regle",
@@ -145,6 +209,14 @@
    "question": "Quels sont les incapables de contracter visés par le Code civil ?",
    "reponse": "Les mineurs non émancipés et les majeurs protégés.",
    "source": "Art. 1146"
+  },
+  {
+   "id": "ue1-ch01-052",
+   "theme": "validite",
+   "type": "regle",
+   "question": "Quel est l'effet d'un acte passé sans pouvoir ou au-delà du pouvoir ?",
+   "reponse": "Il est inopposable au représenté, sauf si le tiers a légitimement cru aux pouvoirs du représentant.",
+   "source": "Art. 1156"
   },
   {
    "id": "ue1-ch01-053",
@@ -195,6 +267,22 @@
    "source": "Art. 1168"
   },
   {
+   "id": "ue1-ch01-062",
+   "theme": "validite",
+   "type": "regle",
+   "question": "Qui peut demander la nullité absolue ?",
+   "reponse": "Toute personne justifiant d'un intérêt et le ministère public.",
+   "source": "Art. 1180"
+  },
+  {
+   "id": "ue1-ch01-063",
+   "theme": "validite",
+   "type": "regle",
+   "question": "Qui peut demander la nullité relative ?",
+   "reponse": "Seulement la partie que la loi entend protéger.",
+   "source": "Art. 1181"
+  },
+  {
    "id": "ue1-ch01-064",
    "theme": "validite",
    "type": "regle",
@@ -203,12 +291,36 @@
    "source": "Com., 22 mars 2016"
   },
   {
+   "id": "ue1-ch01-065",
+   "theme": "validite",
+   "type": "regle",
+   "question": "Une nullité absolue peut-elle être confirmée ?",
+   "reponse": "Non. Seule la nullité relative peut l'être.",
+   "source": "Art. 1180, 1181"
+  },
+  {
    "id": "ue1-ch01-066",
    "theme": "validite",
    "type": "regle",
    "question": "Que doit mentionner l'acte de confirmation ?",
    "reponse": "L'objet de l'obligation et le vice affectant le contrat.",
    "source": "Art. 1182"
+  },
+  {
+   "id": "ue1-ch01-067",
+   "theme": "validite",
+   "type": "regle",
+   "question": "L'exécution du contrat peut-elle valoir confirmation ?",
+   "reponse": "Oui, si elle est volontaire et faite en connaissance de la cause de nullité.",
+   "source": "Art. 1182"
+  },
+  {
+   "id": "ue1-ch01-070",
+   "theme": "validite",
+   "type": "regle",
+   "question": "La victime d'une nullité peut-elle aussi obtenir réparation ?",
+   "reponse": "Oui, selon le droit commun de la responsabilité extracontractuelle.",
+   "source": "Art. 1178, al. 4"
   },
   {
    "id": "ue1-ch01-071",
@@ -243,6 +355,14 @@
    "source": "Art. 1135"
   },
   {
+   "id": "ue1-ch01-082",
+   "theme": "validite",
+   "type": "regle",
+   "question": "Un acheteur acquiert un appartement à Lyon pour une mutation finalement annulée. Nullité ?",
+   "reponse": "Non : c'est une erreur sur un simple motif.\nSauf si la mutation figurait expressément au contrat comme élément déterminant.",
+   "source": "Art. 1135"
+  },
+  {
    "id": "ue1-ch01-084",
    "theme": "validite",
    "type": "regle",
@@ -267,6 +387,14 @@
    "source": "Art. 1142"
   },
   {
+   "id": "ue1-ch01-088",
+   "theme": "validite",
+   "type": "regle",
+   "question": "Une entreprise rentable est vendue 1 €. Quelle nullité, et qui peut agir ?",
+   "reponse": "Nullité relative, pour contrepartie dérisoire : la règle protège le vendeur.\nLui seul peut agir, et il peut confirmer la vente.",
+   "source": "Art. 1169, 1181"
+  },
+  {
    "id": "ue1-ch01-089",
    "theme": "validite",
    "type": "regle",
@@ -281,6 +409,14 @@
    "question": "Les sanctions de l'inexécution peuvent-elles se cumuler ?",
    "reponse": "Oui, si elles ne sont pas incompatibles. Les dommages-intérêts peuvent toujours s'y ajouter.",
    "source": "Art. 1217"
+  },
+  {
+   "id": "ue1-ch01-096",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Quelles sont les conditions de l'exception préventive ?",
+   "reponse": "Une inexécution manifeste à l'échéance, des conséquences suffisamment graves, et une notification rapide.",
+   "source": "Art. 1220"
   },
   {
    "id": "ue1-ch01-099",
@@ -331,6 +467,14 @@
    "source": "Art. 1226"
   },
   {
+   "id": "ue1-ch01-108",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Que peut décider le juge saisi d'une résolution ?",
+   "reponse": "Constater ou prononcer la résolution, ordonner l'exécution avec un délai éventuel, ou allouer seulement des dommages-intérêts.",
+   "source": "Art. 1228"
+  },
+  {
    "id": "ue1-ch01-109",
    "theme": "sanctions",
    "type": "regle",
@@ -355,12 +499,28 @@
    "source": "Art. 1230"
   },
   {
+   "id": "ue1-ch01-112",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Quelles sont les trois conditions de fond des dommages-intérêts contractuels ?",
+   "reponse": "Une inexécution, un préjudice et un lien de causalité.",
+   "source": "Art. 1231-1 s."
+  },
+  {
    "id": "ue1-ch01-113",
    "theme": "sanctions",
    "type": "regle",
    "question": "Une mise en demeure est-elle requise pour des dommages-intérêts ?",
    "reponse": "Oui, sauf si l'inexécution est définitive.",
    "source": "Art. 1231"
+  },
+  {
+   "id": "ue1-ch01-114",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Que comprennent les dommages-intérêts ?",
+   "reponse": "La perte subie et le gain manqué.",
+   "source": "Art. 1231-2"
   },
   {
    "id": "ue1-ch01-117",
@@ -387,12 +547,28 @@
    "source": "Art. 1218"
   },
   {
+   "id": "ue1-ch01-121",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Force majeure définitive : quel effet ?",
+   "reponse": "Le contrat est résolu de plein droit et les parties sont libérées.",
+   "source": "Art. 1218, 1351"
+  },
+  {
    "id": "ue1-ch01-122",
    "theme": "sanctions",
    "type": "regle",
    "question": "Un créancier empêché de profiter de la prestation peut-il invoquer la force majeure ?",
    "reponse": "Non : elle protège le débiteur empêché d'exécuter.",
    "source": "1re civ., 25 nov. 2020"
+  },
+  {
+   "id": "ue1-ch01-123",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Que fixe une clause pénale ?",
+   "reponse": "La somme due à l'avance en cas d'inexécution.",
+   "source": "Art. 1231-5"
   },
   {
    "id": "ue1-ch01-125",
@@ -411,6 +587,14 @@
    "source": "Art. 1231-5"
   },
   {
+   "id": "ue1-ch01-128",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Que retient l'arrêt Chronopost ?",
+   "reponse": "La clause limitative qui contredit la portée de l'obligation essentielle est privée d'effet.",
+   "source": "Com., 22 oct. 1996"
+  },
+  {
    "id": "ue1-ch01-129",
    "theme": "sanctions",
    "type": "regle",
@@ -425,6 +609,30 @@
    "question": "Qu'est-ce que la résolution ?",
    "reponse": "La fin d'un contrat valable, à cause d'une inexécution suffisamment grave.",
    "source": "Art. 1224"
+  },
+  {
+   "id": "ue1-ch01-140",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Le plan de travail livré est rayé, mais le client veut garder la cuisine. Que lui conseiller ?",
+   "reponse": "La réduction du prix, après mise en demeure.\nPrix non payé : il notifie sa décision. Prix déjà payé : accord ou juge.",
+   "source": "Art. 1223"
+  },
+  {
+   "id": "ue1-ch01-141",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Le menuisier refuse de finir, le client veut sa cuisine. Que lui conseiller ?",
+   "reponse": "L'exécution forcée, après mise en demeure.\nOu faire terminer par un autre artisan, aux frais du premier.",
+   "source": "Art. 1221, 1222"
+  },
+  {
+   "id": "ue1-ch01-143",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "La cuisine est livrée avec deux mois de retard malgré une mise en demeure. Le client a payé deux mois de loyer en plus. Que peut-il obtenir ?",
+   "reponse": "Des dommages-intérêts : inexécution (retard), préjudice (loyers), lien de causalité.\nLimités au dommage prévisible à la conclusion.",
+   "source": "Art. 1231-1, 1231-3"
   },
   {
    "id": "ue1-ch01-147",
@@ -483,6 +691,14 @@
    "source": "Com., 10 juil. 2007"
   },
   {
+   "id": "ue1-ch01-155",
+   "theme": "reste",
+   "type": "regle",
+   "question": "Quelle différence entre contrat synallagmatique et unilatéral ?",
+   "reponse": "Dans le premier, les obligations sont réciproques. Dans le second, une seule partie s'oblige, sans engagement réciproque.",
+   "source": "Art. 1106"
+  },
+  {
    "id": "ue1-ch01-157",
    "theme": "reste",
    "type": "regle",
@@ -507,11 +723,35 @@
    "source": "Art. 1112, al. 2 ; Manoukian"
   },
   {
+   "id": "ue1-ch01-164",
+   "theme": "reste",
+   "type": "regle",
+   "question": "Le juge peut-il forcer la conclusion du contrat après une rupture fautive ?",
+   "reponse": "Non. La victime obtient seulement réparation.",
+   "source": "Art. 1112"
+  },
+  {
+   "id": "ue1-ch01-166",
+   "theme": "reste",
+   "type": "regle",
+   "question": "Dans quelle situation le créancier de l'information est-il protégé ?",
+   "reponse": "S'il ignore légitimement l'information ou fait confiance à son cocontractant.",
+   "source": "Art. 1112-1"
+  },
+  {
    "id": "ue1-ch01-167",
    "theme": "reste",
    "type": "regle",
    "question": "Le devoir d'information porte-t-il sur la valeur de la prestation ?",
    "reponse": "Non, l'estimation de la valeur en est exclue.",
+   "source": "Art. 1112-1"
+  },
+  {
+   "id": "ue1-ch01-168",
+   "theme": "reste",
+   "type": "regle",
+   "question": "Devoir d'information : qui prouve quoi ?",
+   "reponse": "Le demandeur prouve que l'information lui était due. L'autre partie prouve qu'elle l'a fournie.",
    "source": "Art. 1112-1"
   },
   {
@@ -595,12 +835,44 @@
    "source": "Art. 1192"
   },
   {
+   "id": "ue1-ch01-186",
+   "theme": "reste",
+   "type": "regle",
+   "question": "Que signifie l'effet relatif ?",
+   "reponse": "Le contrat ne crée d'obligations qu'entre les parties.",
+   "source": "Art. 1199"
+  },
+  {
    "id": "ue1-ch01-187",
    "theme": "reste",
    "type": "regle",
    "question": "Que signifie l'opposabilité ?",
    "reponse": "Les tiers doivent respecter la situation créée par le contrat et peuvent s'en prévaloir, notamment comme preuve d'un fait.",
    "source": "Art. 1200"
+  },
+  {
+   "id": "ue1-ch01-188",
+   "theme": "reste",
+   "type": "regle",
+   "question": "Porte-fort : le tiers est-il engagé par la promesse ?",
+   "reponse": "Non. Il n'est lié que s'il ratifie ou accomplit le fait promis.",
+   "source": "Art. 1204"
+  },
+  {
+   "id": "ue1-ch01-189",
+   "theme": "reste",
+   "type": "regle",
+   "question": "Porte-fort non réalisé : quelle conséquence ?",
+   "reponse": "Le promettant peut devoir des dommages-intérêts.",
+   "source": "Art. 1204"
+  },
+  {
+   "id": "ue1-ch01-190",
+   "theme": "reste",
+   "type": "regle",
+   "question": "Stipulation pour autrui : qui sont les acteurs ?",
+   "reponse": "Le stipulant, le promettant et le tiers bénéficiaire.",
+   "source": "Art. 1205"
   },
   {
    "id": "ue1-ch01-192",
@@ -643,11 +915,27 @@
    "source": "Com., 3 juil. 2024"
   },
   {
+   "id": "ue1-ch01-197",
+   "theme": "reste",
+   "type": "regle",
+   "question": "Quel est le principe de modification du contrat ?",
+   "reponse": "Il ne se modifie que par consentement mutuel ou pour les causes prévues par la loi.",
+   "source": "Art. 1193"
+  },
+  {
    "id": "ue1-ch01-200",
    "theme": "reste",
    "type": "regle",
    "question": "Imprévision : que peuvent faire les parties si la renégociation échoue ?",
    "reponse": "Convenir de la résolution ou demander ensemble au juge d'adapter le contrat.",
+   "source": "Art. 1195"
+  },
+  {
+   "id": "ue1-ch01-202",
+   "theme": "reste",
+   "type": "regle",
+   "question": "Un contrat peut-il écarter le mécanisme de l'imprévision ?",
+   "reponse": "Oui : cette règle n'est pas d'ordre public. Le contrat peut l'écarter ou l'aménager.",
    "source": "Art. 1195"
   },
   {
@@ -731,12 +1019,36 @@
    "source": "Art. 1104 ; Les Maréchaux"
   },
   {
+   "id": "ue1-ch01-216",
+   "theme": "reste",
+   "type": "regle",
+   "question": "Un fournisseur engagé à prix fixe sur cinq ans voit ses coûts tripler après une crise imprévisible. Que peut-il faire ?",
+   "reponse": "Demander une renégociation, en continuant de livrer.\nEn cas d'échec et faute d'accord, il peut saisir le juge, qui révise le contrat ou y met fin.",
+   "source": "Art. 1195"
+  },
+  {
    "id": "ue1-ch01-218",
    "theme": "reste",
    "type": "regle",
    "question": "Des malfaçons viennent du plombier sous-traitant. Sur quel terrain le client agit-il contre lui ?",
    "reponse": "En responsabilité extracontractuelle : aucun contrat ne les lie.",
    "source": "Art. 1240 ; Besse"
+  },
+  {
+   "id": "ue1-ch01-221",
+   "theme": "reste",
+   "type": "regle",
+   "question": "Que retient l'arrêt du 23 juin 2021 sur la promesse unilatérale ?",
+   "reponse": "Le promettant qui se rétracte pendant le délai d'option n'empêche pas la vente : si le bénéficiaire **lève l'option**, le contrat est formé (**exécution forcée** possible).",
+   "source": "3e civ., 23 juin 2021 ; art. 1124"
+  },
+  {
+   "id": "ue1-ch01-222",
+   "theme": "validite",
+   "type": "regle",
+   "question": "Baldus (1re civ., 3 mai 2000) : l'écart entre le prix et la valeur suffit-il à prouver une réticence dolosive ?",
+   "reponse": "**Non.** L'acheteur n'a pas à révéler la valeur réelle du bien : se taire sur la valeur n'est pas un dol.",
+   "source": "1re civ., 3 mai 2000 ; art. 1112-1, al. 2"
   },
   {
    "id": "ue1-ch01-223",
@@ -769,6 +1081,14 @@
    "question": "Force majeure : que retient l'assemblée plénière du 14 avril 2006 ?",
    "reponse": "L'événement doit être **imprévisible** et **irrésistible** (une maladie peut l'être). Aujourd'hui l'article 1218 ajoute : un événement **échappant au contrôle** du débiteur.",
    "source": "Ass. plén., 14 avr. 2006 ; art. 1218"
+  },
+  {
+   "id": "ue1-ch01-235",
+   "theme": "reste",
+   "type": "memo",
+   "question": "Quelles rubriques dans une fiche d'arrêt ?",
+   "reponse": "**Faits** : qui, quoi, quand.\n**Procédure** : décisions antérieures, auteur du pourvoi.\n**Prétentions** des parties.\n**Problème de droit** : la question posée, en termes généraux.\n**Solution** de la Cour, puis sa **portée**.",
+   "source": "Cours, méthode"
   }
  ]
 }
