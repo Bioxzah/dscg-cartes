@@ -141,6 +141,7 @@ Règles :
 - **`source` :** l'article ou l'arrêt. C'est le seul endroit où figure le numéro d'article.
 - **Arrêts :** un arrêt important (en particulier d'une fiche de jurisprudence du professeur) a sa propre carte, **sauf si sa règle a déjà une carte** dans un paquet de l'app ou dans l'archive : il est alors seulement cité dans la fiche. La question nomme l'arrêt (nom ou juridiction et date), la réponse donne sa solution en une à deux lignes. Si la fiche du professeur se trompe sur un arrêt (formation, date), la carte prend la référence exacte et la synthèse le signale.
 - **Couverture :** chaque condition de chaque majeure, chaque sanction et chaque piège de la fiche a au moins une carte.
+- **Cas à pièges (`quizSeulement`) :** des cas réservés aux quiz cas et à l'examen blanc de l'app, jamais en révision quotidienne, pour s'entraîner les derniers jours avant l'examen. Ajoute `"quizSeulement": true` à la carte, et une cinquième ligne `**Piège** : …` qui nomme le raisonnement tentant mais faux, et le réflexe qui l'évite. Le piège vient du cours (les encadrés « Piège » des fiches) ou des annales. Ne les crée que si l'utilisateur le demande.
 - **Proportions indicatives :** 6 à 10 vrais `cas` par chapitre, un `memo` de méthode quand le chapitre a une démarche propre, le reste en `regle`.
 - **Volume indicatif :** 80 à 120 cartes par chapitre, toutes essentielles. Un détail de la fiche peut ne pas avoir de carte.
 

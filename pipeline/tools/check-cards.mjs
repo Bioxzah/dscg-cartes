@@ -61,7 +61,7 @@ cards.forEach((c, i) => {
   if (c.id !== want) errors.push(`carte n°${i + 1} : identifiant « ${c.id} », attendu « ${want} » (numérotation continue${base ? ` après ${highest}` : ' à partir de 001'})`);
   if (/\b(art\.|article)\s*\d/i.test(c.question ?? '')) warnings.push(`${c.id} : numéro d'article dans la question`);
   if (c.type !== 'cas' && (c.reponse ?? '').split(/\s+/).length > 45) warnings.push(`${c.id} : réponse longue (${c.reponse.split(/\s+/).length} mots)`);
-  if (c.type === 'cas' && !/^\*\*Problème\*\* : [^\n]+\n\*\*Règle\*\* : [^\n]+\n\*\*Application\*\* : [^\n]+\n\*\*Conclusion\*\* : [^\n]+$/.test(c.reponse ?? '')) warnings.push(`${c.id} : un cas répond en quatre lignes Problème / Règle / Application / Conclusion`);
+  if (c.type === 'cas' && !/^\*\*Problème\*\* : [^\n]+\n\*\*Règle\*\* : [^\n]+\n\*\*Application\*\* : [^\n]+\n\*\*Conclusion\*\* : [^\n]+(\n\*\*Piège\*\* : [^\n]+)?$/.test(c.reponse ?? '')) warnings.push(`${c.id} : un cas répond en quatre lignes Problème / Règle / Application / Conclusion (plus une ligne Piège pour un cas à pièges)`);
   if (c.type === 'cas' && !/\n\n\*\*[^\n]+\*\*$/.test(c.question ?? '')) warnings.push(`${c.id} : un cas finit par la question en gras, après une ligne vide`);
 });
 const n = cards.length;
