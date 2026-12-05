@@ -11,3 +11,8 @@ export function ficheUrl(deckId: string): string | undefined {
 export function hasFiche(deckId: string): boolean {
   return byDeck.has(deckId);
 }
+
+/** The one-page "fiche flash" of a deck (fiches/<deckId>-flash.html): the essentials, to reread before the exam. */
+export function flashUrl(deckId: string): string | undefined {
+  return byDeck.get(`${deckId}-flash`);
+}

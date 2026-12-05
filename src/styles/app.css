@@ -434,6 +434,12 @@ label.kv { cursor: pointer; }
   background: var(--cs); color: var(--c); font: 800 17px/1 var(--font-display);
 }
 .fiche-list { border-radius: var(--radius-card); }
+.fiche-list .row-split:first-child { border-top: 0; }
+.flash-btn {
+  flex: none; display: inline-flex; align-items: center; gap: 4px; min-height: 44px; margin-right: 12px; padding: 0 12px;
+  border-radius: var(--radius-pill); background: var(--cs, var(--wash)); color: var(--c, var(--ink));
+  font: 700 14px var(--font-display); text-decoration: none;
+}
 
 /* Theme screen */
 .theme-hero {

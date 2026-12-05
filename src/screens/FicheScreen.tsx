@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { themeStyle } from '../components/themeStyle.ts';
 import { useAppData } from '../data/AppData.tsx';
-import { ficheUrl } from '../fiches/fiches.ts';
+import { ficheUrl, flashUrl } from '../fiches/fiches.ts';
 import { prepareFiche, shareTheme } from '../fiches/frame.ts';
 import { ficheSections } from '../fiches/library.ts';
 import { NotFound } from './NotFound.tsx';
@@ -28,11 +28,12 @@ function saveScroll(deckId: string, y: number): void {
   }
 }
 
-/** A fiche read for itself, full screen, with its table of contents. */
-export function FicheScreen() {
+/** A fiche read for itself, full screen, with its table of contents. `flash`: the one-page version. */
+export function FicheScreen({ flash = false }: { flash?: boolean }) {
   const { deckId = '' } = useParams();
   const { catalog } = useAppData();
-  const url = ficheUrl(deckId);
+  const url = flash ? flashUrl(deckId) : ficheUrl(deckId);
+  const scrollId = flash ? `${deckId}-flash` : deckId;
   const deck = useMemo(() => catalog.tree.flatMap((ue) => ue.chapters).find((ch) => ch.deck.id === deckId)?.deck, [catalog, deckId]);
   const frame = useRef<HTMLIFrameElement>(null);
   const [raw, setRaw] = useState<string | null>(null);
@@ -70,11 +71,11 @@ export function FicheScreen() {
     const doc = frame.current?.contentDocument;
     if (!win || !doc) return;
     shareTheme(doc);
-    win.scrollTo(0, readScroll(deckId));
+    win.scrollTo(0, readScroll(scrollId));
     let timer = 0;
     win.addEventListener('scroll', () => {
       window.clearTimeout(timer);
-      timer = window.setTimeout(() => saveScroll(deckId, win.scrollY), 250);
+      timer = window.setTimeout(() => saveScroll(scrollId, win.scrollY), 250);
     });
     setReady(true);
   };
@@ -89,7 +90,7 @@ export function FicheScreen() {
       <header className="reader-top">
         <Link className="back" to="/fiches">‹ Fiches</Link>
         <div className="reader-title">
-          {deck && <span className="label">{deck.ue} · {chapterLabel(deck.chapitre)}</span>}
+          {deck && <span className="label">{deck.ue} · {chapterLabel(deck.chapitre)}{flash ? ' · Flash' : ''}</span>}
           <span className="ellipsis">{title}</span>
         </div>
         {sections.length > 0 && (

@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { useAppData } from '../data/AppData.tsx';
 import { PageHeader } from '../components/PageHeader.tsx';
 import { ueLabel, ueStyle } from '../components/ueColor.ts';
-import { hasFiche } from '../fiches/fiches.ts';
+import { flashUrl, hasFiche } from '../fiches/fiches.ts';
 import { ficheShelves } from '../fiches/library.ts';
 
 export function FichesScreen() {
@@ -22,7 +22,7 @@ export function FichesScreen() {
           </div>
           <ul className="panel rows fiche-list">
             {shelf.fiches.map((f) => (
-              <li key={f.deckId}>
+              <li key={f.deckId} className="row-split">
                 <Link className="row" to={`/fiches/${f.deckId}`}>
                   <span className="fiche-badge" aria-hidden="true">{f.chapitre < 0 ? '★' : f.chapitre}</span>
                   <span className="row-main">
@@ -31,6 +31,11 @@ export function FichesScreen() {
                   </span>
                   <span className="chevron" aria-hidden="true">›</span>
                 </Link>
+                {flashUrl(f.deckId) && (
+                  <Link className="flash-btn" to={`/fiches/${f.deckId}/flash`} aria-label={`Fiche flash : ${f.titre}`}>
+                    <span aria-hidden="true">⚡</span>Flash
+                  </Link>
+                )}
               </li>
             ))}
           </ul>
