@@ -95,6 +95,22 @@
       "source": ""
     },
     {
+      "id": "ue4-ch15-007",
+      "theme": "restructurations",
+      "type": "regle",
+      "question": "Que signifie « dissolution sans liquidation » ?",
+      "reponse": "La société absorbée disparaît sans vendre ses biens ni payer ses dettes : tout est repris par l'absorbante.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch15-008",
+      "theme": "restructurations",
+      "type": "memo",
+      "question": "Citez quatre raisons économiques ou financières d'une fusion.",
+      "reponse": "Croissance externe (taille critique, parts de marché).\nSynergies (achats groupés, frais fixes partagés).\nSimplification d'un groupe (absorber une filiale).\nRaisons financières (regrouper la trésorerie, faciliter le financement).",
+      "source": ""
+    },
+    {
       "id": "ue4-ch15-009",
       "theme": "restructurations",
       "type": "regle",
@@ -260,6 +276,14 @@
       "type": "calcul",
       "question": "VMI de B 270 €, VMI de A 360 €. Parité ?",
       "reponse": "270 ÷ 360 = 0,75 = **3/4**\nSoit **3 actions A pour 4 actions B**.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch15-030",
+      "theme": "parite",
+      "type": "calcul",
+      "question": "Simplifier 140/112.",
+      "reponse": "140/112 = (14 × 10)/(14 × 8) = 10/8 = **5/4** (= 1,25).\nPiège : 112 = 56 × 2, pas 64 × 2.",
       "source": ""
     },
     {

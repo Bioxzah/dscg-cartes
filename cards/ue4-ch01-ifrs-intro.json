@@ -43,11 +43,51 @@
       "source": ""
     },
     {
+      "id": "ue4-ch01-002",
+      "theme": "normalisation",
+      "type": "regle",
+      "question": "Quel organisme précédait l'IASB, et pourquoi a-t-il été remplacé ?",
+      "reponse": "L'**IASC** (1973). Ses normes (IAS) étaient d'application volontaire, souvent trop générales, et il manquait de pouvoir pour les imposer.",
+      "source": ""
+    },
+    {
       "id": "ue4-ch01-003",
       "theme": "normalisation",
       "type": "memo",
       "question": "IAS et IFRS : quelle différence ?",
       "reponse": "**IAS** : normes de l'IASC, toujours en vigueur si non remplacées.\n**IFRS** : normes publiées par l'IASB depuis 2001.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch01-004",
+      "theme": "normalisation",
+      "type": "regle",
+      "question": "Rôle de la Fondation IFRS ?",
+      "reponse": "Organe stratégique et financier (22 trustees) : **stratégie**, **financement**, nomination des membres de l'IASB et de l'IFRIC.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch01-005",
+      "theme": "normalisation",
+      "type": "regle",
+      "question": "Rôle du Monitoring Board ?",
+      "reponse": "Il réunit des **autorités publiques** (Commission européenne, SEC…) : veille à l'intérêt général et approuve la nomination des trustees.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch01-006",
+      "theme": "normalisation",
+      "type": "regle",
+      "question": "Rôle de l'IFRIC ?",
+      "reponse": "Comité d'**interprétation** : répond aux questions d'application. Ses interprétations, approuvées par l'IASB, ont la **même valeur que les normes**.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch01-007",
+      "theme": "normalisation",
+      "type": "regle",
+      "question": "Qu'est-ce que l'ISSB ?",
+      "reponse": "Créé en **2021** dans la Fondation IFRS, il élabore les normes de **durabilité** : IFRS S1 (principes généraux) et IFRS S2 (climat).",
       "source": ""
     },
     {
@@ -105,6 +145,14 @@
       "question": "Qu'est-ce que le cadre conceptuel de l'IASB ?",
       "reponse": "Un ensemble de **principes généraux** qui donne une base commune aux normes : objectifs des états financiers, éléments, principes d'établissement. Version actuelle : **2018**.",
       "source": "Cadre conceptuel 2018"
+    },
+    {
+      "id": "ue4-ch01-015",
+      "theme": "cadre",
+      "type": "regle",
+      "question": "Les quatre fonctions du cadre conceptuel ?",
+      "reponse": "Guider l'IASB dans l'écriture des normes ; aider l'entreprise quand **aucune norme** ne s'applique ; aider auditeurs et analystes ; garantir la cohérence entre normes.",
+      "source": ""
     },
     {
       "id": "ue4-ch01-016",
@@ -179,6 +227,14 @@
       "source": ""
     },
     {
+      "id": "ue4-ch01-025",
+      "theme": "cadre",
+      "type": "regle",
+      "question": "Comptabilisation et décomptabilisation ?",
+      "reponse": "**Comptabilisation** : entrée au bilan quand l'élément répond à sa définition et s'évalue de façon fiable.\n**Décomptabilisation** : sortie quand il ne répond plus aux critères (bien vendu, dette remboursée).",
+      "source": ""
+    },
+    {
       "id": "ue4-ch01-026",
       "theme": "cadre",
       "type": "regle",
@@ -243,6 +299,14 @@
       "source": "IAS 1"
     },
     {
+      "id": "ue4-ch01-034",
+      "theme": "etats",
+      "type": "regle",
+      "question": "Deux présentations possibles du résultat global ?",
+      "reponse": "Un **état unique**, ou **deux états** séparés (compte de résultat + état du résultat global).",
+      "source": "IAS 1"
+    },
+    {
       "id": "ue4-ch01-035",
       "theme": "etats",
       "type": "calcul",
@@ -259,12 +323,28 @@
       "source": "IAS 7"
     },
     {
+      "id": "ue4-ch01-037",
+      "theme": "etats",
+      "type": "regle",
+      "question": "Principes de présentation d'IAS 1 ?",
+      "reponse": "Image fidèle, continuité d'exploitation, permanence des méthodes, information comparative, **non-compensation**, comptabilité d'engagement.",
+      "source": "IAS 1"
+    },
+    {
       "id": "ue4-ch01-038",
       "theme": "communication",
       "type": "regle",
       "question": "Information périodique et information permanente : différence ?",
       "reponse": "**Périodique** : comptes annuels, semestriels, trimestriels.\n**Permanente** : tout événement pouvant influencer le cours, publié **sans délai** (règlement MAR).",
       "source": "Règl. MAR"
+    },
+    {
+      "id": "ue4-ch01-039",
+      "theme": "communication",
+      "type": "regle",
+      "question": "Rôle du prospectus ?",
+      "reponse": "Document publié pour **lever des fonds** : risques, gouvernance, comptes, stratégie. Il engage la responsabilité de l'émetteur.",
+      "source": ""
     }
   ]
 }

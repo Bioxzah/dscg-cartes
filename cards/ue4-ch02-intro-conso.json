@@ -109,6 +109,14 @@
       "source": "ANC 2020-01"
     },
     {
+      "id": "ue4-ch02-011",
+      "theme": "obligation",
+      "type": "regle",
+      "question": "Combien de CAC pour une société qui publie des comptes consolidés ?",
+      "reponse": "Au moins **deux**.",
+      "source": "C. com."
+    },
+    {
       "id": "ue4-ch02-012",
       "theme": "exemptions",
       "type": "regle",
