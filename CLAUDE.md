@@ -7,6 +7,7 @@ Web app personnelle de révision par répétition espacée, pour préparer le DS
 - **Utilisateur unique.** Il lit le code, mais il veut avancer vite et garder un outil simple.
 - **Examen :** DSCG, session d'octobre 2027. UE 1 (droit et fiscalité, épreuve sans Code) et UE 4 (comptabilité et audit).
 - **Rythme :** environ 15 à 20 minutes de révision par jour, souvent sur iPhone dans les transports, parfois sur Mac.
+- **Objectif :** il est en alternance et vise **12 à 14 sur 20**, avec un temps de révision limité. Pas les subtilités : les grandes notions qui permettent de résoudre les cas pratiques. Chaque carte, fiche ou quiz doit servir ça ; un détail sans usage probable dans un cas n'a pas de carte. Pas de nombre minimum de cartes : le volume suit le chapitre.
 - **Les cartes** sont rédigées et vérifiées avec Claude, dans un autre outil, puis déposées dans `cards/` sous forme de fichiers JSON. Un fichier par chapitre. Le premier fichier, `cards/ue1-ch01-contrats.json`, contient 218 cartes.
 
 ## Pourquoi l'app existe

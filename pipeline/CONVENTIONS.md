@@ -10,6 +10,7 @@ Le modèle à reproduire est `modele/fiche-modele-ue1-ch01.html` (chapitre 1, dr
 
 - **L'utilisateur** n'a pas les bases du DCG en droit. Il apprend vite, mais il découvre le vocabulaire juridique.
 - **Sa priorité :** d'abord maîtriser les notions principales et savoir résoudre les cas pratiques, ensuite seulement les détails. Le droit commun des contrats est un **prérequis** du DSCG (DCG) : il sert d'outil pour résoudre les cas, il n'est pas étudié pour lui-même.
+- **Objectif de note et temps disponible :** l'utilisateur est en alternance, avec un temps de révision limité. Il vise **12 à 14 sur 20**, pas 20 : maîtriser les **grandes notions qui permettent de résoudre un cas pratique**, pas les moindres subtilités. Avec du recul, chaque carte doit passer ce test : « sans elle, risque-t-il de rater un cas probable à l'examen ? » Sinon, la notion reste dans la fiche (ou nulle part), sans carte. Mieux vaut peu de cartes bien sues que beaucoup de cartes survolées.
 - **L'épreuve (UE 1) :** 4 heures de cas pratiques, **sans Code ni document**. Il faut connaître les règles de mémoire et les appliquer à des faits par un syllogisme.
 - **Ce qui l'aide à retenir :** les exemples concrets, les tableaux de comparaison, les moyens mnémotechniques, et le fait de se tester.
 
