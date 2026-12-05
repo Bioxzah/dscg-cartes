@@ -61,10 +61,11 @@ memo[Devoir]: Fiches A4 sur la H2A et sur le comité d'audit pour le 27 novembre
 | Durabilité | Inscrit et contrôle les auditeurs de durabilité (CAC formés et OTI).
 | Coopération | En France avec l'AMF et l'ACPR, en Europe avec les autres autorités de l'audit.
 -- table | Le comité d'audit : son rôle | Axe | Ce qu'il faut savoir
-| Entités concernées | Comité spécialisé du conseil d'administration ou de surveillance, obligatoire dans les EIP (sociétés cotées, banques, assurances). Certaines filiales peuvent en être dispensées si leur mère en a un.
+| Entités concernées | Comité spécialisé du conseil d'administration ou de surveillance, obligatoire depuis 2008 dans les EIP (sociétés cotées, banques, assurances, mutuelles) : C. com. L. 823-19, inspiré de la loi Sarbanes-Oxley (art. 301). Certaines filiales peuvent en être dispensées si leur mère en a un.
 | Composition | Membres du conseil **sans fonctions de direction**, dont au moins un **indépendant** et compétent en finance, comptabilité ou audit.
 | Suivi de l'information | Processus d'élaboration de l'information financière et de durabilité ; efficacité du contrôle interne, de la gestion des risques et de l'audit interne.
 | Suivi du CAC | **Recommande le choix du CAC** après appel d'offres. Vérifie son indépendance et autorise ou non les **services autres que la certification des comptes (SACC)**.
+| Échanges avec le CAC | Le CAC lui présente son **programme de travail** et les **faiblesses significatives** du contrôle interne qu'il a relevées. Chaque année, il lui remet une **déclaration d'indépendance** et la liste des services fournis par son réseau, dont les SACC.
 | Place dans la gouvernance | Rôle de **conseil** : il ne décide pas à la place du conseil (il n'arrête pas les comptes), il prépare ses décisions et lui rend compte. Échange régulièrement avec le CAC.
 
 == 4 | t1 | acteurs | Trois professions, trois cadres
