@@ -497,15 +497,20 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
     </div>
   </article>
 
-  <div class="tw"><table>
-    <caption>Qui décide quoi</caption>
-    <thead><tr><th>Autorité</th><th>Mesures</th><th>Exemple</th></tr></thead>
-    <tbody>
-      <tr><th>Président de la CNIL</th><td><span class="chip exe">Avertissement</span> (pour un projet de traitement) <span class="chip exe">Mise en demeure</span> de se conformer dans un délai. Il peut saisir la formation restreinte.</td><td class="eg">Mise en demeure de fixer une durée de conservation sous 3 mois.</td></tr>
-      <tr><th>Formation restreinte</th><td>Rappel à l'ordre, <span class="chip exe">Injonction</span> avec astreinte jusqu'à 100 000 € par jour, <span class="chip nul">Limitation ou interdiction</span>, suspension des flux, <span class="chip di">Amende</span>. Décision publiable.</td><td class="eg">Amende et injonction de recueillir un vrai consentement aux cookies.</td></tr>
-      <tr><th>Procédure simplifiée</th><td>Affaires simples : rappel à l'ordre, amende jusqu'à 20 000 €, astreinte jusqu'à 100 € par jour (100 000 € et 500 € par jour si le CA mondial dépasse 50 M€). Non publique.</td><td class="eg">Un petit commerce sans réponse aux demandes d'accès.</td></tr>
-    </tbody>
-  </table></div>
+  <figure class="flow">
+    <figcaption>Après un contrôle : qui décide quoi à la CNIL ?</figcaption>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Niveau 1 · Le président de la CNIL</p><p class="fq">Le traitement est-il seulement un <b>projet</b>, ou déjà en place avec un manquement ?</p></div>
+      <div class="fouts"><div class="fout blue"><span class="fchip">Projet</span><p><b>Avertissement</b> : le traitement envisagé violerait le RGPD.</p></div><div class="fout exe"><span class="fchip">En place</span><p><b>Mise en demeure</b> de se conformer dans un délai. <i>Ex. fixer une durée de conservation sous 3 mois.</i></p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Pas corrigé, ou manquement grave</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Niveau 2 · Le président saisit la formation restreinte</p><p class="fq">L'affaire est-elle <b>simple</b> ?</p><p class="fsrc">Il peut la saisir directement, sans mise en demeure préalable</p></div>
+      <div class="fouts"><div class="fout blue"><span class="fchip">Oui</span><p><b>Procédure simplifiée</b>, non publique : rappel à l'ordre, amende jusqu'à <b>20 000 €</b>, astreinte jusqu'à <b>100 € par jour</b>. <i>Ex. un petit commerce qui ignore les demandes d'accès.</i></p></div><div class="fout nul"><span class="fchip">Non</span><p><b>Formation restreinte</b>, décision publiable : rappel à l'ordre, <b>injonction</b> sous astreinte jusqu'à <b>100 000 € par jour</b>, <b>limitation ou interdiction</b> du traitement, suspension des flux, <b>amende</b> jusqu'à 20 M€ ou 4 %. <i>Ex. amende et injonction de recueillir un vrai consentement aux cookies.</i></p></div></div>
+    </div>
+    <p class="fnote">Recours contre une sanction : <b>Conseil d'État</b>. En procédure simplifiée, l'amende monte à 100 000 € et l'astreinte à 500 € par jour si le CA mondial dépasse 50 M€.</p>
+  </figure>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Mémo</span>Un jeu à deux niveaux. Le <b>président</b>, c'est le <b>mini-boss</b> : il te prévient (avertissement) ou te donne un délai pour te mettre à niveau (mise en demeure), mais il ne fait jamais de dégâts. La <b>formation restreinte</b>, c'est le <b>boss final</b> : seule à infliger des dégâts (amende, astreinte, interdiction). Mode <b>facile</b> pour les petits dossiers (procédure simplifiée), mode <b>hard</b> pour les gros.</p></div></div>
 
   <div class="tw"><table>
     <caption>Les deux plafonds d'amende (le montant le plus élevé est retenu)</caption>
