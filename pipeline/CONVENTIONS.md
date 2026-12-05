@@ -158,6 +158,8 @@ Un raisonnement en plusieurs étapes ou à plusieurs parties (quel vice ? quelle
 
 Un mémo à lettres donne toujours une **phrase facile à retenir** dont les initiales reprennent les lettres dans l'ordre, et qui rappelle le contexte de la règle : « **G**ros **C**amion **A**vait déjà son défaut : **R**ends-le ou **R**éduis le prix » pour G C A R R (vices cachés).
 
+**Le style préféré** : une formule courte, orale, qui claque, plutôt qu'une phrase sage. Les lettres peuvent former un mot ou une réplique familière, et on peut réordonner la liste du cours pour l'obtenir (le mémo suit alors cet ordre, la règle garde celui du cours). Modèle choisi par l'utilisateur pour les droits RGPD : **I A R P E L O**, « **I a R**ien, **PELO** ! » (Information, Accès, Rectification, Portabilité, Effacement, Limitation, Opposition). Même esprit pour les chiffres : « Un mois, deux de rab, zéro euro, et toujours un pourquoi » (délai de réponse RGPD). Ne retouche pas les mémos des fiches déjà publiées.
+
 ## Les sources fiables
 
 Seuls font foi les documents du professeur : le cours, ses fiches (définitions, jurisprudence, articles), les énoncés d'exercices et les **corrections** (« Correction », « Corrigé » dans le nom). Un document de réponses dont le nom ne contient ni « correction » ni « corrigé » est un travail personnel de l'utilisateur, qui peut contenir des erreurs : ne t'en sers jamais comme source d'une règle ou d'une solution, au mieux pour repérer ce qu'il a mal compris.
