@@ -1,0 +1,149 @@
+{
+  "ue1-ch01": {
+    "title_tag": "Flash UE1 Ch1 Contrats",
+    "chapitre": 1,
+    "titre": "Droit des contrats",
+    "methode": [
+      ["Cas", "<b>Problème</b> en termes juridiques, <b>Règle</b> avec toutes ses conditions, <b>Application</b> condition par condition, <b>Conclusion</b> nette et un conseil."],
+      ["Réflexe", "Le problème est né à la <b>formation</b> ? Nullité. Pendant l'<b>exécution</b> ? Remèdes de l'inexécution. Avant tout contrat ? Responsabilité extracontractuelle."]
+    ],
+    "regles": [
+      ["Une offre, une réponse : contrat formé ?", "Offre : éléments essentiels et volonté d'être lié. Acceptation conforme à l'offre ; une réponse qui modifie est une contre-offre. Le silence ne vaut pas acceptation. Contrat conclu à la <b>réception</b> de l'acceptation.", "Offre retirée avant son délai : <b>pas de contrat</b>, mais des dommages-intérêts."],
+      ["Négociations rompues", "Liberté de rompre, sauf faute : négociations longues et avancées, rupture brutale, sans motif, déloyale.", "Dommages-intérêts pour les frais engagés. <b>Ni</b> contrat forcé, <b>ni</b> gain espéré."],
+      ["Une information n'a pas été donnée", "Devoir d'information : information déterminante, connue de l'un, ignorée légitimement de l'autre, en lien direct avec le contrat. <b>Pas</b> l'estimation de la valeur.", "Oubli : dommages-intérêts. Silence intentionnel : dol."],
+      ["Consentement vicié", "<b>Erreur</b> sur une qualité essentielle, excusable, jamais sur la seule valeur ni un simple motif. <b>Dol</b> : manœuvre, mensonge ou silence intentionnel déterminant ; l'erreur provoquée est toujours excusable. <b>Violence</b>.", "<b>Nullité relative</b>, 5 ans depuis la découverte, plus dommages-intérêts. L'exécution volontaire en connaissance du vice vaut confirmation."],
+      ["Le débiteur n'exécute pas ou mal", "Remèdes cumulables s'ils sont compatibles : exception d'inexécution (inexécution grave), exécution forcée (mise en demeure ; sauf impossibilité ou coût disproportionné), réduction du prix (mise en demeure, puis notification), résolution, dommages-intérêts.", "Choisir le remède qui sert le client : faire pression, obtenir la chose, payer moins, sortir, être indemnisé."],
+      ["Sortir du contrat", "Résolution par clause résolutoire, par notification (mise en demeure, puis lettre motivée, à ses risques) ou par le juge.", "Restitutions, plus dommages-intérêts si préjudice."],
+      ["Être indemnisé", "Inexécution, préjudice, lien de causalité. Seul le dommage <b>prévisible</b> à la conclusion, sauf faute lourde ou dolosive.", "Perte subie et gain manqué."],
+      ["Un événement empêche d'exécuter", "Force majeure : hors du contrôle du débiteur, imprévisible à la conclusion, effets inévitables, et qui <b>empêche</b> l'exécution.", "Temporaire : suspension. Définitif : résolution, parties libérées."],
+      ["L'exécution devient ruineuse", "Imprévision : changement imprévisible, exécution excessivement onéreuse, risque non accepté. Renégociation, <b>on continue d'exécuter</b>.", "Pas d'accord : le juge révise ou met fin. Clause contraire possible."],
+      ["Une clause limite la responsabilité", "Réputée non écrite si elle vide l'obligation essentielle (Chronopost). Écartée en cas de faute lourde ou dolosive.", "Réparation intégrale."],
+      ["Une clause non négociée est déséquilibrée", "Contrat d'adhésion : clause non négociable, fixée d'avance, créant un déséquilibre significatif. Contrôle <b>ni</b> du prix <b>ni</b> de l'objet principal.", "Clause réputée non écrite, le reste du contrat tient."],
+      ["Pacte ou promesse violés", "Pacte de préférence : le promettant reste libre de ne pas vendre. Promesse unilatérale : il a déjà consenti ; sa rétractation pendant l'option est sans effet.", "Pacte : dommages-intérêts ; nullité ou substitution si le tiers connaissait le pacte <b>et</b> l'intention du bénéficiaire. Promesse : la levée de l'option forme le contrat."],
+      ["Moyens ou résultat ?", "Résultat aléatoire ou client actif : moyens (le créancier prouve une faute). Résultat maîtrisé par le débiteur : résultat (l'échec suffit).", "Exonération : force majeure, fait du créancier ou d'un tiers."]
+    ],
+    "memos": [
+      "<b>3 C</b> pour la validité : Consentement, Capacité, Contenu licite et certain. <b>E D V</b> pour les vices : Erreur (je me trompe), Dol (on me trompe), Violence (on me force).",
+      "<b>Combo E-E-R-R-R !</b> Les cinq remèdes : Exception, Exécution forcée, Réduction du prix, Résolution, Réparation.",
+      "<b>Trois façons de quitter la partie</b> : la clause (sortie de secours), la notification (le <i>rage quit</i>, à tes risques), le juge (l'arbitre).",
+      "<b>I P L</b> pour les dommages-intérêts : Inexécution, Préjudice, Lien. <b>3 I</b> pour la force majeure : Incontrôlable, Imprévisible, Inévitable. <b>I O R</b> pour l'imprévision : Imprévu, Onéreux, Risque pas pris."
+    ],
+    "pieges": [
+      "Se taire sur la <b>valeur</b> n'est pas un dol (Baldus). Mentir sur la valeur, si.",
+      "Une exécution seulement <b>plus coûteuse</b> n'est pas une force majeure : pense à l'imprévision.",
+      "Le déséquilibre significatif ne contrôle jamais le <b>prix</b>.",
+      "L'exception d'inexécution <b>suspend</b>, elle ne met pas fin au contrat.",
+      "La bonne foi sanctionne la <b>façon</b> d'exercer un droit (clause résolutoire invoquée de mauvaise foi), jamais le <b>contenu</b> du contrat (Les Maréchaux).",
+      "Pacte de préférence : connaître le pacte ne suffit pas, le tiers doit aussi connaître l'<b>intention</b> du bénéficiaire."
+    ]
+  },
+  "ue1-ch02": {
+    "title_tag": "Flash UE1 Ch2 Contrats spéciaux",
+    "chapitre": 2,
+    "titre": "Contrats spéciaux",
+    "methode": [
+      ["Cas", "D'abord <b>qualifier</b> le contrat : la qualification donne le régime. La règle spéciale l'emporte ; le droit commun comble les vides."],
+      ["Réflexe", "Qualifie les <b>parties</b> : professionnel face à consommateur ? Même spécialité ? Puis le <b>problème</b> : chose différente, chose défectueuse, trouble de droit, rupture, sinistre."]
+    ],
+    "regles": [
+      ["Vente ou entreprise ?", "Chose standard, fabriquée d'avance : vente. Travail spécifique, pour les besoins du client : contrat d'entreprise. Le titre donné par les parties ne compte pas.", "Le régime suit la qualification."],
+      ["Prix fixé par une seule partie (contrat-cadre)", "Permis si le contrat le prévoit ; motiver le montant en cas de contestation.", "Abus : dommages-intérêts, voire résolution. <b>Jamais</b> la nullité."],
+      ["Rupture d'un contrat-cadre", "Durée déterminée : pas de rupture avant le terme, sauf faute grave ou clause. Durée indéterminée : préavis contractuel ou raisonnable.", "Sinon, dommages-intérêts."],
+      ["Chose différente de la commande", "Obligation de délivrance conforme.", "Droit commun : exécution forcée, réduction, résolution, dommages-intérêts. <b>5 ans</b>."],
+      ["Chose défectueuse", "Vices cachés : défaut grave, caché, antérieur. Si le défaut rend la chose impropre, c'est le <b>seul</b> fondement.", "<b>2 ans</b> depuis la découverte. Rendre la chose (rédhibitoire) ou la garder moins cher (estimatoire)."],
+      ["Clause de non-garantie", "Valable si le vendeur est de bonne foi. Le vendeur professionnel est présumé connaître le vice.", "Clause écartée face à un acheteur d'une autre spécialité ; vendeur qui savait : tous les dommages-intérêts."],
+      ["Acheteur consommateur", "Garantie légale de conformité : défaut apparu dans les 2 ans, présumé antérieur (24 mois ; 12 pour l'occasion).", "Réparation ou remplacement, à défaut réduction ou résolution."],
+      ["Malfaçon après travaux", "Réception sans réserve : couvre les défauts apparents. Garanties : parfait achèvement 1 an, bon fonctionnement 2 ans, décennale 10 ans.", "Décennale : solidité ou impropriété à la destination, sans prouver de faute."],
+      ["Sous-traitant impayé", "Sous-traitant accepté, conditions de paiement agréées ; entrepreneur qui ne paie pas un mois après mise en demeure ; copie au maître de l'ouvrage.", "Action directe, limitée à ce que le maître de l'ouvrage doit encore. Malfaçon du sous-traitant : action extracontractuelle contre lui."],
+      ["Franchisé déçu", "Document d'information précontractuelle 20 jours avant. Manquement : nullité seulement si vice du consentement (erreur, dol).", "Sinon dommages-intérêts. L'information ne garantit pas la rentabilité."],
+      ["Relation commerciale rompue", "Relation établie, même sans écrit : préavis écrit tenant compte de sa durée (18 mois suffisent toujours). Sauf faute grave.", "Dommages-intérêts : la marge perdue sur le préavis manquant."],
+      ["Fausse déclaration à l'assureur", "Seulement sur une <b>question précise</b> posée. Intentionnelle : nullité, primes gardées. Non intentionnelle découverte après sinistre : réduction proportionnelle.", "Indemnité × prime payée / prime due."],
+      ["L'assureur refuse de payer", "Exclusion : formelle, limitée, très apparente, connue de l'assuré ; preuve par l'assureur. Condition de garantie : preuve par l'assuré. Déchéance : clause et préjudice de l'assureur.", "Prescription : <b>2 ans</b>."],
+      ["Rétractation du consommateur", "Contrat à distance ou hors établissement : 14 jours, sans motif. Départ : réception du bien, conclusion pour un service. Pas informé : + 12 mois.", "Remboursement sous 14 jours. Exceptions : voir le mémo."]
+    ],
+    "memos": [
+      "<b>G C A</b> pour le vice caché : Grave, Caché, Antérieur, puis Rends ou Réduis.",
+      "<b>1 - 2 - 10</b> après réception : parfait achèvement, bon fonctionnement, décennale.",
+      "<b>M S A</b> pour la franchise : Marque, Savoir-faire, Assistance. Le critère, c'est le savoir-faire.",
+      "<b>Les 4 UN</b> de la non-concurrence après un réseau : UN an, UN lieu, UN savoir-faire à protéger, UN même produit.",
+      "« <b>Fait pour toi, ça pourrit, c'est ouvert, c'est daté : pas de retour !</b> » Les exceptions à la rétractation."
+    ],
+    "pieges": [
+      "Chose <b>différente</b> : non-conformité, 5 ans. Chose conforme mais <b>défectueuse</b> : vice caché, 2 ans. On ne rhabille pas l'un en l'autre.",
+      "La mauvaise foi du vendeur n'est pas une condition de la garantie : elle joue sur les dommages-intérêts et la clause.",
+      "Une exclusivité ne fait pas une franchise.",
+      "Pas de question de l'assureur, pas de reproche à l'assuré.",
+      "« Vol <b>avec effraction</b> » est une condition de garantie : c'est à l'assuré de prouver l'effraction.",
+      "En magasin, aucun droit légal de rétractation. L'extension aux entreprises de 5 salariés au plus ne vaut que <b>hors établissement</b>."
+    ]
+  },
+  "ue1-ch03": {
+    "title_tag": "Flash UE1 Ch3 Données",
+    "chapitre": 3,
+    "titre": "Protection des données personnelles",
+    "methode": [
+      ["Cas", "<b>Qualifier</b> (donnée personnelle ? sensible ?), <b>identifier</b> (responsable, sous-traitant), <b>justifier</b> (finalité, base légale), <b>contrôler</b> (principes, droits, obligations), <b>sanctionner</b> (CNIL, réparation, pénal)."],
+      ["Réflexe", "Termine par une mesure concrète : corriger le formulaire, fixer une durée, notifier, effacer."]
+    ],
+    "regles": [
+      ["Le RGPD s'applique-t-il ?", "Toute opération sur une information relative à une <b>personne physique</b> identifiable, même indirectement. Établissement dans l'Union, ou ciblage de personnes dans l'Union.", "Pseudonymisée : oui. Anonymisée : non. Données d'une société : non."],
+      ["Qui répond ?", "Responsable : fixe les finalités et les moyens. Sous-traitant : traite pour son compte, sur instructions, avec un contrat écrit.", "Le responsable répond de la conformité."],
+      ["Le traitement est-il licite ?", "Une finalité précise et <b>une des six bases légales</b>, choisie avant.", "Sans base : traitement illicite, interdiction, effacement, amende."],
+      ["Le consentement est-il valable ?", "Libre, spécifique, éclairé, univoque, par un acte positif. Prouvé par le responsable, retirable à tout moment.", "Case précochée, service conditionné à un consentement inutile, salarié face à l'employeur : pas valable."],
+      ["Donnée sensible (santé, biométrie, opinions…)", "Interdiction de principe, sauf exceptions : consentement explicite, droit du travail, intérêts vitaux…", "Une donnée banale qui révèle une donnée sensible est sensible."],
+      ["Une personne exerce un droit", "Réponse dans un mois (+ 2 si complexe, en prévenant), gratuite, refus motivé. Opposition à la prospection : absolue, sans motif.", "Effacement refusable : obligation légale, défense en justice, archives."],
+      ["Obligations du responsable", "Registre, sécurité adaptée au risque, contrat avec le sous-traitant, AIPD si risque élevé, DPO (organisme public, suivi à grande échelle, données sensibles à grande échelle).", "Transfert hors UE : décision d'adéquation ou garanties (clauses types)."],
+      ["Fuite ou perte de données", "Documenter toujours. Notifier la CNIL sous <b>72 h</b>, sauf risque improbable. Informer les personnes si risque élevé.", "Données chiffrées : pas d'information des personnes."],
+      ["La CNIL intervient", "Président : avertissement (projet) ou mise en demeure (traitement en place). Formation restreinte : rappel à l'ordre, injonction sous astreinte (≤ 100 000 €/jour), limitation, amende.", "Amende : 10 M€ ou 2 % (organisation) ; 20 M€ ou 4 % (principes, bases, droits, transferts)."],
+      ["La victime veut être indemnisée", "Violation du RGPD, dommage matériel ou moral, lien de causalité. Elle agit elle-même en justice.", "L'amende CNIL va au Trésor, pas à la victime."]
+    ],
+    "memos": [
+      "<b>C C O V P L</b> : « Ce Commerçant Obtient Vos Précieuses Listes. » Consentement, Contrat, Obligation légale, intérêts Vitaux, intérêt Public, intérêts Légitimes.",
+      "<b>L F M E C S</b> : « Le Fichier Minimal Est Court et Sûr. » Licéité, Finalité, Minimisation, Exactitude, Conservation, Sécurité.",
+      "<b>I A R P E L O</b> : « I a Rien, PELO ! » Et la réponse : « Un mois, deux de rab, zéro euro, et toujours un pourquoi. »",
+      "<b>D N I</b> : Documenter toujours, Notifier en 72 h, Informer si risque élevé.",
+      "« <b>Les IaCs Anticipent</b> » : Informer, accompagner, Contrôler, sanctionner, Anticiper. Président = mini-boss, formation restreinte = boss final.",
+      "« La CNIL <b>t'injecte</b> un ordre, et t'es <b>d'astreinte</b> jusqu'au fix. » Injonction sous astreinte."
+    ],
+    "pieges": [
+      "Le consentement n'est qu'<b>une</b> base parmi six : la paie se gère sans consentement.",
+      "Pseudonymisé n'est pas anonymisé : le RGPD s'applique.",
+      "Une perte de données chiffrées n'impose pas de notifier, mais on documente toujours.",
+      "Une mise en demeure n'est pas une sanction, mais l'ignorer mène au boss final.",
+      "Une demande répétitive peut être refusée, jamais ignorée : refus motivé et prouvé."
+    ]
+  },
+  "ue1-ch04": {
+    "title_tag": "Flash UE1 Ch4 E-commerce",
+    "chapitre": 4,
+    "titre": "Commerce électronique",
+    "methode": [
+      ["Cas", "Reconstitue l'achat en ligne : <b>information</b>, <b>commande</b> (double clic, bouton de paiement), <b>accusé de réception</b>, confirmation, livraison, rétractation. À chaque étape : le professionnel a-t-il fait ce qu'il devait, et peut-il le prouver ?"],
+      ["Réflexe", "Qualifie les parties : <b>pro face à pro</b> ou face à un <b>consommateur</b> ? Beaucoup de règles ne protègent que le consommateur."]
+    ],
+    "regles": [
+      ["Commande en ligne contestée", "Double clic : vérifier le détail et le prix total, corriger, puis confirmer. Bouton « commande avec obligation de paiement ». Accusé de réception sans délai.", "Sinon, contrat pas valablement conclu. Entre professionnels, une clause peut écarter le double clic."],
+      ["Prouver un contrat signé en ligne", "Écrit électronique = écrit papier, si l'auteur est identifié et l'intégrité garantie. Signature qualifiée : fiabilité présumée.", "Signature simple : recevable, mais celui qui l'invoque prouve sa fiabilité."],
+      ["Livraison en retard", "Sans date : 30 jours au plus. Retard : délai supplémentaire raisonnable, puis résolution par écrit.", "Résolution immédiate si la date était essentielle. Remboursement sous 14 jours."],
+      ["Rétractation après un achat en ligne", "Consommateur : 14 jours. Service commencé à sa demande pendant le délai : il paie la part fournie.", "Société qui achète à distance : <b>pas</b> de rétractation."],
+      ["Un nom de domaine reprend une marque", "Premier arrivé, premier servi ; contestable en cas d'atteinte à un droit antérieur ou de mauvaise foi (AFNIC ou juge). Marque : distinctive, licite, disponible ; protégée pour ses produits (spécialité), sauf renommée.", "Transfert ou suppression du nom, contrefaçon si produits identiques ou similaires et confusion."],
+      ["Un concurrent copie ou dénigre", "Concurrence déloyale : faute, préjudice, lien. Confusion, dénigrement, désorganisation, parasitisme.", "Parasitisme : sans confusion ni concurrence, mais une valeur économique individualisée."],
+      ["À qui appartient le site ?", "Œuvre originale (pas le seul investissement). Agence : auteur, le client a besoin d'une cession écrite. Salarié : cession expresse, sauf le logiciel, qui revient à l'employeur.", "Droit moral : fort pour le graphisme, limité pour le logiciel."],
+      ["Un contenu illicite est en ligne", "Hébergeur : responsable seulement s'il a eu connaissance effective (signalement précis : URL, raisons) et n'a pas retiré promptement. Pas de surveillance générale.", "Éditeur : répond de tout le contenu. Modérer ne fait pas devenir éditeur."]
+    ],
+    "memos": [
+      "<b>Information → commande → accusé de réception → confirmation → livraison → rétractation</b> : l'ordre pour dérouler un achat en ligne.",
+      "<b>Simple, avancée, qualifiée</b> : les trois signatures eIDAS ; seule la qualifiée est présumée fiable.",
+      "<b>Confusion, dénigrement, désorganisation, parasitisme</b> : les quatre formes de concurrence déloyale.",
+      "Marque déposée et signe repris : <b>contrefaçon</b>. Pas de marque, ou autre atteinte : <b>concurrence déloyale</b>. Profit tiré de tes efforts sans confusion : <b>parasitisme</b>."
+    ],
+    "pieges": [
+      "Entre professionnels, le double clic peut être écarté par une clause. Jamais face à un consommateur.",
+      "Un bouton « Continuer » ou « Valider » ne suffit pas à engager le consommateur à payer.",
+      "Une société qui commande en ligne n'a pas de droit de rétractation, même avec 5 salariés au plus.",
+      "Même nom ne veut pas dire contrefaçon : vérifie les produits désignés au dépôt.",
+      "Modérer n'est pas éditer : sans signalement, l'hébergeur n'est pas responsable.",
+      "« Droit moral inaliénable » ne donne pas de veto sur la modification d'un logiciel cédé."
+    ]
+  }
+}
