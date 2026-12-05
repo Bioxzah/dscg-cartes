@@ -6,7 +6,7 @@ Web app personnelle de révision par répétition espacée, pour préparer le DS
 
 - **Utilisateur unique.** Il lit le code, mais il veut avancer vite et garder un outil simple.
 - **Examen :** DSCG, session d'octobre 2027. UE 1 (droit et fiscalité, épreuve sans Code) et UE 4 (comptabilité et audit).
-- **Rythme :** environ 15 à 20 minutes de révision par jour, souvent sur iPhone dans les transports, parfois sur Mac.
+- **Rythme :** souvent sur iPhone dans les transports, parfois sur Mac. Il ne suit pas d'objectif quotidien : il révise souvent un chapitre entier d'une traite. Ne propose pas de réglage de charge quotidienne.
 - **Objectif en UE 1 (droit) :** il est en alternance et vise **12 à 14 sur 20**, avec un temps de révision limité. Pas les subtilités : les grandes notions qui permettent de résoudre les cas pratiques. Chaque carte, fiche ou quiz doit servir ça ; un détail sans usage probable dans un cas n'a pas de carte. Pas de nombre minimum de cartes : le volume suit le chapitre. Pour l'UE 4 (comptabilité et audit), la note visée et les contraintes restent à définir avec lui : n'y applique pas cette règle.
 - **Les cartes** sont rédigées et vérifiées avec Claude, dans un autre outil, puis déposées dans `cards/` sous forme de fichiers JSON. Un fichier par chapitre. Le premier fichier, `cards/ue1-ch01-contrats.json`, contient 218 cartes.
 
@@ -64,4 +64,4 @@ Organisation : `src/cards/` (types, validation, catalogue), `src/scheduler/` (FS
 
 ## Ajouter un chapitre
 
-Automatique pour l'UE 1 : déposer le PDF du cours dans `Mon Drive > DSCG > UE 1 - droit` (dans `Chap N - …` ou à la racine). Le pipeline du Mac (`pipeline/README.md`) range la fiche PDF à côté du cours et publie les cartes, ainsi que la fiche HTML dans `fiches/<deckId>.html`. Sinon, à la main : déposer le fichier JSON dans `cards/` (et la fiche HTML dans `fiches/`, nommée d'après l'`id` du paquet), lancer la validation, puis pousser sur `main`. Aucun changement de code ne doit être nécessaire.
+Automatique pour l'UE 1 : déposer le PDF du cours dans `Mon Drive > DSCG > UE 1 - droit` (dans `Chap N - …` ou à la racine). Le pipeline du Mac (`pipeline/README.md`) range la fiche PDF à côté du cours et publie les cartes, ainsi que la fiche HTML dans `fiches/<deckId>.html`. Fiche flash (UE 1) : le contenu est dans `pipeline/flash/flash-ue1.json`, la page se génère avec `python3 pipeline/flash/build-flash.py` (dans `fiches/<deckId>-flash.html`), puis le PDF avec `pipeline/tools/fiche-pdf.cjs` ; ce n'est pas encore automatique dans le pipeline. Sinon, à la main : déposer le fichier JSON dans `cards/` (et la fiche HTML dans `fiches/`, nommée d'après l'`id` du paquet), lancer la validation, puis pousser sur `main`. Aucun changement de code ne doit être nécessaire.
