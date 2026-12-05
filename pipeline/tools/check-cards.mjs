@@ -65,10 +65,10 @@ cards.forEach((c, i) => {
   if (c.type === 'cas' && !/\n\n\*\*[^\n]+\*\*$/.test(c.question ?? '')) warnings.push(`${c.id} : un cas finit par la question en gras, après une ligne vide`);
 });
 const n = cards.length;
-if (!base && (n < 60 || n > 140)) warnings.push(`${n} cartes (repère : 80 à 120, seulement l'essentiel)`);
+if (!base && n > 120) warnings.push(`${n} cartes : beaucoup. Aucun minimum, le volume suit le chapitre ; vérifie que chaque carte aide à résoudre un cas`);
 if (base && n === kept) warnings.push('aucune carte ajoutée');
 const casCount = cards.filter((c) => c.type === 'cas').length;
-if (!base && casCount < 6) warnings.push(`seulement ${casCount} vrais cas pratiques (repère : 6 à 10)`);
+if (!base && casCount === 0) warnings.push('aucun vrai cas pratique');
 
 for (const w of warnings) console.log(`! ${w}`);
 if (errors.length) {
