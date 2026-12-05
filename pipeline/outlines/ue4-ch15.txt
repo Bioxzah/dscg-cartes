@@ -1,7 +1,7 @@
 @eyebrow DSCG · UE 4 · Fusions · Séance du 6 novembre 2026
 @title Fusions : formes et démarche
-@lede Ce que le prof a traité en séance : les restructurations, les formes de fusion, puis la démarche jusqu'au nombre de titres à émettre (organigramme, sens de la fusion, évaluations, parité, soulte, nombre de titres, augmentation de capital). Les écritures comptables et l'analyse de la prime de fusion viendront à la séance suivante. Fil rouge : ALPHA absorbe BETA.
-@footer Fiche bâtie sur le plan du prof (« 15 Plan FUSION 2027 »), la séance du 6 novembre et tes notes. Le fil rouge ALPHA BETA est inventé, pour ne pas dévoiler ANNA BELLA. Sources : Code de commerce, fusions et scissions · CNB, réforme de 2023 et scission partielle · BOFiP, soulte de 10 %.
+@lede Ce que le prof a traité en séance : les restructurations, les formes de fusion, puis la démarche jusqu'au nombre de titres à émettre (organigramme, sens de la fusion, évaluations, parité, soulte, nombre de titres, augmentation de capital). Puis la prime de fusion et le boni ou mali quand l'absorbante détenait déjà des titres de l'absorbée, et le corrigé du cas ANNA BELLA. Les écritures comptables viendront à la séance suivante. Fil rouge : ALPHA absorbe BETA.
+@footer Fiche bâtie sur le plan du prof (« 15 Plan FUSION 2027 »), la séance du 6 novembre et tes notes. Le corrigé d'ANNA BELLA et le schéma « Fusion renonciation » du prof complètent la fiche. Le fil rouge ALPHA BETA est inventé. Sources : Code de commerce, fusions et scissions · CNB, réforme de 2023 et scission partielle · BOFiP, soulte de 10 %.
 
 == 1 | t0 | restructurations | Les restructurations
 -- tiles
@@ -112,11 +112,31 @@ trap: Titres B échangés : **tous, sauf ceux que A détient déjà**. Nominal :
 memo[Contrôle]: Titres créés × VMI de A = valeur des apports : 3 000 × 360 = 1 080 000. Si ça ne tombe pas juste, une étape est fausse.
 ex[Équité]: Après la fusion, ALPHA vaut 3 600 000 + 1 080 000 = 4 680 000 pour 13 000 actions : 360 €, comme avant. Une parité calculée sur les VMI ne lèse personne.
 
+-- table | Le corrigé du prof : ANNA absorbe BELLA (aucun lien de capital) | Étape | Calcul | Résultat
+| 1. Organigramme | ANNA : 4 000 actions, nominal 1 000 €. BELLA : 5 000 actions, nominal 500 €. | Fusion-absorption **simple**.
+| 2. Valeur d'ANNA | Capitaux propres 6 400 000 + plus-value sur fonds commercial 400 000 = 6 800 000 ; ÷ 4 000 | VMI **1 700 €**
+| 3. Valeur de BELLA | Actifs réels (immobilisations, stocks moins la moins-value, créances, liquidités) 10 600 000 − dettes 7 200 000 = 3 400 000 ; ÷ 5 000 | VMI **680 €**
+| 4. Parité | 680 ÷ 1 700 = 0,4 = 2/5 | **2 ANNA pour 5 BELLA**
+| 5. Titres à créer | 5 000 × 2/5, ou 3 400 000 ÷ 1 700 | **2 000 actions**
+| 6. Augmentation de capital | 2 000 × 1 000 € | **2 000 000 €**
+| 7. Prime de fusion | 3 400 000 − 2 000 000, ou (1 700 − 1 000) × 2 000 | **1 400 000 €**
+| 8. Vérification | Après fusion : (capitaux propres 9 800 000 + plus-value 400 000) ÷ 6 000 actions | VMI toujours **1 700 €**
+memo[Deux méthodes pour la prime]: Apports − augmentation de capital, ou **(VMI de A − nominal de A) × titres créés**. Fais les deux : si elles concordent, le calcul est juste.
+trap: Pour l'absorbée, le prof part des **actifs et passifs réels** (méthode complète), pas des capitaux propres : il retire les frais d'établissement et la moins-value sur stocks.
+
 == 6 | t5 | participations | Quand les sociétés se détiennent
 -- table | Le fil rouge, en changeant seulement les participations (même parité supposée) | Situation | Titres A créés | Ce qui change
-| ALPHA détient 1 000 BETA (25 %) | (4 000 − 1 000) × 3/4 = 2 250 | Capital + 225 000. Prime de fusion = 3 000 × 270 − 225 000 = 585 000. Les apports qui correspondent aux 1 000 titres BETA déjà détenus (270 000) sont comparés à leur coût d'achat : c'est le boni ou mali, à la séance suivante.
+| ALPHA détient 1 000 BETA (25 %) | (4 000 − 1 000) × 3/4 = 2 250 | Capital + 225 000. Prime de fusion = 3 000 × 270 − 225 000 = 585 000. Les apports qui correspondent aux 1 000 titres BETA déjà détenus (270 000) sont comparés à leur coût d'achat : c'est le **boni ou mali de fusion** (encadré ci-dessous).
 | BETA détient 500 ALPHA | 4 000 × 3/4 = 3 000, dont 500 qui reviennent à ALPHA | ALPHA annule ses 500 propres actions : capital final 10 000 + 3 000 − 500 = 12 500 actions.
 | Participations croisées | On cumule les deux lignes ci-dessus | La valeur de chaque société dépend de celle de l'autre : on pose deux équations et on les résout ensemble.
+-- box | Fusion-renonciation : prime de fusion et boni ou mali | Que deviennent les apports quand A détenait déjà X % de B ? | *
+txt: **Principe** : on coupe la valeur des apports de B (**VA**, réelle ou comptable selon le sens de la fusion) en deux parts.
+txt: - La part des **autres associés** de B (**T %**) est rémunérée par des titres A : **prime de fusion = T % × VA − titres A créés × nominal de A**.
+txt: - La part qui revient à **A** (**X %**) ne donne lieu à aucun titre : on la compare à ce que A avait payé pour ses titres B. **Boni ou mali de fusion = X % × VA − VB**, où VB est la valeur nette comptable des titres B au bilan de A.
+txt: Résultat positif : **boni**. Négatif : **mali**.
+fil: ALPHA détient 1 000 BETA (25 %), achetés 200 000 €. Apports : 1 080 000. Part des autres associés : 75 % × 1 080 000 = 810 000 ; prime de fusion = 810 000 − 225 000 = **585 000**. Part d'ALPHA : 25 % × 1 080 000 = 270 000 ; boni = 270 000 − 200 000 = **70 000**.
+memo: « **T**itres créés : **P**rime ; **X** % gardés : **B**oni ou mali. » Deux parts, deux calculs : ne mélange jamais la prime (associés tiers) et le boni (absorbante).
+trap: Dans le boni, VB est la valeur **au bilan** de A (coût d'achat net de dépréciation), pas la valeur réelle des titres B.
 -- box | Participations croisées : le système | Comment évaluer A et B quand chacune détient des titres de l'autre ?
 txt: **Principe** : la valeur de chaque société dépend de celle de l'autre. On pose deux équations :
 txt: **a × NA = ANC A hors titres B + nB × b**
@@ -134,7 +154,8 @@ memo[Ensuite]: Renonciation pour les titres B détenus par A, réduction de capi
 | ANC | Capitaux propres + plus-values − moins-values − actifs fictifs (− impôts différés si l'énoncé les donne).
 | Titres créés | Titres de l'absorbée hors ceux détenus par l'absorbante × parité.
 | Augmentation de capital | Titres créés × nominal de l'absorbante.
-| Prime de fusion | Apports rémunérés − augmentation de capital − soulte.
+| Prime de fusion | Apports rémunérés − augmentation de capital − soulte. Ou (VMI de A − nominal de A) × titres créés.
+| Boni ou mali de fusion | X % des apports − valeur au bilan de A des titres B qu'elle détenait.
 | Soulte | Complément en argent, au plus 10 % du nominal des titres remis.
 | Valeur d'apport | Contrôle commun ou fusion à l'envers : comptable. Contrôle distinct à l'endroit : réelle.
 | Absorbée détient l'absorbante | L'absorbante récupère ses propres titres et les annule : réduction de capital.
