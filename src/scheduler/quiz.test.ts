@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Card } from '../cards/types.ts';
-import { choiceOrder, pickQuiz, quizCards, quizScore, shuffle } from './quiz.ts';
+import { casCards, casReport, choiceOrder, hasTrap, pickCas, pickQuiz, quizCards, quizScore, shuffle } from './quiz.ts';
 
 const card = (id: string, type: Card['type']): Card => ({ id, theme: 't', type, question: 'Q', reponse: 'R' });
 
@@ -66,5 +66,36 @@ describe('quizScore', () => {
         { cardId: 'd', ok: false },
       ]),
     ).toEqual({ right: 2, total: 4, mistakes: ['b', 'd'] });
+  });
+});
+
+describe('case quiz', () => {
+  const cas = (id: string, reponse = '**Problème** : p\n**Règle** : r\n**Application** : a\n**Conclusion** : c'): Card => ({
+    id, theme: 't', type: 'cas', question: 'Faits.\n\n**Question ?**', reponse,
+  });
+  const cards = [cas('k1'), card('r1', 'regle'), cas('k2'), card('q1', 'qcm'), cas('k3')];
+
+  it('asks only cases, at most the quiz size, without repeats', () => {
+    expect(casCards(cards).map((c) => c.id)).toEqual(['k1', 'k2', 'k3']);
+    expect(pickCas(cards, seeded(4)).sort()).toEqual(['k1', 'k2', 'k3']);
+    const many = Array.from({ length: 25 }, (_, i) => cas(`k${i}`));
+    expect(new Set(pickCas(many, seeded(9), 10)).size).toBe(10);
+  });
+
+  it('spots a case with a Piège step', () => {
+    expect(hasTrap(cas('k1'))).toBe(false);
+    expect(hasTrap(cas('k1', '**Problème** : p\n**Règle** : r\n**Application** : a\n**Conclusion** : c\n**Piège** : t'))).toBe(true);
+  });
+
+  it('counts misses by step and names the weakest one', () => {
+    const report = casReport([
+      { cardId: 'a', ok: true },
+      { cardId: 'b', ok: false, miss: 'piege' },
+      { cardId: 'c', ok: false, miss: 'regle' },
+      { cardId: 'd', ok: false, miss: 'piege' },
+    ]);
+    expect(report.misses).toEqual({ probleme: 0, regle: 1, application: 0, piege: 2 });
+    expect(report.weakest).toBe('piege');
+    expect(casReport([{ cardId: 'a', ok: true }]).weakest).toBeNull();
   });
 });

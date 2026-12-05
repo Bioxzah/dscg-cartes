@@ -30,6 +30,20 @@ describe('buildCatalog', () => {
   });
 });
 
+describe('quiz-only cards', () => {
+  it('keeps them out of themes and counts, but indexes them for the quiz', () => {
+    const f = file('UE1', 1, ['p', 'q']);
+    f.cards.push({ id: 'trap', theme: 'a', type: 'cas', question: 'Q', reponse: 'R', quizSeulement: true });
+    const ch = buildCatalog([f]).tree[0]?.chapters[0];
+    expect(ch?.themes.flatMap((t) => t.cards.map((c) => c.id))).toEqual(['p', 'q']);
+    expect(ch?.cardCount).toBe(2);
+    expect(ch?.quizOnly.map((c) => c.id)).toEqual(['trap']);
+    const cat = buildCatalog([f]);
+    expect(cat.cardsById.has('trap')).toBe(true);
+    expect(cat.placeOf.get('trap')?.theme.id).toBe('a');
+  });
+});
+
 describe('searchCards', () => {
   const cards = [
     { id: '1', theme: 'a', type: 'regle' as const, question: 'Qu’est-ce que la caducité ?', reponse: 'Disparition', source: 'Art. 1186' },

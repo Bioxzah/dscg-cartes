@@ -7,11 +7,14 @@ import { ueLabel, ueStyle } from '../components/ueColor.ts';
 import { PauseToggle } from '../components/PauseToggle.tsx';
 import { themeStyle } from '../components/themeStyle.ts';
 import { useAppData } from '../data/AppData.tsx';
-import { QUIZ_MIN, QUIZ_SIZE, quizCards } from '../scheduler/quiz.ts';
+import { CAS_MIN, CAS_SIZE, hasTrap, QUIZ_MIN, QUIZ_SIZE, quizCards } from '../scheduler/quiz.ts';
+import { chapterCases } from './CasQuizScreen.tsx';
 import { countMastery } from '../scheduler/stats.ts';
 import { TestEntry } from '../components/TestEntry.tsx';
 
 const plural = (n: number) => `${n} carte${n > 1 ? 's' : ''}`;
+const casLine = (total: number, traps: number) =>
+  `${Math.min(total, CAS_SIZE)} cas au hasard parmi ${total}${traps > 0 ? `, dont ${traps} à pièges` : ''}`;
 const toggle = (list: string[], key: string) => (list.includes(key) ? list.filter((k) => k !== key) : [...list, key]);
 
 export function DecksScreen() {
@@ -31,9 +34,27 @@ export function DecksScreen() {
             </div>
             <UeMeter counts={countMastery(ue.chapters.flatMap((ch) => ch.themes.flatMap((t) => t.cards.map((c) => c.id))), memory)} />
           </div>
+          {(() => {
+            const withCases = ue.chapters.filter((ch) => chapterCases(ch).length > 0);
+            const cases = withCases.flatMap(chapterCases);
+            return (
+              withCases.length >= 2 &&
+              cases.length >= CAS_MIN && (
+                <Link className="panel row quiz-row cas-row exam-row" to={`/cas/${ue.ue}`}>
+                  <span className="quiz-icon" aria-hidden="true">⚑</span>
+                  <span className="row-main">
+                    <span className="row-title">Examen blanc</span>
+                    <span className="mastery">{Math.min(cases.length, CAS_SIZE)} cas mêlés de tous les chapitres, sans indice de thème</span>
+                  </span>
+                  <span className="chevron" aria-hidden="true">›</span>
+                </Link>
+              )
+            );
+          })()}
           {ue.chapters.map((ch) => {
             const deckPaused = settings.pausedDecks.includes(ch.deck.id);
             const quizCount = quizCards(ch.themes.flatMap((t) => t.cards)).length;
+            const cases = chapterCases(ch);
             return (
               <div key={ch.deck.id} className={`panel chapter${deckPaused ? ' paused' : ''}`}>
                 <div className="chapter-head">
@@ -83,6 +104,16 @@ export function DecksScreen() {
                     <span className="row-main">
                       <span className="row-title">Faire un quiz</span>
                       <span className="mastery">{Math.min(quizCount, QUIZ_SIZE)} questions tirées au hasard, avec un score</span>
+                    </span>
+                    <span className="chevron" aria-hidden="true">›</span>
+                  </Link>
+                )}
+                {cases.length >= CAS_MIN && (
+                  <Link className="row quiz-row cas-row" to={`/cas/${ch.deck.id}`}>
+                    <span className="quiz-icon" aria-hidden="true">§</span>
+                    <span className="row-main">
+                      <span className="row-title">Quiz cas</span>
+                      <span className="mastery">{casLine(cases.length, cases.filter(hasTrap).length)}</span>
                     </span>
                     <span className="chevron" aria-hidden="true">›</span>
                   </Link>

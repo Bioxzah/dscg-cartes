@@ -12,7 +12,7 @@ const isText = (v: unknown): v is string => typeof v === 'string' && v.trim() !=
 
 const DECK_KEYS = ['id', 'ue', 'ueTitre', 'chapitre', 'titre', 'themes'];
 const THEME_KEYS = ['id', 'titre', 'couleur', 'ordre'];
-const CARD_KEYS = ['id', 'theme', 'type', 'question', 'reponse', 'source', 'choix', 'bonne', 'journal'];
+const CARD_KEYS = ['id', 'theme', 'type', 'question', 'reponse', 'source', 'choix', 'bonne', 'journal', 'quizSeulement'];
 const LINE_KEYS = ['compte', 'intitule', 'debit', 'credit'];
 const isAmount = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v) && v > 0;
 
@@ -78,6 +78,9 @@ export function validateDeckFile(file: SourceFile): string[] {
       }
       if (!isText(c.question)) errors.push(`${w} : « question » doit être un texte non vide`);
       if (!isText(c.reponse)) errors.push(`${w} : « reponse » doit être un texte non vide`);
+      if (c.quizSeulement !== undefined && c.quizSeulement !== true) {
+        errors.push(`${w} : « quizSeulement » vaut true ou est absent`);
+      }
       if (c.source !== undefined && typeof c.source !== 'string') {
         errors.push(`${w} : « source » doit être un texte`);
       }

@@ -52,6 +52,12 @@ describe('validateDeckFile', () => {
     expect(errors).toMatch(/e2\) ligne 1.*soit « debit », soit « credit »/);
   });
 
+  it('accepts quizSeulement: true and nothing else', () => {
+    expect(validateDeckFile({ name: 'a.json', data: deck([card('c1', { quizSeulement: true })]) })).toEqual([]);
+    const errors = validateDeckFile({ name: 'a.json', data: deck([card('c2', { quizSeulement: 'oui' })]) }).join('\n');
+    expect(errors).toMatch(/c2.*quizSeulement/);
+  });
+
   it('accepts a valid file', () => {
     expect(validateDeckFile({ name: 'a.json', data: deck([card('c1'), card('c2', { source: 'Art. 1' })]) })).toEqual([]);
   });

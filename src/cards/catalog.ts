@@ -10,7 +10,10 @@ export interface ThemeNode {
 export interface ChapterNode {
   deck: Deck;
   themes: ThemeNode[];
+  /** Revision cards only: the quiz-only cards are not counted. */
   cardCount: number;
+  /** Cards kept for quizzes (quizSeulement): in no theme list, session or mastery count. */
+  quizOnly: Card[];
 }
 
 export interface UeNode {
@@ -47,17 +50,19 @@ export function buildCatalog(files: DeckFile[]): Catalog {
     }
     const themes = [...deck.themes]
       .sort((a, b) => a.ordre - b.ordre)
-      .map((theme) => ({ deck, theme, cards: cards.filter((c) => c.theme === theme.id) }));
+      .map((theme) => ({ deck, theme, cards: cards.filter((c) => c.theme === theme.id && !c.quizSeulement) }));
+    const quizOnly = cards.filter((c) => c.quizSeulement);
 
-    for (const node of themes) {
-      themeIndex.set(`${deck.id}/${node.theme.id}`, node);
-      for (const card of node.cards) {
-        cardsById.set(card.id, card);
-        placeOf.set(card.id, { deck, theme: node.theme });
-      }
+    for (const node of themes) themeIndex.set(`${deck.id}/${node.theme.id}`, node);
+    for (const card of cards) {
+      const theme = themes.find((t) => t.theme.id === card.theme)?.theme;
+      if (!theme) continue;
+      cardsById.set(card.id, card);
+      placeOf.set(card.id, { deck, theme });
     }
-    ue.chapters.push({ deck, themes, cardCount: cards.length });
-    ue.cardCount += cards.length;
+    const cardCount = cards.length - quizOnly.length;
+    ue.chapters.push({ deck, themes, cardCount, quizOnly });
+    ue.cardCount += cardCount;
   }
 
   return {

@@ -7,6 +7,7 @@ import { DecksScreen } from './screens/DecksScreen.tsx';
 import { FicheScreen } from './screens/FicheScreen.tsx';
 import { FichesScreen } from './screens/FichesScreen.tsx';
 import { NotFound } from './screens/NotFound.tsx';
+import { CasQuizRoute } from './screens/CasQuizScreen.tsx';
 import { QuizRoute } from './screens/QuizScreen.tsx';
 import { DailySessionScreen, FreeSessionScreen, TestRoute } from './screens/SessionScreen.tsx';
 import { SettingsScreen } from './screens/SettingsScreen.tsx';
@@ -39,6 +40,7 @@ const router = createHashRouter([
   // A fiche is read full screen too.
   { path: '/fiches/:deckId', element: <FicheScreen /> },
   { path: '/quiz/:deckId', element: <QuizRoute /> },
+  { path: '/cas/:scope', element: <CasQuizRoute /> },
   {
     element: <Root />,
     children: [

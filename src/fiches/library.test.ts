@@ -9,7 +9,7 @@ const ue = (name: string, decks: Deck[]): UeNode => ({
   ue: name,
   ueTitre: `Titre ${name}`,
   cardCount: 0,
-  chapters: decks.map((d) => ({ deck: d, themes: [], cardCount: 0 })),
+  chapters: decks.map((d) => ({ deck: d, themes: [], cardCount: 0, quizOnly: [] })),
 });
 
 describe('ficheShelves', () => {

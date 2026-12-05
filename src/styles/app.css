@@ -868,6 +868,9 @@ label.kv { cursor: pointer; }
 .cas-steps li { display: flex; flex-direction: column; gap: 2px; }
 .cas-steps .label { color: var(--accent); }
 .cas-steps li + li { padding-top: 12px; border-top: 1px solid color-mix(in srgb, var(--accent) 25%, transparent); }
+.cas-steps li.trap { margin-top: 4px; padding: 10px 12px; border: 0; border-radius: 10px; background: var(--rouge-soft); }
+.cas-steps li.trap .label { color: var(--rouge); }
+.cas-steps li.trap .label::before { content: '⚠ '; }
 
 /* ---------- QCM and journal entries ---------- */
 
@@ -927,6 +930,23 @@ label.kv { cursor: pointer; }
 .quiz-score .stat-value { font-size: 40px; }
 .quiz-mistakes { list-style: none; margin: 0; padding: 0; overflow: hidden; }
 .quiz-mistakes li:first-child .row { border-top: 0; }
+.quiz-row.cas-row { background: linear-gradient(90deg, color-mix(in srgb, var(--rouge) 9%, var(--surface)), color-mix(in srgb, var(--violet) 10%, var(--surface))); }
+.quiz-row.cas-row .row-title { color: var(--rouge); }
+.quiz-row.cas-row .quiz-icon { background: linear-gradient(135deg, var(--rouge), var(--violet)); }
+.ue-card + .quiz-row.cas-row, .exam-row { border-radius: var(--radius-card); margin-bottom: 12px; }
+.cas-grades { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+.cas-grades .grade { min-height: 48px; }
+.cas-grades .grade.easy { grid-column: 1 / -1; min-height: 56px; }
+.cas-grades .grade.again .grade-label { font-size: 15px; }
+.cas-grades .grade.again:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.cas-grades-hint { grid-column: 1 / -1; margin: 2px 0 0; text-align: center; font-size: 13px; }
+.cas-weak { padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+.cas-weak-bars { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.cas-weak-bars li { display: grid; grid-template-columns: 96px 1fr 24px; align-items: center; gap: 10px; font-size: 14px; }
+.cas-weak-bars .track { height: 8px; border-radius: 4px; background: var(--wash); overflow: hidden; }
+.cas-weak-bars .fill { display: block; height: 100%; background: var(--rouge); border-radius: 4px; }
+.cas-weak-bars .n { text-align: right; font: 500 13px var(--font-mono); }
+.cas-weak-tip { margin: 0; font-size: 15px; }
 @media (max-width: 520px) {
   .journal { font-size: 14px; }
   .journal th, .journal td { padding: 6px 4px; }

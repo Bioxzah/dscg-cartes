@@ -22,12 +22,14 @@ interface Props {
   onChoose?: (index: number) => void;
   /** qcm: display order of the choices (indexes in card.choix). Defaults to the file order. */
   order?: number[];
+  /** Hides the theme tag until the answer is shown, so the card gives no hint (mixed case quiz). */
+  hideTheme?: boolean;
 }
 
 const LETTERS = 'ABCDE';
 
 /** One card: theme band, labels, question and, when asked, the answer. */
-export function CardView({ card, theme, deckId, showAnswer, onReveal, chosen = null, onChoose, order }: Props) {
+export function CardView({ card, theme, deckId, showAnswer, onReveal, chosen = null, onChoose, order, hideTheme = false }: Props) {
   const typeLabel = TYPE_LABELS[card.type];
   const isQcm = card.type === 'qcm' && Array.isArray(card.choix);
   const tappable = !showAnswer && onReveal && !isQcm;
@@ -46,7 +48,7 @@ export function CardView({ card, theme, deckId, showAnswer, onReveal, chosen = n
       <div className="card-band" />
       <div className="card-body">
         <div className="card-tags">
-          <span className="label theme-tag">{theme.titre}</span>
+          {(!hideTheme || showAnswer) && <span className="label theme-tag">{theme.titre}</span>}
           {typeLabel && <span className="label">{typeLabel}</span>}
         </div>
         {casQuestion ? (
@@ -93,7 +95,7 @@ export function CardView({ card, theme, deckId, showAnswer, onReveal, chosen = n
             {casSteps ? (
               <ol className="cas-steps">
                 {casSteps.map((step) => (
-                  <li key={step.label}>
+                  <li key={step.label} className={step.label === 'Piège' ? 'trap' : undefined}>
                     <span className="label">{step.label}</span>
                     <p>
                       <RichText text={step.text} />
