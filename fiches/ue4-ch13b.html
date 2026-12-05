@@ -1,0 +1,584 @@
+<title>Audit : la démarche du CAC</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout : chaque notion est une bande à trois colonnes fixes, Majeure | Mineure | Conclusion.
+   La position ne change jamais, pour que la mémoire spatiale aide. Une teinte par étape de la vie du contrat. */
+:root{
+  --bg:#f4f6fa; --surface:#ffffff; --ink:#172033; --muted:#566178; --line:#dce1ea; --wash:#eef1f6;
+  --s0:#44506a; --s0s:#e9ecf2;
+  --s1:#0b7a75; --s1s:#dff3f1;
+  --s2:#2a5bd7; --s2s:#e3ebfd;
+  --s3:#7440c4; --s3s:#efe6fb;
+  --s4:#33793a; --s4s:#e3f2e4;
+  --s5:#bf3350; --s5s:#fbe5ea;
+  --nul:#b3261e; --nuls:#fde7e5; --di:#8a5a00; --dis:#fdf0d0; --exe:#1f6f43; --exes:#def3e6; --cl:#5b3fb5; --cls:#ebe6fb;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+.wrap{max-width:1060px;margin:0 auto;padding-block:28px 96px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:36px}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--s2);outline-offset:2px;border-radius:4px}
+
+/* En-tête */
+.top{display:flex;flex-direction:column;gap:14px}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(34px,6vw,54px);line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+.lede{max-width:62ch;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;color:var(--muted)}
+
+/* Pastilles de sanction : la couleur dit la famille */
+.chip{display:inline-block;font-weight:700;font-size:13.5px;line-height:1.25;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.chip.nul{background:var(--nuls);color:var(--nul)}
+.chip.di{background:var(--dis);color:var(--di)}
+.chip.exe{background:var(--exes);color:var(--exe)}
+.chip.cl{background:var(--cls);color:var(--cl)}
+.art{font-family:var(--mono);font-size:12.5px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:1px 6px;white-space:nowrap}
+.stage:not(#arrets) .art{display:none}
+.core{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--h);border:1.5px solid var(--h);border-radius:4px;padding:1px 6px;white-space:nowrap}
+
+/* Parcours : les 4 questions */
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.path a{display:flex;flex-direction:column;gap:6px;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;border-top:5px solid var(--h)}
+.path b{font-family:var(--display);font-weight:600;font-size:17px;line-height:1.2}
+.path span{font-size:13.5px;color:var(--muted)}
+.path .no{color:var(--h);font-weight:700}
+
+/* Méthode */
+.method{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+.method li{padding:12px 14px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:4px;min-width:0}
+.method li:first-child{border-left:0}
+.method b{font-family:var(--display);font-weight:600;font-size:16px}
+.method span{font-size:13.5px;color:var(--muted)}
+.method i{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--muted)}
+
+/* Étapes */
+.stage{display:flex;flex-direction:column;gap:16px;--h:var(--s0);--hs:var(--s0s)}
+.t0{--h:var(--s0);--hs:var(--s0s)} .t1{--h:var(--s1);--hs:var(--s1s)} .t2{--h:var(--s2);--hs:var(--s2s)}
+.t3{--h:var(--s3);--hs:var(--s3s)} .t4{--h:var(--s4);--hs:var(--s4s)} .t5{--h:var(--s5);--hs:var(--s5s)}
+.stage>h2{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:800;font-size:clamp(24px,3.6vw,32px);letter-spacing:-.01em;line-height:1.1}
+.stage>h2 .n{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--h);color:var(--surface);font-size:20px}
+.stage>h2 small{font-family:var(--body);font-weight:400;font-size:14px;color:var(--muted);letter-spacing:0}
+
+/* Carte syllogisme */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.card>header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:14px 18px 0}
+.card h3{font-family:var(--display);font-weight:600;font-size:21px;line-height:1.2;margin-right:auto}
+.q{padding:6px 18px 14px;font-size:17px;color:var(--h);font-weight:700}
+.syl{display:grid;grid-template-columns:1.25fr 1fr 1fr;border-top:1px solid var(--line)}
+.zone{padding:14px 18px 16px;min-width:0;border-left:1px solid var(--line);position:relative}
+.zone:first-child{border-left:0}
+.zone h4{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.zone h4 b{color:var(--h);font-weight:500}
+.maj{background:var(--hs)}
+.zbody{display:flex;flex-direction:column;gap:8px}
+.zbody ul{display:flex;flex-direction:column;gap:6px}
+.check li{padding-left:26px;position:relative}
+.check li::before{content:"";position:absolute;left:0;top:.28em;width:15px;height:15px;border:2px solid var(--h);border-radius:3px}
+.dots li{padding-left:16px;position:relative}
+.dots li::before{content:"";position:absolute;left:2px;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--h)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.never{color:var(--muted);font-size:15px}
+.foot{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.ex,.trap,.memo{padding:10px 18px;font-size:15.5px}
+.ex+.trap,.ex+.memo,.trap+.memo,.memo+.ex,.memo+.trap,.trap+.ex{border-top:1px dashed var(--line)}
+.tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px;padding:1px 6px;border-radius:4px;background:var(--wash);color:var(--muted)}
+.trap .tag{background:var(--nuls);color:var(--nul)}
+.memo .tag{background:var(--hs);color:var(--h)}
+.memo b{font-family:var(--display);font-weight:800;letter-spacing:.04em;color:var(--h)}
+
+/* Tuiles */
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tiles.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tile h3{font-family:var(--display);font-weight:600;font-size:19px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.tile p{font-size:15.5px}
+
+/* Tableaux de comparaison */
+.tw{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+caption{caption-side:top;text-align:left;padding:12px 16px 10px;font-family:var(--display);font-weight:600;font-size:19px}
+th,td{text-align:left;vertical-align:top;padding:9px 14px;border-top:1px solid var(--line)}
+thead th{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);background:var(--hs)}
+tbody th{font-weight:700;min-width:8.5em;color:var(--h)}
+td .chip{margin:1px 0}
+td .art{margin-left:2px}
+
+.eg{font-size:14.5px;color:var(--muted)}
+.eg b{color:var(--h)}
+td.eg{font-size:14.5px;color:var(--muted);min-width:11em}
+.note{font-size:15.5px;color:var(--muted);max-width:75ch}
+.note b{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding-top:18px;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--muted)}
+footer a{text-decoration:underline;text-underline-offset:2px}
+
+/* Mode test : on cache la règle et la sanction, on récite, on touche pour vérifier */
+#toggle{position:fixed;z-index:20;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));font:700 16px var(--body);color:var(--surface);background:var(--ink);border:0;border-radius:999px;padding:12px 20px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#toggle[aria-pressed="true"]{background:var(--s5);color:var(--surface)}
+body.test .hideable{cursor:pointer}
+body.test .hideable:not(.shown)>.zbody{visibility:hidden}
+body.test .zone.hideable:not(.shown)::after{content:"Récite, puis touche pour vérifier";position:absolute;inset:38px 18px auto 18px;font-size:14.5px;color:var(--muted);border:1.5px dashed var(--h);border-radius:8px;padding:10px 12px;background:var(--surface)}
+body.test tbody tr{cursor:pointer}
+body.test tbody tr:not(.shown) td{color:transparent}
+body.test tbody tr:not(.shown) td *{visibility:hidden}
+body.test tbody tr:not(.shown) td{background:repeating-linear-gradient(135deg,transparent 0 7px,var(--wash) 7px 9px)}
+body.test .hid:not(.shown){cursor:pointer}
+body.test .hid:not(.shown) .v{visibility:hidden}
+.teststate{display:none}
+body.test .fout,body.test .ng-outs li,body.test .chain-case{cursor:pointer}body.test .fout:not(.shown) p{visibility:hidden}body.test .fout:not(.shown){background:repeating-linear-gradient(135deg,transparent 0 7px,var(--wash) 7px 9px)}body.test .ng-outs li:not(.shown) .chip,body.test .ng-outs li:not(.shown) .ng-why{visibility:hidden}body.test .ng-outs li:not(.shown){border:1.5px dashed var(--line);border-radius:8px;padding-bottom:6px}body.test .chain-case:not(.shown) .act,body.test .chain-case:not(.shown) .lbl.ok,body.test .chain-case:not(.shown) .lbl.ko{visibility:hidden}
+body.test .tl-row{cursor:pointer}body.test .tl-row:not(.shown) .tl-what{visibility:hidden}
+body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:14px;color:var(--muted)}
+
+@media (max-width:820px){
+  .path{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .method{grid-template-columns:1fr}
+  .method li{border-left:0;border-top:1px solid var(--line);flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+  .method li:first-child{border-top:0}
+  .syl{grid-template-columns:1fr}
+  .zone{border-left:0;border-top:1px solid var(--line)}
+  .zone:first-child{border-top:0}
+  .tiles,.tiles.two{grid-template-columns:1fr}
+  .tw table{min-width:620px}
+}
+@media (max-width:460px){ .path{grid-template-columns:1fr} }
+@media print{
+  #toggle,.teststate{display:none!important}
+  body{background:#fff;font-size:11.5pt}
+  .wrap{gap:18px;padding-block:0}
+  .card,.tile,.tw,.path a,.method{break-inside:avoid}
+  .stage>h2{break-after:avoid}
+  body.test .hideable>.zbody,body.test td *{visibility:visible!important}
+}
+.tile ul{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:3px;font-size:15.5px}.tile ul li::marker{color:var(--h)}
+.tw td ul{list-style:disc;padding-left:1.1em;margin:4px 0 0;display:flex;flex-direction:column;gap:4px}.tw td ul li::marker{color:var(--h)}
+.flow{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.flow figcaption{font-family:var(--display);font-weight:600;font-size:19px;margin-bottom:14px}
+.frow,.fnext{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:44px}
+.frow{align-items:stretch}
+.fstep{border:2px solid var(--h);border-radius:10px;overflow:hidden;background:var(--surface)}
+.fn{background:var(--h);color:var(--surface);font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px}
+.fq{padding:10px 12px 4px;font-weight:700}
+.ffacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 12px 6px}
+.ffacts li{background:var(--hs);border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.3;text-align:center}
+.ffacts li b{display:block;font-size:19px;color:var(--h);font-family:var(--display)}
+.fsrc{padding:0 12px 10px;font-size:13.5px;color:var(--muted);font-style:italic}
+.fouts{display:flex;flex-direction:column;justify-content:center;gap:10px}
+.fout{position:relative;border-radius:10px;padding:10px 12px;display:flex;gap:10px;align-items:baseline;border:1.5px solid currentColor}
+.fout::before{content:"";position:absolute;right:100%;top:50%;width:44px;height:2px;margin-top:-1px;background:currentColor}
+.fout::after{content:"";position:absolute;right:100%;top:50%;margin-top:-6px;border-left:9px solid currentColor;border-block:6px solid transparent}
+.fout p{color:var(--ink);font-size:15.5px}
+.fout.nul{background:var(--nuls);color:var(--nul)} .fout.exe{background:var(--exes);color:var(--exe)} .fout.blue{background:var(--s2s);color:var(--s2)}
+.fchip{font-family:var(--mono);font-weight:500;font-size:12px;border:1.5px solid currentColor;border-radius:6px;padding:1px 6px;white-space:nowrap;background:var(--surface)}
+.fnext>div{display:flex;flex-direction:column;align-items:center;padding-top:14px;color:var(--h);background:linear-gradient(currentColor,currentColor) center top/2px calc(100% - 8px) no-repeat}
+.fnext>div::after{content:"";margin-top:6px;border-top:9px solid currentColor;border-inline:6px solid transparent}
+.fnote{margin-top:16px;background:var(--wash);border-radius:10px;padding:10px 12px;font-size:15px}
+@media (max-width:640px){
+  .frow,.fnext{grid-template-columns:1fr}
+  .fouts{margin-top:20px}
+  .fout::before,.fout::after{display:none}
+  .fout:first-child::before{display:block;right:auto;left:31px;top:auto;bottom:100%;width:2px;height:20px;margin:0 0 1px}
+  .fout:first-child::after{display:block;right:auto;left:26px;top:auto;bottom:100%;margin:0;border:0;border-top:9px solid currentColor;border-inline:6px solid transparent}
+}
+@media print{.flow{break-inside:avoid}}
+.tile .use{margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted)}.tile .use b{color:var(--h);font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-right:6px}.core.soft{color:var(--muted);border-color:var(--line)}
+</style>
+
+<style>
+.flow{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.flow figcaption{font-family:var(--display);font-weight:600;font-size:19px;margin-bottom:14px}
+.frow,.fnext{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:44px}
+.frow{align-items:stretch}
+.fstep{border:2px solid var(--h);border-radius:10px;overflow:hidden;background:var(--surface)}
+.fn{background:var(--h);color:var(--surface);font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px}
+.fq{padding:10px 12px 4px;font-weight:700}
+.ffacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 12px 6px}
+.ffacts li{background:var(--hs);border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.3;text-align:center}
+.ffacts li b{display:block;font-size:19px;color:var(--h);font-family:var(--display)}
+.fsrc{padding:0 12px 10px;font-size:13.5px;color:var(--muted);font-style:italic}
+.fouts{display:flex;flex-direction:column;justify-content:center;gap:10px}
+.fout{position:relative;border-radius:10px;padding:10px 12px;display:flex;gap:10px;align-items:baseline;border:1.5px solid currentColor}
+.fout::before{content:"";position:absolute;right:100%;top:50%;width:44px;height:2px;margin-top:-1px;background:currentColor}
+.fout::after{content:"";position:absolute;right:100%;top:50%;margin-top:-6px;border-left:9px solid currentColor;border-block:6px solid transparent}
+.fout p{color:var(--ink);font-size:15.5px}
+.fout.nul{background:var(--nuls);color:var(--nul)} .fout.exe{background:var(--exes);color:var(--exe)} .fout.blue{background:var(--s2s);color:var(--s2)}
+.fchip{font-family:var(--mono);font-weight:500;font-size:12px;border:1.5px solid currentColor;border-radius:6px;padding:1px 6px;white-space:nowrap;background:var(--surface)}
+.fnext>div{display:flex;flex-direction:column;align-items:center;padding-top:14px;color:var(--h);background:linear-gradient(currentColor,currentColor) center top/2px calc(100% - 8px) no-repeat}
+.fnext>div::after{content:"";margin-top:6px;border-top:9px solid currentColor;border-inline:6px solid transparent}
+.fnote{margin-top:16px;background:var(--wash);border-radius:10px;padding:10px 12px;font-size:15px}
+@media (max-width:640px){
+  .frow,.fnext{grid-template-columns:1fr}
+  .fouts{margin-top:20px}
+  .fout::before,.fout::after{display:none}
+  .fout:first-child::before{display:block;right:auto;left:31px;top:auto;bottom:100%;width:2px;height:20px;margin:0 0 1px}
+  .fout:first-child::after{display:block;right:auto;left:26px;top:auto;bottom:100%;margin:0;border:0;border-top:9px solid currentColor;border-inline:6px solid transparent}
+}
+@media print{.flow{break-inside:avoid}}
+</style>
+<style>
+.box .bbody{padding:4px 18px 16px;display:flex;flex-direction:column;gap:8px}
+.box .blist{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:4px}
+.box .blist li::marker{color:var(--h)}
+.zbody ul:not(.check){list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:4px;margin-top:4px}
+.zbody ul:not(.check) li::marker{color:var(--h)}
+.tile ul{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:3px;font-size:15px}
+.tile ul li::marker{color:var(--h)}
+.tile ul+p{margin-top:8px}
+@media (max-width:760px){.tw table:not(:has(tr>:nth-child(3))){min-width:0}}
+</style>
+<style>
+.compare{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.compare figcaption{font-family:var(--display);font-weight:600;font-size:19px;margin-bottom:14px}
+.cgrid{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr) minmax(0,1fr);gap:10px}
+.ctop{font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--h);padding:0 4px;align-self:end}
+.crow{font-family:var(--display);font-weight:600;font-size:16px;line-height:1.3;color:var(--h);padding:12px 12px;border-left:4px solid var(--h);background:var(--hs);border-radius:0 10px 10px 0}
+.ccell{border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.ccol{display:none}
+.chead{font-weight:700;font-size:16.5px}
+.cchecks{display:flex;flex-direction:column;gap:4px;font-size:15px}
+.cchecks li{padding-left:24px;position:relative}
+.cchecks li::before{content:"";position:absolute;left:2px;top:.35em;width:13px;height:13px;border:1.5px solid var(--h);border-radius:3px}
+.cchecks li::after{content:"";position:absolute;left:6px;top:calc(.35em + 2px);width:4px;height:7px;border:solid var(--h);border-width:0 2px 2px 0;transform:rotate(45deg)}
+@media (max-width:640px){
+  .cgrid{grid-template-columns:1fr}
+  .ccorner,.ctop{display:none}
+  .crow{margin-top:8px}
+  .ccol{display:block;font-family:var(--mono);font-weight:500;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+}
+@media print{.compare{break-inside:avoid}}
+</style>
+<div class="wrap">
+
+<header class="top">
+  <p class="eyebrow">DSCG · UE 4 · Audit · Cadre conceptuel de l'audit financier</p>
+  <h1>Audit : la démarche du CAC</h1>
+  <p class="lede">Comment le commissaire aux comptes mène sa mission, de la lettre de mission au rapport : les trois grandes étapes, l'approche par les risques (NEP 315), le seuil de signification, le contrôle interne, les éléments probants, les assertions et les techniques de contrôle. Les exemples chiffrés reprennent l'illustration du prof (slide 24) et le cas CACHOU.</p>
+</header>
+
+<section class="stage t2" id="demarche">
+  <h2><span class="n">1</span>Le cadre conceptuel</h2>
+  <article class="card box">
+    <header><h3>La démarche d'audit</h3><span class="core">Par cœur</span></header>
+    <p class="q">Comment le CAC mène-t-il sa mission ?</p>
+    <div class="bbody"><p>Le <b>cadre conceptuel</b> de l'audit, c'est le processus que suit l'auditeur pour faire sa mission. Il compte <b>trois grandes étapes</b> :</p><ul class="blist"><li><b>1. Orientation et planification</b> (NEP 300) : lettre de mission (NEP 210), prise de connaissance et évaluation des risques (NEP 315), seuil de signification (NEP 320).</li><li><b>2. Obtention d'éléments probants</b> (NEP 330) : tests de procédures et contrôles de substance, au regard des assertions (NEP 500), avec les techniques de contrôle.</li><li><b>3. Opinion</b> (NEP 700) : le rapport sur les comptes.</li></ul><p>L'examen est un processus <b>sélectif et progressif</b> d'accumulation d'éléments probants <b>suffisants et adéquats</b>. Il vérifie que l'objet examiné respecte les critères du <b>référentiel</b>.</p></div>
+    <div class="foot"><p class="memo"><span class="tag">Mémo</span>« <b>P</b>lanifier, <b>P</b>rouver, <b>O</b>piner » : préparer la mission, réunir les preuves, rendre son avis.</p><p class="trap"><span class="tag">Vocabulaire</span><b>Techniques de contrôle</b> : la manière d'opérer (inspecter, confirmer, observer…). <b>Procédures d'audit</b> : l'ensemble des travaux que l'auditeur conçoit pour un dossier donné. <b>Outils</b> : les techniques et procédures mises au service des objectifs d'audit.</p></div>
+  </article>
+
+  <div class="tw"><table>
+    <caption>Les mots clés de la définition</caption>
+    <thead><tr><th>Mot</th><th>Ce qu'il recouvre</th></tr></thead>
+    <tbody>
+      <tr><th>L'objet examiné</th><td>Les comptes (annuels, semestriels, intermédiaires), mais aussi une branche d'activité, une unité de production, une grande fonction, un processus ou une procédure.</td></tr>
+      <tr><th>Le référentiel</th><td>L'ensemble des règles ou critères dont le respect conditionne les qualités attendues : lois et règlements, modèle à respecter, standards de qualité, procédures internes, règles de l'art, règles comptables. Pour des comptes, ces critères s'appellent les <b>assertions</b>.</td></tr>
+      <tr><th>L'objectif d'audit</th><td>Vérifier le respect de <b>chacune des assertions</b> du référentiel.</td></tr>
+      <tr><th>L'opinion</th><td>Formulée dans un <b>rapport écrit</b>, avec un degré d'<b>assurance</b> : le niveau de certitude que l'auditeur atteint sur ses conclusions.</td></tr>
+      <tr><th>Les NEP</th><td>Normes d'exercice professionnel : les diligences à respecter. Homologuées par arrêté du garde des Sceaux depuis 2005, donc <b>opposables</b>.</td></tr>
+    </tbody>
+  </table></div>
+
+  <figure class="compare">
+    <figcaption>Deux degrés d'assurance</figcaption>
+    <div class="cgrid">
+      <div class="ccorner"></div><div class="ctop">Assurance raisonnable</div><div class="ctop">Assurance modérée</div>
+      <div class="crow">Mission</div><div class="ccell"><p class="ccol">Assurance raisonnable</p><p class="chead"><b>Audit</b> des comptes annuels</p><ul class="cchecks"><li>le plus de moyens possible</li><li>la certitude n'est jamais absolue, d'où « raisonnable »</li></ul></div><div class="ccell"><p class="ccol">Assurance modérée</p><p class="chead"><b>Examen limité</b></p><ul class="cchecks"><li>moins de moyens que l'audit</li><li>comptes prévisionnels, pro forma, prévention des difficultés, rapport semestriel, OPCVM</li></ul></div>
+      <div class="crow">Forme de l'opinion</div><div class="ccell"><p class="ccol">Assurance raisonnable</p><p class="chead"><b>Positive</b></p><ul class="cchecks"><li>« les comptes sont réguliers et sincères et donnent une image fidèle »</li></ul></div><div class="ccell"><p class="ccol">Assurance modérée</p><p class="chead"><b>Négative</b></p><ul class="cchecks"><li>« nous n'avons pas relevé d'anomalies significatives »</li></ul></div>
+    </div>
+  </figure>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Différence clé</span>Plus l'auditeur met de moyens, plus son assurance est élevée. Raisonnable = audit, modérée = examen limité.</p></div></div>
+
+  <div class="tw"><table>
+    <caption>Les NEP sur le parcours d'une mission (schéma de la CNCC)</caption>
+    <thead><tr><th>Phase</th><th>Ce que fait le CAC</th><th>NEP</th></tr></thead>
+    <tbody>
+      <tr><th>1. Acceptation et maintien</th><td>Accepter la mission, signer la lettre de mission.</td><td>NEP 210</td></tr>
+      <tr><th>2. Risques et planification</th><td>Connaître l'entité, évaluer le risque d'anomalies significatives, établir le plan de mission et le programme de travail.</td><td>NEP 300, 315, 320</td></tr>
+      <tr><th>3. Réponses aux risques</th><td>Tests de procédures et contrôles de substance, puis apprécier si les éléments collectés sont probants.</td><td>NEP 330, 500</td></tr>
+      <tr><th>4. Synthèse et opinion</th><td>Évaluer les anomalies relevées, rédiger le rapport sur les comptes, justifier ses appréciations.</td><td>NEP 450, 700, 705</td></tr>
+      <tr><th>Outils en chemin</th><td>Procédures analytiques, confirmation des tiers, sélection des éléments à contrôler, estimations comptables, déclarations de la direction, événements postérieurs à la clôture.</td><td>NEP 520, 505, 530, 540, 580, 560</td></tr>
+      <tr><th>Normes transverses</th><td>Documentation, fraude, non-respect des textes, communication avec la gouvernance, faiblesses du contrôle interne, caractère significatif, parties liées, continuité d'exploitation.</td><td>NEP 230, 240, 250, 260, 265, 320, 550, 570</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Les trois textes du CAC</span>Le <b>Code de commerce</b> (livre VIII, dispositions légales), le <b>code de déontologie</b> de la profession (CDP) et les <b>NEP</b>. Cite-les dès qu'une question porte sur ce que le CAC doit faire.</p></div></div>
+
+  <article class="card box">
+    <header><h3>La mission dans le temps</h3></header>
+    <p class="q">Quand le CAC intervient-il ?</p>
+    <div class="bbody"><p>La mission est <b>permanente</b> : le CAC peut intervenir à tout moment.</p><ul class="blist"><li><b>Intérim</b>, avant la clôture (souvent de septembre à décembre) : il teste les procédures. Si elles sont bien appliquées, il gagne un <b>niveau de confiance</b> dans le contrôle interne.</li><li><b>Final</b>, après la clôture, sur le <b>projet de comptes annuels</b> : il fait les contrôles de substance. Plus la confiance est forte, plus ils peuvent être allégés.</li></ul></div>
+    <div class="foot"><p class="memo"><span class="tag">Méthode du prof</span>Inscris toujours ta réponse dans le temps : à quel moment de la mission se situe la situation ? Puis classe le comportement du CAC : ce qu'il ne doit pas faire (<b>interdit</b>), ce qu'il peut faire (<b>faculté</b>), ce qu'il doit faire (<b>obligation</b>).</p></div>
+  </article>
+</section>
+
+<section class="stage t5" id="risques">
+  <h2><span class="n">2</span>Orientation et planification : l'approche par les risques</h2>
+  <article class="card box">
+    <header><h3>La lettre de mission</h3><span class="core">Par cœur</span></header>
+    <p class="q">Que contient-elle ?</p>
+    <div class="bbody"><p>Avant tout travail, le CAC et la direction conviennent par écrit des termes et conditions de la mission (NEP 210). La lettre de mission comporte :</p><ul class="blist"><li>l'<b>identité</b> des parties ;</li><li>la <b>présentation</b> globale de la mission ;</li><li>la <b>nature et l'étendue</b> des interventions ;</li><li>la façon de <b>restituer</b> les travaux aux dirigeants ;</li><li>le <b>calendrier</b> prévisionnel ;</li><li>les <b>informations</b> jugées nécessaires ;</li><li>le <b>budget</b> d'honoraires.</li></ul></div>
+    <div class="foot"><p class="memo"><span class="tag">Mémo</span><b>I P N R C I B</b> : Identité, Présentation, Nature et étendue, Restitution, Calendrier, Informations, Budget. « <b>I</b>nvitez <b>P</b>atrick : <b>N</b>ous <b>R</b>églons <b>C</b>almement <b>I</b>ci le <b>B</b>udget », comme le jour où l'on signe la lettre.</p></div>
+  </article>
+
+  <article class="card box">
+    <header><h3>Le risque d'audit</h3><span class="core">Par cœur</span></header>
+    <p class="q">De quoi l'auditeur doit-il se méfier ?</p>
+    <div class="bbody"><p>Le <b>risque d'audit</b> est le risque que l'auditeur exprime une <b>opinion inappropriée</b> au vu des circonstances. Il l'apprécie sous trois contraintes : un <b>budget de temps</b> limité, des <b>diligences</b> précises (NEP), sa <b>responsabilité</b> civile, pénale et professionnelle.</p><p>Il se décompose en deux :</p><ul class="blist"><li>le <b>risque d'anomalies significatives</b>, <b>propre à l'entité</b>, qui existe même sans audit. Il comprend le <b>risque inhérent</b> (une anomalie se produit, contrôle interne mis à part) et le <b>risque lié au contrôle</b> (le contrôle interne ne la prévient ni ne la détecte) ;</li><li>le <b>risque de non-détection</b>, <b>propre à l'auditeur</b> : il ne détecte pas l'anomalie.</li></ul></div>
+    <div class="foot"><p class="memo"><span class="tag">Mémo</span>Risque d'audit = risque <b>inhérent</b> × risque lié au <b>contrôle</b> × risque de <b>non-détection</b>. « <b>I</b>l <b>C</b>ache <b>N</b>otre erreur. » L'auditeur n'agit que sur le dernier : plus les deux premiers sont élevés, plus il doit faire de contrôles.</p><p class="trap"><span class="tag">Piège</span>Le risque d'anomalies significatives appartient à l'<b>entité</b>, le risque de non-détection à l'<b>auditeur</b>. Ne dis pas que le CAC « réduit le risque inhérent » : il ne peut que mieux le détecter.</p></div>
+  </article>
+
+  <div class="tw"><table>
+    <caption>Les facteurs de risque inhérent (NEP 315)</caption>
+    <thead><tr><th>Facteur</th><th>Exemple</th></tr></thead>
+    <tbody>
+      <tr><th>Complexité de l'information à produire</th><td>Une entreprise qui doit appliquer des règles comptables délicates (contrats à long terme, instruments financiers).</td></tr>
+      <tr><th>Choix de la direction</th><td>Subjectivité, incertitude, jugement, indices de <b>biais</b> pouvant cacher une fraude : estimations de provisions, de dépréciations.</td></tr>
+      <tr><th>Changements</th><td>Réorganisation, croissance externe, départs, nouvel outil informatique, nouvelle réglementation, crise économique.</td></tr>
+      <tr><th>Système d'information</th><td>Un logiciel mal paramétré ou maison.</td></tr>
+      <tr><th>Forte volumétrie</th><td>Des milliers de ventes traitées automatiquement, sans intervention manuelle.</td></tr>
+    </tbody>
+  </table></div>
+
+  <article class="card box">
+    <header><h3>La prise de connaissance de l'entité (NEP 315)</h3><span class="core">Par cœur</span></header>
+    <p class="q">Que doit connaître le CAC ?</p>
+    <div class="bbody"><p>Plus ou moins approfondie selon la mission et le risque estimé, elle porte sur ce qui compte pour préparer les comptes :</p><ul class="blist"><li>le <b>secteur</b> d'activité, la réglementation et la conjoncture ;</li><li>le <b>capital</b>, la gouvernance, la politique d'investissement, l'organisation et le financement ;</li><li>les <b>objectifs</b> et les stratégies qui ont des conséquences financières ;</li><li>les <b>méthodes comptables</b> retenues, et les raisons de leurs changements ;</li><li>les <b>indicateurs de performance</b> que suit la direction.</li></ul><p>À l'issue, il apprécie l'influence des facteurs de risque inhérent sur les <b>assertions</b>, vérifie que les méthodes comptables sont appropriées, et identifie les opérations, soldes et informations de l'annexe <b>significatifs</b>.</p><p><b>Techniques</b> : demandes d'informations (direction, audit interne), procédures analytiques, observations physiques et inspections. L'équipe d'audit échange sur les risques, et tout est consigné dans le dossier de travail.</p></div>
+    <div class="foot"><p class="memo"><span class="tag">Mémo</span>« <b>S</b>ans <b>C</b>onnaître <b>O</b>bjectifs et <b>M</b>éthodes, <b>I</b>mpossible » : Secteur, Capital, Objectifs, Méthodes, Indicateurs.</p><p class="trap"><span class="tag">Piège</span>L'évaluation des risques est <b>itérative</b> : elle se fait au début, mais elle peut être revue tout au long de la mission selon ce que le CAC découvre.</p></div>
+  </article>
+
+  <figure class="flow">
+    <figcaption>Comment le CAC évalue-t-il le risque au niveau des assertions ?</figcaption>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 1</p><p class="fq">Il évalue le <b>risque inhérent</b> : probabilité et ampleur d'une anomalie.</p><p class="fsrc">NEP 315, § 40</p></div>
+      <div class="fouts"><div class="fout nul"><span class="fchip">Risque élevé</span><p>Démarche d'audit <b>particulière</b> (opérations non courantes, estimations comptables).</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Puis</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 2</p><p class="fq">Prévoit-il de s'appuyer sur le contrôle interne, ou les contrôles de substance seuls ne suffisent-ils pas (forte automatisation) ?</p></div>
+      <div class="fouts"><div class="fout exe"><span class="fchip">Si oui</span><p>Il évalue le <b>risque lié au contrôle</b> et <b>teste l'efficacité</b> des contrôles.</p></div><div class="fout blue"><span class="fchip">Si non</span><p>Le risque d'anomalies significatives = le <b>risque inhérent</b> seul.</p></div></div>
+    </div>
+    <p class="fnote">Au niveau des <b>comptes pris dans leur ensemble</b>, il évalue aussi les risques à effet <b>diffus</b> (environnement de contrôle défaillant, doute sur la continuité d'exploitation).</p>
+  </figure>
+
+  <div class="tw"><table>
+    <caption>Cas COUTELLIANCE : du contexte aux domaines à auditer</caption>
+    <thead><tr><th>Élément de contexte</th><th>Risque</th><th>Domaines à auditer</th></tr></thead>
+    <tbody>
+      <tr><th>Coutellerie <b>haut de gamme</b>, fabrication et vente</th><td>Risque lié à l'activité : stocks de grande valeur (vol, évaluation du coût de production, dépréciation des invendus).</td><td>Stocks, production, ventes</td></tr>
+      <tr><th>Siège à <b>Paris</b>, usines en <b>province</b></th><td>Risque structurel : sites éloignés, informations qui remontent mal ou tard, contrôle à distance.</td><td>Contrôle interne des sites, séparation des exercices, inventaires</td></tr>
+      <tr><th>Siège de <b>20 personnes</b> (comptabilité, trésorerie, RH, marketing)</th><td>Risque structurel : petite équipe, séparation des fonctions peut-être insuffisante.</td><td>Trésorerie, achats, séparation des fonctions</td></tr>
+      <tr><th><b>150 salariés</b> dans <b>5 usines</b></th><td>Risque lié à l'activité : masse salariale lourde, pointages et paie gérés sur plusieurs sites.</td><td>Paie, personnel, immobilisations des usines</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Sur la copie</span>Un élément de contexte, un risque, un domaine : remplis le tableau ligne par ligne. Les domaines à auditer deviennent ensuite le <b>plan de mission</b>.</p></div></div>
+</section>
+
+<section class="stage t3" id="seuil">
+  <h2><span class="n">3</span>Le seuil de signification</h2>
+  <article class="card box">
+    <header><h3>Le seuil de signification (NEP 320)</h3><span class="core">Par cœur</span></header>
+    <p class="q">Quand une anomalie devient-elle significative ?</p>
+    <div class="bbody"><p>Le <b>seuil de signification</b> est le <b>montant au-delà duquel</b> les décisions économiques ou le jugement fondés sur les comptes sont susceptibles d'être influencés.</p><p>Une <b>anomalie significative</b> est une information inexacte, insuffisante ou omise, par erreur ou par fraude, assez importante, <b>seule ou cumulée</b> avec d'autres, pour influencer le jugement d'un utilisateur des comptes.</p><p><b>Repères de la CNCC</b> : il y a importance relative quand l'élément a une incidence de</p><ul class="blist"><li><b>5 à 10 %</b> (ou plus) sur l'<b>actif net</b> ;</li><li><b>5 à 10 %</b> (ou plus) sur le <b>résultat net après impôt</b> ;</li><li><b>plus de 10 %</b> sur une <b>rubrique</b> du bilan.</li></ul><p>Une remise en cause de la <b>continuité d'exploitation</b> est <b>toujours</b> significative.</p></div>
+    <div class="foot"><p class="memo"><span class="tag">Mémo</span>« <b>A</b>vant <b>R</b>ésultat, <b>R</b>ubrique » : on compare l'anomalie à l'Actif net, au Résultat, puis à la Rubrique touchée. Il suffit qu'un seul seuil soit franchi.</p><p class="trap"><span class="tag">Piège</span>Calcule l'incidence sur le résultat <b>après impôt</b> : une charge oubliée de 52 réduit aussi l'IS de 13 (25 %), donc le résultat net baisse de 39 seulement. Sur la rubrique du bilan, en revanche, on prend le montant brut.</p></div>
+  </article>
+
+  <div class="tw"><table>
+    <caption>L'illustration du prof (slide 24) : une charge de 52 K€ omise</caption>
+    <thead><tr><th>Étape</th><th>Calcul</th><th>Conclusion</th></tr></thead>
+    <tbody>
+      <tr><th>Contexte</th><td>Un salarié licencié conteste ; le CAC juge que l'entreprise doit provisionner 52 K€. Résultat net 800 K€, provisions au bilan 200 K€, taux de 5 %.</td><td>Écriture omise : débit 681, crédit 151.</td></tr>
+      <tr><th>1. Sur le résultat net</th><td>Incidence après IS : 52 − 13 = <b>39 K€</b>. Seuil : 800 × 5 % = <b>40 K€</b>.</td><td>39 &lt; 40 : <b>non significatif</b> sur le résultat.</td></tr>
+      <tr><th>2. Sur la rubrique</th><td>Provisions : 200 × 10 % = <b>20 K€</b>. Anomalie : <b>52 K€</b>.</td><td>52 &gt; 20 : <b>significatif</b> sur la rubrique.</td></tr>
+      <tr><th>Conclusion</th><td>Un seul seuil franchi suffit.</td><td><b>Anomalie significative</b> : sans correction, <b>certification avec réserve pour désaccord</b>.</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="tw"><table>
+    <caption>Cas CACHOU : deux faits relevés en mars 2026 (proposition de corrigé)</caption>
+    <thead><tr><th>Fait</th><th>Incidence</th><th>Lecture</th></tr></thead>
+    <tbody>
+      <tr><th>Seuil</th><td>Résultat net 2025 : 312 500 €. 312 500 × 5 % = <b>15 625 €</b> (10 % : 31 250 €).</td><td>Le repère le plus strict sert de premier filtre.</td></tr>
+      <tr><th>1. Marchandises vendues avant la clôture, retournées en mars</th><td>20 % × 450 000 TTC = 90 000 TTC, soit <b>75 000 HT</b>. Après IS : 75 000 × 75 % = <b>56 250 €</b> de résultat en trop. Créances clients surévaluées de 90 000 TTC.</td><td>Le retour révèle que la vente n'était pas acquise à la clôture : avoir à établir sur 2025. 56 250 &gt; 31 250 : <b>significatif</b>, seul.</td></tr>
+      <tr><th>2. Dépréciation non reprise</th><td>Créance 22 500 TTC, soit 18 750 HT dépréciés. Reprise possible : 18 750 (totale) ou 9 375 (prudente, 50 %). Après IS : <b>14 063 €</b> ou <b>7 031 €</b> de résultat en moins.</td><td>Erreur en sens inverse : elle <b>minore</b> le résultat.</td></tr>
+      <tr><th>Cumul</th><td>Résultat surévalué de 56 250 − 14 063 = <b>42 188 €</b> (ou 49 219 € avec la reprise prudente), soit 13,5 % à 15,8 % du résultat.</td><td>Les anomalies se <b>cumulent</b> : même compensées en partie, le total dépasse le seuil.</td></tr>
+      <tr><th>Conclusion</th><td>Les dirigeants refusent d'ajuster les comptes 2025.</td><td><b>Anomalie significative</b> non corrigée : certification <b>avec réserve pour désaccord</b>. Comptabiliser en 2026 ne règle rien : l'erreur porte sur 2025.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="trap"><span class="tag">Piège</span>Le retour de marchandises fait aussi revenir le stock, au coût d'achat, que l'énoncé ne donne pas : cela réduirait un peu l'incidence. Dis-le sur ta copie.</p></div></div>
+</section>
+
+<section class="stage t1" id="controle">
+  <h2><span class="n">4</span>Le contrôle interne</h2>
+  <article class="card box">
+    <header><h3>Le contrôle interne selon la NEP 315</h3><span class="core">Par cœur</span></header>
+    <p class="q">Qu'est-ce que c'est, et à quoi sert-il ?</p>
+    <div class="bbody"><p>Un ensemble de <b>moyens, comportements, procédures et actions</b>, conçu, mis en œuvre et suivi par l'entité, adapté à ses caractéristiques. Il contribue à la maîtrise des activités, à l'efficacité des opérations et à l'usage efficient des ressources.</p><p><b>Il vise à assurer</b> :</p><ul class="blist"><li>la <b>conformité</b> aux lois et règlements ;</li><li>l'<b>application des instructions</b> de la direction ;</li><li>le <b>bon fonctionnement des processus</b> internes, notamment la <b>sauvegarde des actifs</b> ;</li><li>la <b>fiabilité des informations financières</b>.</li></ul></div>
+    <div class="foot"><p class="memo"><span class="tag">Mémo</span><b>C A P F</b> : Conformité, Application des instructions, Processus et protection des actifs, Fiabilité. « <b>C</b>haque <b>A</b>gent <b>P</b>rotège <b>F</b>idèlement. »</p></div>
+  </article>
+
+  <div class="tw"><table>
+    <caption>Ses cinq composantes</caption>
+    <thead><tr><th>Composante</th><th>Ce que le CAC regarde</th></tr></thead>
+    <tbody>
+      <tr><th>Environnement de contrôle</th><td>Le comportement de la gouvernance et de la direction : éthique, transparence, attribution des pouvoirs, compétence du personnel. C'est la base des quatre autres.</td></tr>
+      <tr><th>Évaluation des risques par l'entité</th><td>Comment l'entité identifie ses risques, mesure leur importance et y répond. Un risque que la direction aurait dû voir et n'a pas vu révèle une faiblesse.</td></tr>
+      <tr><th>Pilotage du contrôle interne</th><td>Les évaluations continues ou ponctuelles de l'efficacité des contrôles, l'audit interne, les actions correctives.</td></tr>
+      <tr><th>Système d'information et communication</th><td>Comment les opérations sont initiées, enregistrées, traitées et traduites dans les comptes ; l'environnement informatique ; la communication interne et externe.</td></tr>
+      <tr><th>Activités de contrôle</th><td>Les contrôles concrets qui traitent les risques : autorisations, rapprochements, contrôles informatiques.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Mémo</span>« <b>E</b>n <b>É</b>quipe, <b>P</b>ilotons <b>S</b>ans <b>A</b>ccident » : Environnement, Évaluation des risques, Pilotage, Système d'information, Activités de contrôle.</p><p class="trap"><span class="tag">Contrôle interne ou audit interne</span>Le <b>contrôle interne</b> est un dispositif, partout dans l'entreprise. L'<b>audit interne</b> est un service qui évalue ce dispositif pour la direction. Le CAC, lui, est un auditeur <b>externe</b> et indépendant.</p></div></div>
+
+  <div class="tw"><table>
+    <caption>Les objectifs de contrôle par cycle</caption>
+    <thead><tr><th>Cycle</th><th>Le CAC s'assure que…</th></tr></thead>
+    <tbody>
+      <tr><th>Tous les cycles</th><td>Les <b>séparations de fonctions</b> sont suffisantes : celui qui autorise n'est ni celui qui enregistre, ni celui qui détient le bien ou l'argent.</td></tr>
+      <tr><th>Immobilisations</th><td>Acquisitions et sorties sont <b>autorisées</b> et bien comptabilisées ; les biens <b>existent</b>, appartiennent à l'entité, sont bien évalués et classés ; les amortissements et dépréciations respectent les principes admis.</td></tr>
+      <tr><th>Stocks</th><td>Tous les mouvements physiques sont saisis ; les stocks sont protégés ; leur coût est calculé avec précision ; les stocks à déprécier sont repérés.</td></tr>
+      <tr><th>Achats et fournisseurs</th><td>Les commandes sont autorisées et suivies ; les réceptions sont conformes ; factures et avoirs sont rapprochés des bons de réception et de commande, puis approuvés avant d'être comptabilisés ; les dettes sont enregistrées même sans facture reçue.</td></tr>
+      <tr><th>Ventes et clients</th><td>Tout ce qui est livré est facturé et comptabilisé ; remises et pertes sur créances sont autorisées ; on ne livre pas un client au-delà de sa limite de crédit ; les créances sont recouvrées vite.</td></tr>
+      <tr><th>Paie</th><td>Les salariés payés ont droit à leur rémunération ; la paie est juste, payée en sécurité, bien comptabilisée, conforme au droit.</td></tr>
+      <tr><th>Trésorerie</th><td>Les recettes sont remises en banque intégralement et vite, suivies et comptabilisées ; les dépenses sont justifiées, autorisées et bien enregistrées.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="ex"><span class="tag">Exemple</span>Cycle ventes : le commercial qui accorde une remise ne doit pas pouvoir la saisir lui-même en comptabilité. Sinon, risque de remises fictives.</p></div></div>
+</section>
+
+<section class="stage t4" id="probants">
+  <h2><span class="n">5</span>Éléments probants et assertions</h2>
+  <article class="card box">
+    <header><h3>Les éléments probants</h3><span class="core">Par cœur</span></header>
+    <p class="q">Sur quoi le CAC fonde-t-il son opinion ?</p>
+    <div class="bbody"><p>Les <b>éléments probants</b> sont les informations que l'auditeur obtient pour fonder ses conclusions : pièces justificatives et documents comptables, corroborés par d'autres sources. Ils doivent être <b>suffisants</b> (quantité) et <b>adéquats</b> (qualité).</p><p>Il les obtient par une combinaison de deux types de travaux :</p><ul class="blist"><li><b>Tests de procédures</b> : ils vérifient la <b>conception</b> et le <b>fonctionnement</b> du contrôle interne. Ils servent à évaluer le risque lié au contrôle. Si la conception est solide, on vérifie qu'elle s'applique dans la durée (<b>tests de permanence</b>).</li><li><b>Contrôles de substance</b> : ils cherchent directement les <b>anomalies significatives</b> dans les comptes, soit par des <b>tests de détail</b> (opérations, soldes), soit par des <b>procédures analytiques de substance</b>. Ils servent à valider les <b>assertions</b>.</li></ul><p>Parfois, les contrôles de substance suffisent seuls (petite entité, contrôle interne peu formalisé).</p></div>
+    <div class="foot"><p class="memo"><span class="tag">Mémo</span>Tests de <b>procédures</b> : « Le contrôle interne marche-t-il ? » Contrôles de <b>substance</b> : « Les chiffres sont-ils justes ? »</p><p class="trap"><span class="tag">Piège</span>Les contrôles de substance ne sont <b>jamais</b> supprimés : même avec un excellent contrôle interne, le CAC en fait sur les éléments significatifs.</p></div>
+  </article>
+
+  <div class="tw"><table>
+    <caption>Les assertions (NEP 500) : ce que le CAC vérifie</caption>
+    <thead><tr><th>Assertion</th><th>En clair</th></tr></thead>
+    <tbody>
+      <tr><th><b>Flux</b> : opérations et événements de l'exercice</th><td></td></tr>
+      <tr><th>Réalité</th><td>Les opérations enregistrées ont bien eu lieu.</td></tr>
+      <tr><th>Exhaustivité</th><td><b>Toutes</b> les opérations sont enregistrées.</td></tr>
+      <tr><th>Mesure</th><td>Les <b>montants</b> sont corrects.</td></tr>
+      <tr><th>Séparation des exercices</th><td>Chaque opération est rattachée à la <b>bonne période</b>.</td></tr>
+      <tr><th>Classification</th><td>Les opérations sont dans les <b>bons comptes</b>.</td></tr>
+      <tr><th><b>Soldes</b> de fin d'exercice</th><td></td></tr>
+      <tr><th>Existence</th><td>Les actifs et passifs existent à la clôture.</td></tr>
+      <tr><th>Droits et obligations</th><td>L'entité <b>contrôle</b> ses actifs ; ses passifs sont de vraies obligations.</td></tr>
+      <tr><th>Exhaustivité</th><td>Tous les actifs et passifs sont enregistrés, et <b>rien qu'eux</b>.</td></tr>
+      <tr><th>Évaluation et imputation</th><td>Les soldes sont bien <b>valorisés</b>, avec les bons ajustements.</td></tr>
+      <tr><th><b>Présentation</b> et informations de l'annexe</th><td></td></tr>
+      <tr><th>Réalité, droits et obligations</th><td>Les événements décrits ont eu lieu et concernent l'entité.</td></tr>
+      <tr><th>Exhaustivité</th><td>Toutes les informations requises sont fournies.</td></tr>
+      <tr><th>Présentation et intelligibilité</th><td>L'information est <b>claire</b> et bien classée.</td></tr>
+      <tr><th>Mesure et évaluation</th><td>Les montants donnés sont justes.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Mémo</span>Flux : « <b>R</b>ange <b>E</b>n <b>M</b>esurant, <b>S</b>ans <b>C</b>onfondre » (Réalité, Exhaustivité, Mesure, Séparation, Classification). Soldes : « <b>E</b>lle <b>D</b>oit <b>E</b>ncore <b>É</b>valuer » (Existence, Droits et obligations, Exhaustivité, Évaluation).</p><p class="trap"><span class="tag">Sur la copie</span>Rattache chaque contrôle à une assertion. Une confirmation client prouve l'<b>existence</b> de la créance, pas qu'elle sera payée (<b>évaluation</b>). Une vente de janvier N+1 en N : <b>séparation des exercices</b>.</p></div></div>
+</section>
+
+<section class="stage t0" id="techniques">
+  <h2><span class="n">6</span>Les techniques de contrôle</h2>
+  <div class="tw"><table>
+    <caption>Les outils de l'auditeur (NEP 500)</caption>
+    <thead><tr><th>Technique</th><th>En pratique</th><th>Limite ou norme</th></tr></thead>
+    <tbody>
+      <tr><th>Inspection des enregistrements ou documents</th><td>Examiner des pièces internes ou externes : factures, contrats, procès-verbaux.</td><td>Une pièce externe prouve plus qu'une pièce interne.</td></tr>
+      <tr><th>Procédures analytiques</th><td>Comparer les chiffres entre eux, avec N−1, le budget, le secteur ; expliquer les variations inattendues.</td><td>NEP 520</td></tr>
+      <tr><th>Réexécution de contrôles</th><td>Refaire soi-même un contrôle de l'entité.</td><td></td></tr>
+      <tr><th>Rapprochements</th><td>Mettre en regard deux sources : relevé bancaire et compte 512, inventaire et comptabilité.</td><td></td></tr>
+      <tr><th>Confirmation directe des tiers</th><td>Obtenir d'un tiers (client, fournisseur, banque, avocat) une réponse <b>adressée directement au CAC</b> : la circularisation.</td><td>NEP 505</td></tr>
+      <tr><th>Observation physique</th><td>Regarder comment une procédure s'exécute, par exemple l'inventaire.</td><td>Ne prouve ni la <b>valeur</b> ni la <b>propriété</b> du bien.</td></tr>
+      <tr><th>Inspection des actifs physiques</th><td>Se faire présenter les biens.</td><td>Prouve l'existence.</td></tr>
+      <tr><th>Demandes d'information, lettre d'affirmation</th><td>Interroger la direction ; en fin de mission, la direction confirme par écrit ses déclarations importantes.</td><td>NEP 580. Ne <b>remplace jamais</b> les éléments probants.</td></tr>
+      <tr><th>Vérification d'un calcul</th><td>Refaire un calcul : amortissements, provisions, paie.</td><td></td></tr>
+      <tr><th>Sondages</th><td>Contrôler un échantillon représentatif, et non tout.</td><td>NEP 530</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Mémo</span>Les trois techniques les plus citées à l'examen : <b>circularisation</b> (existence des créances et dettes), <b>observation physique</b> de l'inventaire (existence des stocks), <b>procédures analytiques</b> (vraisemblance).</p></div></div>
+
+  <div class="tiles two">
+    <div class="tile"><h3>Les procédures analytiques (NEP 520)</h3><p>Apprécier une information financière par ses corrélations avec d'autres données (antérieures, prévisionnelles, d'entités similaires) et par l'analyse des variations inattendues.</p><p>La CNCC en distingue quatre :</p><ul><li>la revue de vraisemblance ;</li><li>la comparaison de données absolues ;</li><li>la comparaison de données relatives (ratios) ;</li><li>l'analyse des tendances.</li></ul><p class="eg"><b>Ex.</b> Les ventes montent de 2 % mais les créances clients de 40 % : le CAC cherche pourquoi.</p></div>
+    <div class="tile"><h3>La lettre d'affirmation (NEP 580)</h3><p>Un document qui <b>récapitule et complète</b>, à la fin des travaux, les déclarations importantes faites au CAC par la direction pendant sa mission.</p><p>Elle confirme, elle ne prouve pas : elle <b>ne peut pas se substituer</b> à l'examen des éléments probants.</p><p class="eg"><b>Ex.</b> La direction affirme qu'aucun litige n'est en cours : le CAC interroge quand même l'avocat de la société.</p></div>
+  </div>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Mémo</span>Procédures analytiques, quatre catégories : « <b>V</b>oir <b>A</b>vant de <b>R</b>éviser les <b>T</b>endances » : Vraisemblance, Absolues, Relatives, Tendances.</p></div></div>
+</section>
+
+<section class="stage t2" id="reciter">
+  <h2><span class="n">7</span>À réciter</h2>
+  <div class="tw"><table>
+    
+    <thead><tr><th>Question</th><th>Réponse</th></tr></thead>
+    <tbody>
+      <tr><th>Les trois étapes</th><td>Orientation et planification ; obtention d'éléments probants ; opinion (rapport).</td></tr>
+      <tr><th>Risque d'audit</th><td>Risque d'exprimer une opinion inappropriée : risque inhérent × risque lié au contrôle × risque de non-détection.</td></tr>
+      <tr><th>Seuil de signification</th><td>Le montant au-delà duquel les décisions ou le jugement fondés sur les comptes peuvent être influencés (NEP 320).</td></tr>
+      <tr><th>Repères CNCC</th><td>5 à 10 % de l'actif net ou du résultat net, plus de 10 % d'une rubrique ; continuité d'exploitation toujours significative.</td></tr>
+      <tr><th>Tests de procédures</th><td>Vérifient la conception et le fonctionnement du contrôle interne.</td></tr>
+      <tr><th>Contrôles de substance</th><td>Cherchent les anomalies significatives : tests de détail et procédures analytiques.</td></tr>
+      <tr><th>Cinq composantes du contrôle interne</th><td>Environnement de contrôle, évaluation des risques, pilotage, système d'information et communication, activités de contrôle.</td></tr>
+      <tr><th>Lettre d'affirmation</th><td>Confirme par écrit les déclarations de la direction ; ne remplace pas les éléments probants (NEP 580).</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<footer>
+  <p>Fiche bâtie sur les documents du prof : « Cadre conceptuel de l'audit financier », « 13 Plan AUDIT &amp; CAC 2027 », les notes de cours, la fiche « Objectifs de contrôle par cycle », l'illustration du seuil de signification (slide 24) et les cas COUTELLIANCE et CACHOU. Textes : NEP 315 (version homologuée le 13 novembre 2024), schéma des NEP de la CNCC (Pack PE).</p>
+</footer>
+
+</div>
+
+<button id="toggle" type="button" aria-pressed="false">Me tester</button>
+<p class="teststate" aria-live="polite">Récite la règle et la sanction, puis touche la zone pour vérifier.</p>
+
+<script>
+(function(){
+  var btn=document.getElementById('toggle');
+  function reveal(el){ el.classList.add('shown'); }
+  btn.addEventListener('click',function(){
+    var on=!document.body.classList.contains('test');
+    document.body.classList.toggle('test',on);
+    btn.setAttribute('aria-pressed',on?'true':'false');
+    btn.textContent=on?'Tout afficher':'Me tester';
+    document.querySelectorAll('.shown').forEach(function(e){e.classList.remove('shown')});
+    document.querySelectorAll('.hideable, tbody tr, .fout, .ng-outs li, .chain-case, .tl-row').forEach(function(e){
+      if(on){e.setAttribute('tabindex','0')}else{e.removeAttribute('tabindex')}
+    });
+  });
+  document.addEventListener('click',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    var t=ev.target.closest('.hideable, tbody tr, .fout, .ng-outs li, .chain-case, .tl-row');
+    if(t)reveal(t);
+  });
+  document.addEventListener('keydown',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    if(ev.key!=='Enter'&&ev.key!==' ')return;
+    var t=ev.target.closest&&ev.target.closest('.hideable, tbody tr, .fout, .ng-outs li, .chain-case, .tl-row');
+    if(t&&t===ev.target){ev.preventDefault();reveal(t)}
+  });
+})();
+</script>

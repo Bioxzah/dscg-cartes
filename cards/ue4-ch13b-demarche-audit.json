@@ -1,0 +1,693 @@
+{
+  "schema": 1,
+  "deck": {
+    "id": "ue4-ch13b",
+    "ue": "UE4",
+    "ueTitre": "Comptabilité et audit",
+    "chapitre": 13,
+    "titre": "Audit : la démarche du CAC",
+    "themes": [
+      {
+        "id": "demarche",
+        "titre": "Le cadre conceptuel",
+        "couleur": "bleu",
+        "ordre": 1
+      },
+      {
+        "id": "risques",
+        "titre": "Planification et risques",
+        "couleur": "rouge",
+        "ordre": 2
+      },
+      {
+        "id": "seuil",
+        "titre": "Le seuil de signification",
+        "couleur": "violet",
+        "ordre": 3
+      },
+      {
+        "id": "controle",
+        "titre": "Le contrôle interne",
+        "couleur": "sarcelle",
+        "ordre": 4
+      },
+      {
+        "id": "probants",
+        "titre": "Éléments probants et assertions",
+        "couleur": "vert",
+        "ordre": 5
+      },
+      {
+        "id": "techniques",
+        "titre": "Les techniques de contrôle",
+        "couleur": "ardoise",
+        "ordre": 6
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ue4-ch13b-001",
+      "theme": "demarche",
+      "type": "regle",
+      "question": "Quelles sont les trois grandes étapes de la démarche d'audit ?",
+      "reponse": "1. **Orientation et planification** (NEP 300)\n2. **Obtention d'éléments probants** (NEP 330)\n3. **Opinion** : le rapport (NEP 700)",
+      "source": "Cadre conceptuel"
+    },
+    {
+      "id": "ue4-ch13b-002",
+      "theme": "demarche",
+      "type": "regle",
+      "question": "Qu'est-ce que le cadre conceptuel de l'audit des comptes ?",
+      "reponse": "Le **processus** que suit l'auditeur pour effectuer sa mission : planifier, réunir des éléments probants, puis exprimer son opinion.",
+      "source": "Cadre conceptuel"
+    },
+    {
+      "id": "ue4-ch13b-003",
+      "theme": "demarche",
+      "type": "regle",
+      "question": "Que peut être l'objet examiné par un audit ?",
+      "reponse": "Des **comptes** (annuels, semestriels, intermédiaires), une **branche d'activité**, une unité de production, une grande **fonction**, un **processus** ou une **procédure**.",
+      "source": "Cadre conceptuel"
+    },
+    {
+      "id": "ue4-ch13b-004",
+      "theme": "demarche",
+      "type": "regle",
+      "question": "Qu'est-ce que le référentiel, en audit ?",
+      "reponse": "L'ensemble des **règles ou critères** dont le respect conditionne les qualités attendues de l'objet examiné. Pour des comptes, ces critères sont les **assertions**.",
+      "source": "Cadre conceptuel"
+    },
+    {
+      "id": "ue4-ch13b-005",
+      "theme": "demarche",
+      "type": "regle",
+      "question": "Qu'est-ce qu'un objectif d'audit ?",
+      "reponse": "La vérification du respect de **chacune des assertions** du référentiel.",
+      "source": "Cadre conceptuel"
+    },
+    {
+      "id": "ue4-ch13b-006",
+      "theme": "demarche",
+      "type": "regle",
+      "question": "Qu'est-ce que l'assurance, en audit ?",
+      "reponse": "Le **niveau de certitude** atteint par l'auditeur sur l'exactitude des conclusions de son rapport.",
+      "source": "Cadre conceptuel"
+    },
+    {
+      "id": "ue4-ch13b-007",
+      "theme": "demarche",
+      "type": "memo",
+      "question": "Assurance raisonnable ou modérée : quelle différence ?",
+      "reponse": "**Raisonnable** : audit, le plus de moyens, opinion positive (« les comptes sont réguliers et sincères »).\n**Modérée** : examen limité, moins de moyens, opinion négative (« nous n'avons pas relevé d'anomalies »).",
+      "source": "Cadre conceptuel"
+    },
+    {
+      "id": "ue4-ch13b-008",
+      "theme": "demarche",
+      "type": "regle",
+      "question": "Citez des missions d'examen limité (assurance modérée).",
+      "reponse": "Examen des **comptes prévisionnels**, des comptes **pro forma**, des documents de **prévention des difficultés**, du **rapport semestriel**, des informations périodiques des OPCVM.",
+      "source": "CNCC"
+    },
+    {
+      "id": "ue4-ch13b-009",
+      "theme": "demarche",
+      "type": "regle",
+      "question": "Pourquoi les NEP s'imposent-elles au CAC ?",
+      "reponse": "Elles sont **homologuées par arrêté du garde des Sceaux** : elles sont donc **opposables**. Elles fixent les diligences à respecter.",
+      "source": "Cadre conceptuel"
+    },
+    {
+      "id": "ue4-ch13b-010",
+      "theme": "demarche",
+      "type": "regle",
+      "question": "Quels sont les trois textes qu'un CAC doit connaître et respecter ?",
+      "reponse": "Le **Code de commerce** (dispositions légales), le **code de déontologie** de la profession (CDP) et les **NEP**.",
+      "source": "Notes de cours"
+    },
+    {
+      "id": "ue4-ch13b-011",
+      "theme": "demarche",
+      "type": "memo",
+      "question": "Que fait le CAC en intérim, et que fait-il au final ?",
+      "reponse": "**Intérim** (avant la clôture) : **tests de procédures**, pour mesurer sa confiance dans le contrôle interne.\n**Final** (après la clôture, sur le projet de comptes) : **contrôles de substance**.",
+      "source": "Notes de cours"
+    },
+    {
+      "id": "ue4-ch13b-012",
+      "theme": "demarche",
+      "type": "qcm",
+      "question": "Quelle NEP traite de la lettre de mission ?",
+      "reponse": "La **NEP 210**. NEP 315 : connaissance de l'entité et risques ; NEP 320 : seuil de signification ; NEP 700 : rapport.",
+      "source": "Schéma CNCC",
+      "choix": [
+        "NEP 210",
+        "NEP 315",
+        "NEP 320",
+        "NEP 700"
+      ],
+      "bonne": 0
+    },
+    {
+      "id": "ue4-ch13b-013",
+      "theme": "demarche",
+      "type": "qcm",
+      "question": "Quelle NEP traite de la confirmation directe des tiers ?",
+      "reponse": "La **NEP 505**. NEP 520 : procédures analytiques ; NEP 580 : déclarations de la direction ; NEP 530 : sélection des éléments à contrôler.",
+      "source": "Schéma CNCC",
+      "choix": [
+        "NEP 520",
+        "NEP 505",
+        "NEP 580",
+        "NEP 530"
+      ],
+      "bonne": 1
+    },
+    {
+      "id": "ue4-ch13b-014",
+      "theme": "demarche",
+      "type": "memo",
+      "question": "Méthode du prof : comment classer le comportement attendu du CAC ?",
+      "reponse": "Inscris la situation **dans le temps**, puis distingue :\n1. ce qu'il ne doit pas faire : **interdit**\n2. ce qu'il peut faire : **faculté**\n3. ce qu'il doit faire : **obligation**",
+      "source": "Notes de cours"
+    },
+    {
+      "id": "ue4-ch13b-015",
+      "theme": "risques",
+      "type": "regle",
+      "question": "Que contient la lettre de mission ?",
+      "reponse": "Identité des parties, présentation de la mission, nature et étendue des interventions, modalités de restitution, calendrier, informations nécessaires, budget d'honoraires.",
+      "source": "NEP 210"
+    },
+    {
+      "id": "ue4-ch13b-016",
+      "theme": "risques",
+      "type": "regle",
+      "question": "Qu'est-ce que le risque d'audit ?",
+      "reponse": "Le risque que l'auditeur exprime une **opinion inappropriée** au vu des circonstances.",
+      "source": "Cadre conceptuel"
+    },
+    {
+      "id": "ue4-ch13b-017",
+      "theme": "risques",
+      "type": "regle",
+      "question": "Sous quelles trois contraintes l'auditeur apprécie-t-il le risque d'audit ?",
+      "reponse": "Un **budget de temps** limité, des **diligences** précises (NEP, CNCC), sa **responsabilité** civile, pénale et professionnelle.",
+      "source": "Cadre conceptuel"
+    },
+    {
+      "id": "ue4-ch13b-018",
+      "theme": "risques",
+      "type": "regle",
+      "question": "Comment se décompose le risque d'audit ?",
+      "reponse": "Le **risque d'anomalies significatives** (propre à l'entité) = risque **inhérent** + risque **lié au contrôle**.\nLe **risque de non-détection** (propre à l'auditeur).",
+      "source": "NEP 315"
+    },
+    {
+      "id": "ue4-ch13b-019",
+      "theme": "risques",
+      "type": "regle",
+      "question": "Qu'est-ce que le risque inhérent ?",
+      "reponse": "La possibilité qu'une anomalie significative se produise dans les comptes, **sans tenir compte du contrôle interne**.",
+      "source": "NEP 315"
+    },
+    {
+      "id": "ue4-ch13b-020",
+      "theme": "risques",
+      "type": "regle",
+      "question": "Qu'est-ce que le risque lié au contrôle ?",
+      "reponse": "Le risque qu'une anomalie significative ne soit **ni prévenue ni détectée** par le contrôle interne de l'entité, donc non corrigée à temps.",
+      "source": "NEP 315"
+    },
+    {
+      "id": "ue4-ch13b-021",
+      "theme": "risques",
+      "type": "regle",
+      "question": "Qu'est-ce que le risque de non-détection ?",
+      "reponse": "Le risque que **l'auditeur** ne détecte pas une anomalie significative. Il est propre à la mission d'audit.",
+      "source": "Cadre conceptuel"
+    },
+    {
+      "id": "ue4-ch13b-022",
+      "theme": "risques",
+      "type": "qcm",
+      "question": "Lequel de ces risques dépend de l'auditeur, et non de l'entité ?",
+      "reponse": "Le **risque de non-détection**. Les risques inhérent et lié au contrôle forment le risque d'anomalies significatives, propre à l'entité, qui existe même sans audit.",
+      "source": "NEP 315",
+      "choix": [
+        "Le risque inhérent",
+        "Le risque lié au contrôle",
+        "Le risque de non-détection",
+        "Le risque d'anomalies significatives"
+      ],
+      "bonne": 2
+    },
+    {
+      "id": "ue4-ch13b-023",
+      "theme": "risques",
+      "type": "regle",
+      "question": "Citez les facteurs de risque inhérent de la NEP 315.",
+      "reponse": "Complexité de l'information à produire ; **choix de la direction** (subjectivité, jugement, biais) ; **changements** (réorganisation, réglementation) ; système d'information ; **forte volumétrie**.",
+      "source": "NEP 315"
+    },
+    {
+      "id": "ue4-ch13b-024",
+      "theme": "risques",
+      "type": "regle",
+      "question": "Sur quoi porte la prise de connaissance de l'entité ?",
+      "reponse": "Le **secteur** et l'environnement, le **capital** et la gouvernance, les **objectifs** et stratégies, les **méthodes comptables**, les **indicateurs de performance** suivis par la direction.",
+      "source": "NEP 315"
+    },
+    {
+      "id": "ue4-ch13b-025",
+      "theme": "risques",
+      "type": "regle",
+      "question": "Quelles techniques le CAC utilise-t-il pour prendre connaissance de l'entité et évaluer les risques ?",
+      "reponse": "Des **demandes d'informations** (direction, audit interne), des **procédures analytiques**, des **observations physiques** et des **inspections**.",
+      "source": "NEP 315"
+    },
+    {
+      "id": "ue4-ch13b-026",
+      "theme": "risques",
+      "type": "regle",
+      "question": "Quand le CAC évalue-t-il le risque lié au contrôle ?",
+      "reponse": "Quand il prévoit de **s'appuyer sur les contrôles**, ou quand les contrôles de substance **seuls ne suffisent pas**. Sinon, le risque d'anomalies significatives se réduit au risque inhérent.",
+      "source": "NEP 315"
+    },
+    {
+      "id": "ue4-ch13b-027",
+      "theme": "risques",
+      "type": "regle",
+      "question": "Que doit faire le CAC face à un risque inhérent élevé ?",
+      "reponse": "Une **démarche d'audit particulière**. Exemples : opérations non courantes, éléments sujets à interprétation comme les **estimations comptables**.",
+      "source": "NEP 315"
+    },
+    {
+      "id": "ue4-ch13b-028",
+      "theme": "risques",
+      "type": "memo",
+      "question": "L'évaluation des risques se fait-elle une fois pour toutes en début de mission ?",
+      "reponse": "**Non.** Elle est **itérative** : le CAC peut la revoir tout au long de l'audit, selon les éléments qu'il collecte.",
+      "source": "NEP 315"
+    },
+    {
+      "id": "ue4-ch13b-029",
+      "theme": "risques",
+      "type": "cas",
+      "question": "Le CAC de la société COUTELLIANCE (coutellerie haut de gamme) note que le siège est à Paris et que les cinq usines sont en province.\n\n**Quel risque en tirer, et quels domaines auditer ?**",
+      "reponse": "**Problème** : Identifier un risque inhérent à partir du contexte.\n**Règle** : Le CAC identifie les risques liés à l'activité et à la structure pour bâtir son plan de mission.\n**Application** : Sites éloignés : informations qui remontent mal ou tard, contrôle à distance, inventaires sur plusieurs sites.\n**Conclusion** : Risque **structurel** : auditer le contrôle interne des sites, la **séparation des exercices** et les **stocks**.",
+      "source": "Cas COUTELLIANCE"
+    },
+    {
+      "id": "ue4-ch13b-030",
+      "theme": "risques",
+      "type": "cas",
+      "question": "COUTELLIANCE emploie 150 salariés répartis dans 5 usines, et fabrique des couteaux de très grande valeur.\n\n**Quels domaines le CAC doit-il prévoir dans son plan de mission ?**",
+      "reponse": "**Problème** : Passer du contexte aux domaines à auditer.\n**Règle** : Chaque élément de contexte révèle un risque, qui désigne un domaine à auditer.\n**Application** : Effectif nombreux et dispersé : paie lourde, pointages sur plusieurs sites. Produits chers : stocks exposés au vol et à des erreurs d'évaluation.\n**Conclusion** : Prévoir la **paie** et le **personnel**, ainsi que les **stocks** (existence, coût de production, dépréciation).",
+      "source": "Cas COUTELLIANCE"
+    },
+    {
+      "id": "ue4-ch13b-031",
+      "theme": "seuil",
+      "type": "regle",
+      "question": "Définissez le seuil de signification.",
+      "reponse": "Le **montant au-delà duquel** les décisions économiques ou le jugement fondés sur les comptes sont susceptibles d'être influencés.",
+      "source": "NEP 320"
+    },
+    {
+      "id": "ue4-ch13b-032",
+      "theme": "seuil",
+      "type": "regle",
+      "question": "Quels sont les repères de la CNCC pour juger qu'un élément est significatif ?",
+      "reponse": "Incidence de **5 à 10 %** (ou plus) sur l'**actif net** ou sur le **résultat net après impôt**, ou de **plus de 10 %** sur une **rubrique** du bilan.",
+      "source": "CNCC"
+    },
+    {
+      "id": "ue4-ch13b-033",
+      "theme": "seuil",
+      "type": "regle",
+      "question": "Quel élément est toujours considéré comme significatif ?",
+      "reponse": "Une remise en cause de la **continuité d'exploitation**, en toutes circonstances.",
+      "source": "CNCC"
+    },
+    {
+      "id": "ue4-ch13b-034",
+      "theme": "seuil",
+      "type": "memo",
+      "question": "Pourquoi calcule-t-on l'incidence d'une anomalie sur le résultat après impôt ?",
+      "reponse": "Une charge omise réduit aussi l'**impôt sur les sociétés** : le résultat net ne baisse que du montant **net d'IS**. Sur une rubrique du bilan, on garde le montant brut.",
+      "source": "Slide 24"
+    },
+    {
+      "id": "ue4-ch13b-035",
+      "theme": "seuil",
+      "type": "regle",
+      "question": "Des anomalies non significatives une à une peuvent-elles devenir significatives ?",
+      "reponse": "**Oui.** Une anomalie est significative **seule ou cumulée** avec d'autres. Le CAC additionne les anomalies relevées avant de conclure.",
+      "source": "NEP 315"
+    },
+    {
+      "id": "ue4-ch13b-036",
+      "theme": "seuil",
+      "type": "calcul",
+      "question": "Résultat net 800 K€, taux de 5 %. Seuil de signification sur le résultat ?",
+      "reponse": "800 × 5 % = **40 K€**",
+      "source": "Slide 24"
+    },
+    {
+      "id": "ue4-ch13b-037",
+      "theme": "seuil",
+      "type": "calcul",
+      "question": "Une charge de 52 K€ a été omise. IS à 25 %. Incidence sur le résultat net ?",
+      "reponse": "Économie d'IS : 52 × 25 % = 13\nIncidence : 52 − 13 = **39 K€** de résultat en trop",
+      "source": "Slide 24"
+    },
+    {
+      "id": "ue4-ch13b-038",
+      "theme": "seuil",
+      "type": "calcul",
+      "question": "Une provision de 52 K€ a été omise ; la rubrique Provisions vaut 200 K€ au bilan. Seuil de 10 % : l'anomalie est-elle significative sur la rubrique ?",
+      "reponse": "Seuil : 200 × 10 % = **20 K€**\n52 > 20 : **significative** sur la rubrique.",
+      "source": "Slide 24"
+    },
+    {
+      "id": "ue4-ch13b-039",
+      "theme": "seuil",
+      "type": "cas",
+      "question": "Le CAC relève une provision omise de 52 K€. Son incidence sur le résultat net (39 K€ après IS) reste sous le seuil de 40 K€, mais elle représente 26 % de la rubrique Provisions (200 K€). La direction refuse de corriger.\n\n**Quelle opinion le CAC doit-il exprimer ?**",
+      "reponse": "**Problème** : Une anomalie qui ne franchit qu'un seul seuil est-elle significative ?\n**Règle** : Il suffit qu'un seuil soit franchi (résultat, actif net ou rubrique) ; une anomalie significative non corrigée conduit à une réserve pour désaccord.\n**Application** : 39 < 40 sur le résultat, mais 52 > 20 sur la rubrique Provisions.\n**Conclusion** : Anomalie **significative** : certification **avec réserve pour désaccord**.",
+      "source": "Slide 24"
+    },
+    {
+      "id": "ue4-ch13b-040",
+      "theme": "seuil",
+      "type": "calcul",
+      "question": "CACHOU : résultat net 312 500 €. Seuils de signification à 5 % et à 10 % ?",
+      "reponse": "5 % : 312 500 × 5 % = **15 625 €**\n10 % : **31 250 €**",
+      "source": "Cas CACHOU"
+    },
+    {
+      "id": "ue4-ch13b-041",
+      "theme": "seuil",
+      "type": "calcul",
+      "question": "CACHOU : 20 % d'une créance de 450 000 € TTC correspond à des marchandises livrées en 2025 et retournées en mars 2026. TVA 20 %, IS 25 %. Incidence sur le résultat net 2025 ?",
+      "reponse": "90 000 TTC ÷ 1,2 = **75 000 HT**\nAprès IS : 75 000 × 75 % = **56 250 €** de résultat en trop",
+      "source": "Cas CACHOU"
+    },
+    {
+      "id": "ue4-ch13b-042",
+      "theme": "seuil",
+      "type": "cas",
+      "question": "CACHOU (résultat net 312 500 €) n'a pas comptabilisé en 2025 l'avoir pour des marchandises retournées en mars 2026 (56 250 € de résultat en trop après IS), ni la reprise possible d'une dépréciation (14 063 € de résultat en moins après IS). Les dirigeants veulent tout passer en 2026.\n\n**L'anomalie est-elle significative, et quelle est la conséquence ?**",
+      "reponse": "**Problème** : Faut-il retenir les anomalies une à une ou cumulées ?\n**Règle** : Une anomalie est significative seule ou cumulée ; repères de 5 à 10 % du résultat net.\n**Application** : Cumul : 56 250 − 14 063 = 42 188 €, soit 13,5 % du résultat, au-delà de 31 250 € (10 %). Passer l'écriture en 2026 laisse 2025 faux.\n**Conclusion** : Anomalie **significative** : sans correction, certification **avec réserve pour désaccord**.",
+      "source": "Cas CACHOU"
+    },
+    {
+      "id": "ue4-ch13b-043",
+      "theme": "controle",
+      "type": "regle",
+      "question": "Définissez le contrôle interne selon la NEP 315.",
+      "reponse": "Un ensemble de **moyens, comportements, procédures et actions**, conçu, mis en œuvre et suivi par l'entité, adapté à ses caractéristiques, qui contribue à la maîtrise de ses activités.",
+      "source": "NEP 315"
+    },
+    {
+      "id": "ue4-ch13b-044",
+      "theme": "controle",
+      "type": "regle",
+      "question": "Qu'est-ce que le contrôle interne vise à assurer ?",
+      "reponse": "La **conformité** aux lois et règlements, l'**application des instructions** de la direction, le bon fonctionnement des **processus** (dont la sauvegarde des actifs), la **fiabilité des informations financières**.",
+      "source": "NEP 315"
+    },
+    {
+      "id": "ue4-ch13b-045",
+      "theme": "controle",
+      "type": "regle",
+      "question": "Quelles sont les cinq composantes du contrôle interne ?",
+      "reponse": "**Environnement de contrôle**, **évaluation des risques** par l'entité, **pilotage** du contrôle interne, **système d'information** et communication, **activités de contrôle**.",
+      "source": "NEP 315"
+    },
+    {
+      "id": "ue4-ch13b-046",
+      "theme": "controle",
+      "type": "regle",
+      "question": "Qu'est-ce que l'environnement de contrôle ?",
+      "reponse": "Le comportement de la gouvernance et de la direction : sensibilité à l'**éthique**, à la transparence et à la fiabilité de l'information, attribution des pouvoirs, compétence du personnel. Il sert de base aux autres composantes.",
+      "source": "NEP 315"
+    },
+    {
+      "id": "ue4-ch13b-047",
+      "theme": "controle",
+      "type": "regle",
+      "question": "Qu'est-ce que le pilotage du contrôle interne ?",
+      "reponse": "Les **évaluations** continues ou ponctuelles que fait l'entité pour s'assurer que ses contrôles sont efficaces, y compris l'**audit interne**, et les **actions correctives**.",
+      "source": "NEP 315"
+    },
+    {
+      "id": "ue4-ch13b-048",
+      "theme": "controle",
+      "type": "memo",
+      "question": "Contrôle interne et audit interne : quelle différence ?",
+      "reponse": "Le **contrôle interne** est un dispositif présent dans toute l'entité.\nL'**audit interne** est un service qui **évalue** ce dispositif pour la direction.",
+      "source": "Plan du prof"
+    },
+    {
+      "id": "ue4-ch13b-049",
+      "theme": "controle",
+      "type": "regle",
+      "question": "Quel objectif de contrôle interne est commun à tous les cycles ?",
+      "reponse": "Des **séparations de fonctions** suffisantes : celui qui autorise n'enregistre pas et ne détient pas le bien ou l'argent.",
+      "source": "Objectifs par cycle"
+    },
+    {
+      "id": "ue4-ch13b-050",
+      "theme": "controle",
+      "type": "regle",
+      "question": "Cycle ventes-clients : quels sont les objectifs de contrôle ?",
+      "reponse": "Tout ce qui est livré est **facturé et comptabilisé** ; remises et pertes sur créances **autorisées** ; pas de livraison au-delà de la **limite de crédit** ; créances **recouvrées** vite ; comptabilisation fiable.",
+      "source": "Objectifs par cycle"
+    },
+    {
+      "id": "ue4-ch13b-051",
+      "theme": "controle",
+      "type": "regle",
+      "question": "Cycle achats-fournisseurs : quels sont les objectifs de contrôle ?",
+      "reponse": "Commandes **autorisées** et suivies ; réceptions **conformes** ; factures **rapprochées** des bons de réception et de commande, puis **approuvées** ; dettes enregistrées même sans facture reçue.",
+      "source": "Objectifs par cycle"
+    },
+    {
+      "id": "ue4-ch13b-052",
+      "theme": "controle",
+      "type": "regle",
+      "question": "Cycle immobilisations : quels sont les objectifs de contrôle ?",
+      "reponse": "Entrées et sorties **autorisées** et bien comptabilisées ; biens qui **existent**, appartiennent à l'entité, bien évalués et classés ; amortissements et dépréciations conformes aux principes admis.",
+      "source": "Objectifs par cycle"
+    },
+    {
+      "id": "ue4-ch13b-053",
+      "theme": "controle",
+      "type": "regle",
+      "question": "Cycle stocks : quels sont les objectifs de contrôle ?",
+      "reponse": "Saisie **exhaustive** des mouvements physiques ; stocks **protégés** ; **coûts** calculés avec précision ; stocks à **déprécier** repérés.",
+      "source": "Objectifs par cycle"
+    },
+    {
+      "id": "ue4-ch13b-054",
+      "theme": "controle",
+      "type": "regle",
+      "question": "Cycle paie : quels sont les objectifs de contrôle ?",
+      "reponse": "Les personnes payées **ont droit** à leur rémunération ; paie **correcte**, payée en **sécurité**, bien **comptabilisée**, conforme aux dispositions légales.",
+      "source": "Objectifs par cycle"
+    },
+    {
+      "id": "ue4-ch13b-055",
+      "theme": "controle",
+      "type": "cas",
+      "question": "Chez un client du cabinet, la même comptable saisit les factures fournisseurs, prépare les virements et les signe seule avec la carte bancaire de la société.\n\n**Quelle faiblesse le CAC doit-il relever ?**",
+      "reponse": "**Problème** : Le contrôle interne du cycle achats-trésorerie est-il fiable ?\n**Règle** : Objectif de tous les cycles : des séparations de fonctions suffisantes ; les décaissements doivent être justifiés et autorisés.\n**Application** : Une seule personne enregistre, paie et autorise : elle peut créer un fournisseur fictif et se payer sans que personne ne le voie.\n**Conclusion** : **Faiblesse** de séparation des fonctions : risque lié au contrôle élevé, le CAC renforce ses **contrôles de substance** sur les achats et la trésorerie.",
+      "source": "Objectifs par cycle"
+    },
+    {
+      "id": "ue4-ch13b-056",
+      "theme": "probants",
+      "type": "regle",
+      "question": "Que sont les éléments probants ?",
+      "reponse": "Les **informations** que l'auditeur obtient pour aboutir aux conclusions qui fondent son opinion : pièces justificatives et documents comptables, corroborés par d'autres sources.",
+      "source": "Cadre conceptuel"
+    },
+    {
+      "id": "ue4-ch13b-057",
+      "theme": "probants",
+      "type": "regle",
+      "question": "Quelles qualités doivent avoir les éléments probants ?",
+      "reponse": "Ils doivent être **suffisants** (en quantité) et **adéquats** (en qualité) pour parvenir à des conclusions raisonnables.",
+      "source": "Cadre conceptuel"
+    },
+    {
+      "id": "ue4-ch13b-058",
+      "theme": "probants",
+      "type": "regle",
+      "question": "Qu'est-ce qu'un test de procédures ?",
+      "reponse": "Un test qui donne des éléments probants sur l'efficacité de la **conception** et du **fonctionnement** du système comptable et du **contrôle interne**.",
+      "source": "Cadre conceptuel"
+    },
+    {
+      "id": "ue4-ch13b-059",
+      "theme": "probants",
+      "type": "regle",
+      "question": "Qu'est-ce qu'un contrôle de substance, et quelles en sont les deux formes ?",
+      "reponse": "Une procédure qui cherche à **détecter les anomalies significatives** dans les comptes. Deux formes : les **tests de détail** (opérations et soldes) et les **procédures analytiques**.",
+      "source": "NEP 315"
+    },
+    {
+      "id": "ue4-ch13b-060",
+      "theme": "probants",
+      "type": "memo",
+      "question": "Tests de procédures ou contrôles de substance : à quoi sert chacun ?",
+      "reponse": "**Procédures** : étayer l'évaluation du **risque lié au contrôle** (« le contrôle interne marche-t-il ? »).\n**Substance** : étayer les **assertions** (« les chiffres sont-ils justes ? »).",
+      "source": "Cadre conceptuel"
+    },
+    {
+      "id": "ue4-ch13b-061",
+      "theme": "probants",
+      "type": "regle",
+      "question": "Qu'est-ce qu'une assertion ?",
+      "reponse": "Un **critère** dont la réalisation conditionne la **régularité**, la **sincérité** et l'**image fidèle** des comptes.",
+      "source": "NEP 315"
+    },
+    {
+      "id": "ue4-ch13b-062",
+      "theme": "probants",
+      "type": "regle",
+      "question": "Quelles sont les assertions sur les flux (opérations de l'exercice) ?",
+      "reponse": "**Réalité**, **exhaustivité**, **mesure**, **séparation des exercices**, **classification**.",
+      "source": "NEP 500"
+    },
+    {
+      "id": "ue4-ch13b-063",
+      "theme": "probants",
+      "type": "regle",
+      "question": "Quelles sont les assertions sur les soldes de fin d'exercice ?",
+      "reponse": "**Existence**, **droits et obligations**, **exhaustivité**, **évaluation et imputation**.",
+      "source": "NEP 500"
+    },
+    {
+      "id": "ue4-ch13b-064",
+      "theme": "probants",
+      "type": "regle",
+      "question": "Quelles sont les assertions sur la présentation et l'annexe ?",
+      "reponse": "**Réalité, droits et obligations** ; **exhaustivité** ; **présentation et intelligibilité** ; **mesure et évaluation**.",
+      "source": "NEP 500"
+    },
+    {
+      "id": "ue4-ch13b-065",
+      "theme": "probants",
+      "type": "qcm",
+      "question": "Une facture de vente datée du 4 janvier N+1 est comptabilisée en N. Quelle assertion est en cause ?",
+      "reponse": "La **séparation des exercices** : l'opération n'est pas rattachée à la bonne période.",
+      "source": "NEP 500",
+      "choix": [
+        "Réalité",
+        "Séparation des exercices",
+        "Classification",
+        "Existence"
+      ],
+      "bonne": 1
+    },
+    {
+      "id": "ue4-ch13b-066",
+      "theme": "probants",
+      "type": "qcm",
+      "question": "Le CAC vérifie que les machines inscrites au bilan appartiennent bien à l'entité et non à un loueur. Quelle assertion ?",
+      "reponse": "**Droits et obligations** : l'entité contrôle bien ces actifs.",
+      "source": "NEP 500",
+      "choix": [
+        "Existence",
+        "Évaluation",
+        "Droits et obligations",
+        "Exhaustivité"
+      ],
+      "bonne": 2
+    },
+    {
+      "id": "ue4-ch13b-067",
+      "theme": "probants",
+      "type": "cas",
+      "question": "Lors de l'inventaire, le CAC constate que des produits finis sont présents en magasin. La direction en déduit que leur valeur au bilan est justifiée.\n\n**Le CAC peut-il conclure sur la valeur du stock ?**",
+      "reponse": "**Problème** : L'observation physique prouve-t-elle la valeur d'un bien ?\n**Règle** : L'observation physique prouve l'existence, mais ni la valeur ni la propriété d'un bien.\n**Application** : La présence des produits établit l'**existence** ; il reste à vérifier le coût et la dépréciation (**évaluation**) et la propriété (**droits et obligations**).\n**Conclusion** : **Non** : il doit compléter par d'autres contrôles (calcul du coût, ventes postérieures, documents de propriété).",
+      "source": "Cadre conceptuel"
+    },
+    {
+      "id": "ue4-ch13b-068",
+      "theme": "techniques",
+      "type": "regle",
+      "question": "Citez les techniques de contrôle de la NEP 500 vues en cours.",
+      "reponse": "Inspection des documents, procédures analytiques, réexécution, rapprochements, **confirmation directe des tiers**, **observation physique**, inspection des actifs, demandes d'information (**lettre d'affirmation**), vérification de calculs, sondages.",
+      "source": "NEP 500"
+    },
+    {
+      "id": "ue4-ch13b-069",
+      "theme": "techniques",
+      "type": "regle",
+      "question": "Qu'est-ce qu'une procédure analytique ?",
+      "reponse": "Apprécier une information financière par ses **corrélations** avec d'autres données (antérieures, prévisionnelles, d'entités similaires) et par l'analyse des **variations inattendues**.",
+      "source": "NEP 520"
+    },
+    {
+      "id": "ue4-ch13b-070",
+      "theme": "techniques",
+      "type": "regle",
+      "question": "Quelles sont les quatre catégories de procédures analytiques selon la CNCC ?",
+      "reponse": "La **revue de vraisemblance**, la comparaison de **données absolues**, la comparaison de **données relatives**, l'**analyse des tendances**.",
+      "source": "NEP 520"
+    },
+    {
+      "id": "ue4-ch13b-071",
+      "theme": "techniques",
+      "type": "regle",
+      "question": "Qu'est-ce que la confirmation directe des tiers (circularisation) ?",
+      "reponse": "Obtenir d'un **tiers** (client, fournisseur, banque, avocat) une déclaration **adressée directement au CAC** sur une ou plusieurs informations.",
+      "source": "NEP 505"
+    },
+    {
+      "id": "ue4-ch13b-072",
+      "theme": "techniques",
+      "type": "regle",
+      "question": "Que ne permet pas de prouver l'observation physique ?",
+      "reponse": "Ni la **valeur** d'un bien, ni sa **propriété**. Elle en prouve l'existence.",
+      "source": "Cadre conceptuel"
+    },
+    {
+      "id": "ue4-ch13b-073",
+      "theme": "techniques",
+      "type": "regle",
+      "question": "Qu'est-ce que la lettre d'affirmation ?",
+      "reponse": "Un document qui **récapitule et complète**, à la fin des travaux, les déclarations importantes faites au CAC par la direction pendant sa mission.",
+      "source": "NEP 580"
+    },
+    {
+      "id": "ue4-ch13b-074",
+      "theme": "techniques",
+      "type": "cas",
+      "question": "La directrice financière remet au CAC une lettre d'affirmation indiquant que tous les litiges ont été provisionnés. Pressé par le temps, le CAC envisage de ne pas écrire à l'avocat de la société.\n\n**Le CAC peut-il s'en contenter ?**",
+      "reponse": "**Problème** : La lettre d'affirmation suffit-elle comme élément probant ?\n**Règle** : La lettre d'affirmation ne peut pas se substituer à l'examen des éléments probants.\n**Application** : Les litiges touchent l'exhaustivité et l'évaluation des provisions : il faut une source externe, l'avocat.\n**Conclusion** : **Non** : il doit **circulariser l'avocat** (confirmation directe) ; la lettre ne fait que confirmer.",
+      "source": "NEP 580"
+    },
+    {
+      "id": "ue4-ch13b-075",
+      "theme": "techniques",
+      "type": "cas",
+      "question": "Le chiffre d'affaires de la société progresse de 2 % alors que les créances clients augmentent de 40 % à la clôture.\n\n**Quelle technique le CAC vient-il d'appliquer, et que doit-il faire ensuite ?**",
+      "reponse": "**Problème** : Que révèle une variation inattendue ?\n**Règle** : Une procédure analytique repère les variations ou tendances inattendues, qui orientent les contrôles.\n**Application** : L'écart suggère des créances fictives, des retards d'encaissement ou des clients douteux non dépréciés.\n**Conclusion** : **Procédure analytique** : il doit chercher l'explication, **circulariser** les clients et vérifier les encaissements après la clôture.",
+      "source": "NEP 520"
+    },
+    {
+      "id": "ue4-ch13b-076",
+      "theme": "techniques",
+      "type": "memo",
+      "question": "Quelle technique pour prouver l'existence des créances clients, et laquelle pour les stocks ?",
+      "reponse": "Créances : **circularisation** des clients (NEP 505).\nStocks : **observation physique** de l'inventaire.",
+      "source": "NEP 500"
+    }
+  ]
+}

@@ -44,7 +44,7 @@ export const PROGRAMMES: Programme[] = [
       { code: '2.2', titre: 'Processus de consolidation : périmètre, méthodes, retraitements, éliminations', heures: 60, decks: [] },
       { code: '2.3', titre: 'Documents de synthèse des groupes', heures: 10, decks: [] },
       { code: '3.1', titre: 'Cadre légal et institutionnel de la profession', heures: 20, decks: [{ deck: 'ue4-ch13', part: 0.6 }] },
-      { code: '3.2', titre: 'Mission de certification des états financiers', heures: 30, decks: [{ deck: 'ue4-ch13', part: 0.2 }] },
+      { code: '3.2', titre: 'Mission de certification des états financiers', heures: 30, decks: [{ deck: 'ue4-ch13', part: 0.2 }, { deck: 'ue4-ch13b', part: 0.6 }] },
       { code: '3.3', titre: 'Cadre conceptuel du reporting de durabilité', heures: 15, decks: [{ deck: 'ue4-ch13', part: 0.2 }] },
       { code: '3.4', titre: "Démarche générale d'audit de durabilité", heures: 10, decks: [] },
     ],
