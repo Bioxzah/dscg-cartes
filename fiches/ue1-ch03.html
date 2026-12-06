@@ -392,7 +392,7 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
     <div class="foot">
       <p class="ex"><span class="tag">Exemple</span>Un ancien client demande le 2 mars la copie de ses données. Sans réponse ni prolongation annoncée au 2 avril, l'entreprise est en faute.</p>
       <p class="memo"><span class="tag">Mémo</span><b>I A R P E L O</b> : <b>I</b>nformation, <b>A</b>ccès, <b>R</b>ectification, <b>P</b>ortabilité, <b>E</b>ffacement, <b>L</b>imitation, <b>O</b>pposition. « <b>I a R</b>ien, <b>PELO</b> ! » : l'entreprise prétend n'avoir rien sur toi, tes sept droits t'ouvrent ses fichiers. Pour la réponse : « <b>Un mois, deux de rab, zéro euro, et toujours un pourquoi</b> » (1 mois, + 2 si complexe, gratuit, refus motivé).</p>
-      <p class="trap"><span class="tag">Piège</span>Une demande manifestement infondée ou excessive (répétitive) peut être refusée, ou donner lieu à des frais raisonnables. C'est au responsable de le prouver.</p>
+      <p class="trap"><span class="tag">Piège</span>Une demande manifestement infondée ou excessive (répétitive) peut être refusée, ou donner lieu à des frais raisonnables. C'est au responsable de le prouver. Refusée, mais <b>jamais ignorée</b> : il répond dans le mois, motive son refus et rappelle la possibilité de saisir la CNIL ou le juge.</p>
     </div>
   </article>
 
@@ -433,12 +433,13 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
       <p class="ex"><span class="tag">Exemple</span>Un rançongiciel chiffre le fichier de 8 000 patients d'une clinique le lundi. Notification à la CNIL au plus tard le jeudi, et information des patients : données de santé, risque élevé.</p>
       <p class="memo"><span class="tag">Mémo</span><b>D N I</b> : <b>D</b>ocumenter toujours, <b>N</b>otifier la CNIL en 72 h si risque, <b>I</b>nformer les personnes si risque élevé. « <b>D</b>éclare-<b>N</b>ous l'<b>I</b>ncident », dit la CNIL.</p>
       <p class="trap"><span class="tag">Piège</span>Pas besoin d'informer les personnes si les données étaient chiffrées, si le risque a été neutralisé, ou si l'information individuelle exige des efforts disproportionnés (une communication publique suffit alors).</p>
+      <p class="trap"><span class="tag">Piège</span>La perte de données bien chiffrées (clé non compromise, copie disponible) ne présente en principe pas de risque : pas de notification à la CNIL, mais on <b>documente toujours</b>. Sans sauvegarde, les données sont perdues pour de bon : un risque peut alors exister, et la notification (voire l'information des personnes) peut redevenir nécessaire.</p>
     </div>
   </article>
   <figure class="flow">
     <figcaption>Fuite de données : que doit faire l'entreprise ?</figcaption>
     <div class="frow">
-      <div class="fstep"><p class="fn">Question 1</p><p class="fq">La violation présente-t-elle un <b>risque</b> pour les personnes ?</p></div>
+      <div class="fstep"><p class="fn">Question 1</p><p class="fq">La violation présente-t-elle un <b>risque</b> pour les personnes ?</p><p class="fsrc">Risque improbable : données perdues mais bien chiffrées, clé non compromise, sauvegarde disponible</p></div>
       <div class="fouts"><div class="fout exe"><span class="fchip">Si non</span><p>Risque improbable : <b>documenter</b> en interne seulement.</p></div></div>
     </div>
     <div class="fnext"><div><span class="fchip">Si oui</span></div></div>
@@ -493,7 +494,7 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
     </div>
     <div class="foot">
       <p class="memo"><span class="tag">Mémo</span>Les missions de la CNIL : « <b>Les IaCs Anticipent</b> », comme des <i>Infrastructures as Code</i> qui prévoient tout. <b>I</b>nformer, <b>a</b>ccompagner, <b>C</b>ontrôler, <b>s</b>anctionner, <b>A</b>nticiper les innovations.</p>
-      <p class="trap"><span class="tag">Piège</span>Distingue le <b>manquement</b> (la règle violée), la <b>mesure correctrice</b> (mise en demeure : corriger dans un délai) et la <b>sanction</b> (amende, prononcée par la formation restreinte).</p>
+      <p class="trap"><span class="tag">Piège</span>Distingue le <b>manquement</b> (la règle violée), la <b>mesure correctrice</b> (mise en demeure : corriger dans un délai) et la <b>sanction</b> (amende, prononcée par la formation restreinte). La mise en demeure n'est pas une sanction, mais l'ignorer expose l'entreprise à la saisine de la formation restreinte par le président, qui peut alors la sanctionner.</p>
     </div>
   </article>
 
@@ -611,7 +612,7 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
 
 <footer>
   <p>En cas d'écart avec le support de cours, cette fiche prime sur la base légale, le consentement, les principes, le DPO, la notification des violations et les missions de la CNIL. Les numéros d'articles sont volontairement absents. Pour vérifier une règle, consulte <a href="https://www.legifrance.gouv.fr/">Légifrance</a> ou le <a href="https://www.cnil.fr/fr/reglement-europeen-protection-donnees">texte du RGPD sur le site de la CNIL</a>.</p>
-  <p>Sources : <a href="https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A32016R0679">RGPD (EUR-Lex)</a> · <a href="https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049578536">Loi du 6 janv. 1978, art. 20</a> · <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037823135">Loi du 6 janv. 1978, art. 45</a> · <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037825500">C. pén., art. 226-17-1</a> · <a href="https://www.cnil.fr/fr/cnil-direct/question/sanctions-quelles-sanctions-peuvent-etre-prononcees-par-la-cnil">CNIL, sanctions</a> · <a href="https://www.cnil.fr/fr/reforme-des-procedures-correctrices-de-la-cnil-vers-une-action-repressive-simplifiee">CNIL, procédure simplifiée</a> · <a href="https://www.legifrance.gouv.fr/juri/id/JURITEXT000042619590">Cass. soc., 25 nov. 2020</a> · <a href="https://curia.europa.eu/jcms/jcms/p1_3952018/da">CJUE, Österreichische Post</a> · <a href="https://curia.europa.eu/jcms/upload/docs/application/pdf/2022-08/cp220133fr.pdf">CJUE, OT, 1er août 2022 (communiqué)</a> · <a href="https://www.cnil.fr/fr/exemples-de-formulaire-de-collecte-de-donnees-caractere-personnel">CNIL, formulaires de collecte</a> · <a href="https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049578558">Loi du 6 janv. 1978, art. 22-1</a></p>
+  <p>Sources : <a href="https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A32016R0679">RGPD (EUR-Lex)</a> · <a href="https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049578536">Loi du 6 janv. 1978, art. 20</a> · <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037823135">Loi du 6 janv. 1978, art. 45</a> · <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037825500">C. pén., art. 226-17-1</a> · <a href="https://www.cnil.fr/fr/cnil-direct/question/sanctions-quelles-sanctions-peuvent-etre-prononcees-par-la-cnil">CNIL, sanctions</a> · <a href="https://www.cnil.fr/fr/reforme-des-procedures-correctrices-de-la-cnil-vers-une-action-repressive-simplifiee">CNIL, procédure simplifiée</a> · <a href="https://www.legifrance.gouv.fr/juri/id/JURITEXT000042619590">Cass. soc., 25 nov. 2020</a> · <a href="https://curia.europa.eu/jcms/jcms/p1_3952018/da">CJUE, Österreichische Post</a> · <a href="https://curia.europa.eu/jcms/upload/docs/application/pdf/2022-08/cp220133fr.pdf">CJUE, OT, 1er août 2022 (communiqué)</a> · <a href="https://www.cnil.fr/fr/exemples-de-formulaire-de-collecte-de-donnees-caractere-personnel">CNIL, formulaires de collecte</a> · <a href="https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049578558">Loi du 6 janv. 1978, art. 22-1</a> · <a href="https://www.cnil.fr/fr/violations-de-donnees-personnelles-les-regles-suivre">CNIL, violations de données</a> · <a href="https://www.cnil.fr/fr/respecter-les-droits-des-personnes/professionnels-comment-repondre-une-demande-de-droit-dacces">CNIL, répondre à une demande d'accès</a></p>
 </footer>
 
 </div>
