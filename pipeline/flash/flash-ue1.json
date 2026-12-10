@@ -145,5 +145,42 @@
       "Modérer n'est pas éditer : sans signalement, l'hébergeur n'est pas responsable.",
       "« Droit moral inaliénable » ne donne pas de veto sur la modification d'un logiciel cédé."
     ]
+  },
+  "ue1-ch05": {
+    "title_tag": "Flash UE1 Ch5 Éthique et durabilité",
+    "chapitre": 5,
+    "titre": "Acteurs de l'éthique et de la durabilité",
+    "methode": [
+      ["Cas", "Pour chaque acteur du cas : <b>qui est-il</b>, <b>quel pouvoir a-t-il</b> (décider, contrôler, consulter, alerter, sanctionner), a-t-il agi <b>dans ce pouvoir</b>, et <b>quelle conséquence</b> ?"],
+      ["Réflexe", "Qualifie d'abord la <b>forme sociale</b> (SARL, SAS, SA moniste ou dualiste), puis l'<b>effectif</b> (11 et 50 salariés) : l'organe compétent et les obligations en dépendent."],
+      ["Ordre", "Lanceur d'alerte : <b>recevabilité</b> (est-il lanceur d'alerte ?), puis <b>canal</b>, puis <b>protection</b>."]
+    ],
+    "regles": [
+      ["Décision qui ignore un risque social ou environnemental", "Gestion dans l'intérêt social, en prenant en considération les enjeux sociaux et environnementaux (art. 1833, loi PACTE) : obligation de prise en compte, pas de résultat.", "Décision <b>maintenue</b> : jamais de nullité pour ce seul motif. Dommages-intérêts contre le dirigeant pour faute de gestion si la société subit un préjudice."],
+      ["Qui doit réparer la faute du dirigeant ?", "Trois causes : infraction aux lois, violation des statuts, faute de gestion. Un actionnaire peut exercer l'action sociale.", "L'indemnité de l'action sociale revient à la <b>société</b>, pas à l'actionnaire."],
+      ["Raison d'être ou société à mission ?", "Raison d'être : principes dans les statuts, facultatifs. Société à mission : raison d'être + objectifs, comité de mission (au moins un salarié ; référent sous 50 salariés), organisme tiers indépendant.", "Mission non tenue : retrait de la mention « société à mission » en référé. Raison d'être non respectée : pas de sanction propre."],
+      ["Le conseil de surveillance veut gérer", "SA dualiste : le directoire dirige ; le conseil de surveillance contrôle en permanence et donne les autorisations prévues.", "Il ne gère jamais : il demande des explications au directoire et rend compte à l'assemblée."],
+      ["Un comité ou un censeur prétend trancher", "Comités : préparent, analysent, recommandent. Censeur : créé par les statuts, mission d'observation ou de conseil.", "Le <b>conseil décide</b>. Le censeur n'a ni vote ni veto."],
+      ["Projet lancé sans consulter le CSE", "CSE obligatoire dès 11 salariés (12 mois consécutifs). Dès 50 salariés : consultation avant toute décision sur l'organisation, la gestion, la marche de l'entreprise, avec ses conséquences environnementales.", "<b>Délit d'entrave</b> (7 500 €), suspension du projet en référé. L'avis du CSE ne lie pas l'employeur."],
+      ["Le signalant est-il lanceur d'alerte ?", "Personne physique, sans contrepartie financière directe, de bonne foi ; crime, délit, menace pour l'intérêt général ou violation du droit. Hors travail : connaissance personnelle.", "Sinon, pas de protection Sapin 2. Secrets exclus : défense, médical, judiciaire, avocat."],
+      ["Le canal utilisé est-il protégé ?", "Interne ou externe (AMF, AFA, CNIL…), au choix depuis 2022. Divulgation publique seulement si : signalement externe sans suite, danger grave et imminent ou manifeste, ou risque de représailles.", "Divulgation publique hors de ces cas : pas de protection, elle peut être fautive."],
+      ["Le lanceur d'alerte est sanctionné", "Aucune représaille ; confidentialité de l'identité ; irresponsabilité civile et pénale du signalement nécessaire.", "Mesure <b>nulle</b> : réintégration ou indemnité, référé prud'homal. Amendes contre ceux qui entravent l'alerte."],
+      ["Une communication « verte » est trompeuse", "Greenwashing : envers les consommateurs, pratique commerciale trompeuse. Société cotée : l'AMF contrôle l'information publiée.", "Le juge sanctionne la pratique trompeuse ; l'AMF enquête et sanctionne, sa décision se conteste devant le juge."]
+    ],
+    "memos": [
+      "<b>D C C A S</b> : « <b>D</b>ans <b>C</b>e <b>C</b>as, <b>A</b>ucun <b>S</b>uperpouvoir ». Décider, Contrôler, Consulter, Alerter, Sanctionner : chaque acteur n'a que son propre pouvoir.",
+      "Lanceur d'alerte : « <b>Ni bot, ni mercenaire, ni troll</b> » : un humain, pas payé pour parler, sincère.",
+      "Les canaux : <b>deux portes au choix</b>, interne ou externe. La porte publique ne s'ouvre qu'avec une clé : autorité muette, danger, ou risque de représailles.",
+      "<b>11</b> salariés : un CSE. <b>50</b> salariés : consultations, alerte économique, procédure interne d'alerte (accusé de réception sous 7 jours ouvrés, retour sous 3 mois)."
+    ],
+    "pieges": [
+      "Violer l'art. 1833 ne rend pas la décision nulle : c'est la responsabilité du dirigeant qui joue.",
+      "Le CSE n'a pas de veto : un avis défavorable n'empêche pas l'employeur de décider. Le défaut de consultation, lui, est sanctionné.",
+      "Droit d'alerte du CSE (l'instance) ≠ statut de lanceur d'alerte (une personne physique, loi Sapin 2). Identifie le fondement.",
+      "Une association ou une société n'est jamais lanceur d'alerte : une association peut être <b>facilitateur</b>, protégée à ce titre.",
+      "Mauvaise foi = savoir les faits faux. Des faits non prouvés ou non confirmés par l'enquête ne suffisent pas (Cass. soc., 8 juillet 2020).",
+      "Depuis 2022, le signalement interne n'est plus un passage obligé avant l'externe.",
+      "Le parquet poursuit, le siège juge ; l'AMF sanctionne mais n'est pas un tribunal. La responsabilité n'est jamais « collective » : nomme l'obligation et son titulaire."
+    ]
   }
 }
