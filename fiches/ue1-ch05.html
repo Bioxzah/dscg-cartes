@@ -1,0 +1,544 @@
+<title>Fiche UE1 Ch5 Acteurs de l'éthique et de la durabilité</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout : chaque notion est une bande à trois colonnes fixes, Majeure | Mineure | Conclusion.
+   La position ne change jamais, pour que la mémoire spatiale aide. Une teinte par étape de la vie du contrat. */
+:root{
+  --bg:#f4f6fa; --surface:#ffffff; --ink:#172033; --muted:#566178; --line:#dce1ea; --wash:#eef1f6;
+  --s0:#44506a; --s0s:#e9ecf2;
+  --s1:#0b7a75; --s1s:#dff3f1;
+  --s2:#2a5bd7; --s2s:#e3ebfd;
+  --s3:#7440c4; --s3s:#efe6fb;
+  --s4:#33793a; --s4s:#e3f2e4;
+  --s5:#bf3350; --s5s:#fbe5ea;
+  --nul:#b3261e; --nuls:#fde7e5; --di:#8a5a00; --dis:#fdf0d0; --exe:#1f6f43; --exes:#def3e6; --cl:#5b3fb5; --cls:#ebe6fb;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+.wrap{max-width:1060px;margin:0 auto;padding-block:28px 96px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:36px}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--s2);outline-offset:2px;border-radius:4px}
+
+/* En-tête */
+.top{display:flex;flex-direction:column;gap:14px}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(34px,6vw,54px);line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+.lede{max-width:62ch;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;color:var(--muted)}
+
+/* Pastilles de sanction : la couleur dit la famille */
+.chip{display:inline-block;font-weight:700;font-size:13.5px;line-height:1.25;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.chip.nul{background:var(--nuls);color:var(--nul)}
+.chip.di{background:var(--dis);color:var(--di)}
+.chip.exe{background:var(--exes);color:var(--exe)}
+.chip.cl{background:var(--cls);color:var(--cl)}
+.art{font-family:var(--mono);font-size:12.5px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:1px 6px;white-space:nowrap}
+.stage:not(#arrets) .art{display:none}
+.core{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--h);border:1.5px solid var(--h);border-radius:4px;padding:1px 6px;white-space:nowrap}
+
+/* Parcours : les 4 questions */
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.path a{display:flex;flex-direction:column;gap:6px;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;border-top:5px solid var(--h)}
+.path b{font-family:var(--display);font-weight:600;font-size:17px;line-height:1.2}
+.path span{font-size:13.5px;color:var(--muted)}
+.path .no{color:var(--h);font-weight:700}
+
+/* Méthode */
+.method{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+.method li{padding:12px 14px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:4px;min-width:0}
+.method li:first-child{border-left:0}
+.method b{font-family:var(--display);font-weight:600;font-size:16px}
+.method span{font-size:13.5px;color:var(--muted)}
+.method i{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--muted)}
+
+/* Étapes */
+.stage{display:flex;flex-direction:column;gap:16px;--h:var(--s0);--hs:var(--s0s)}
+.t0{--h:var(--s0);--hs:var(--s0s)} .t1{--h:var(--s1);--hs:var(--s1s)} .t2{--h:var(--s2);--hs:var(--s2s)}
+.t3{--h:var(--s3);--hs:var(--s3s)} .t4{--h:var(--s4);--hs:var(--s4s)} .t5{--h:var(--s5);--hs:var(--s5s)}
+.stage>h2{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:800;font-size:clamp(24px,3.6vw,32px);letter-spacing:-.01em;line-height:1.1}
+.stage>h2 .n{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--h);color:var(--surface);font-size:20px}
+.stage>h2 small{font-family:var(--body);font-weight:400;font-size:14px;color:var(--muted);letter-spacing:0}
+
+/* Carte syllogisme */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.card>header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:14px 18px 0}
+.card h3{font-family:var(--display);font-weight:600;font-size:21px;line-height:1.2;margin-right:auto}
+.q{padding:6px 18px 14px;font-size:17px;color:var(--h);font-weight:700}
+.syl{display:grid;grid-template-columns:1.25fr 1fr 1fr;border-top:1px solid var(--line)}
+.zone{padding:14px 18px 16px;min-width:0;border-left:1px solid var(--line);position:relative}
+.zone:first-child{border-left:0}
+.zone h4{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.zone h4 b{color:var(--h);font-weight:500}
+.maj{background:var(--hs)}
+.zbody{display:flex;flex-direction:column;gap:8px}
+.zbody ul{display:flex;flex-direction:column;gap:6px}
+.check li{padding-left:26px;position:relative}
+.check li::before{content:"";position:absolute;left:0;top:.28em;width:15px;height:15px;border:2px solid var(--h);border-radius:3px}
+.dots li{padding-left:16px;position:relative}
+.dots li::before{content:"";position:absolute;left:2px;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--h)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.never{color:var(--muted);font-size:15px}
+.foot{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.ex,.trap,.memo{padding:10px 18px;font-size:15.5px}
+.ex+.trap,.ex+.memo,.trap+.memo,.memo+.ex,.memo+.trap,.trap+.ex{border-top:1px dashed var(--line)}
+.tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px;padding:1px 6px;border-radius:4px;background:var(--wash);color:var(--muted)}
+.trap .tag{background:var(--nuls);color:var(--nul)}
+.memo .tag{background:var(--hs);color:var(--h)}
+.memo b{font-family:var(--display);font-weight:800;letter-spacing:.04em;color:var(--h)}
+
+/* Tuiles */
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tiles.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tile h3{font-family:var(--display);font-weight:600;font-size:19px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.tile p{font-size:15.5px}
+
+/* Tableaux de comparaison */
+.tw{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+caption{caption-side:top;text-align:left;padding:12px 16px 10px;font-family:var(--display);font-weight:600;font-size:19px}
+th,td{text-align:left;vertical-align:top;padding:9px 14px;border-top:1px solid var(--line)}
+thead th{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);background:var(--hs)}
+tbody th{font-weight:700;min-width:8.5em;color:var(--h)}
+td .chip{margin:1px 0}
+td .art{margin-left:2px}
+
+.eg{font-size:14.5px;color:var(--muted)}
+.eg b{color:var(--h)}
+td.eg{font-size:14.5px;color:var(--muted);min-width:11em}
+.note{font-size:15.5px;color:var(--muted);max-width:75ch}
+.note b{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding-top:18px;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--muted)}
+footer a{text-decoration:underline;text-underline-offset:2px}
+
+/* Mode test : on cache la règle et la sanction, on récite, on touche pour vérifier */
+#toggle{position:fixed;z-index:20;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));font:700 16px var(--body);color:var(--surface);background:var(--ink);border:0;border-radius:999px;padding:12px 20px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#toggle[aria-pressed="true"]{background:var(--s5);color:var(--surface)}
+body.test .hideable{cursor:pointer}
+body.test .hideable:not(.shown)>.zbody{visibility:hidden}
+body.test .zone.hideable:not(.shown)::after{content:"Récite, puis touche pour vérifier";position:absolute;inset:38px 18px auto 18px;font-size:14.5px;color:var(--muted);border:1.5px dashed var(--h);border-radius:8px;padding:10px 12px;background:var(--surface)}
+body.test tbody tr{cursor:pointer}
+body.test tbody tr:not(.shown) td{color:transparent}
+body.test tbody tr:not(.shown) td *{visibility:hidden}
+body.test tbody tr:not(.shown) td{background:repeating-linear-gradient(135deg,transparent 0 7px,var(--wash) 7px 9px)}
+body.test .hid:not(.shown){cursor:pointer}
+body.test .hid:not(.shown) .v{visibility:hidden}
+.teststate{display:none}
+body.test .fout,body.test .ng-outs li,body.test .chain-case{cursor:pointer}body.test .fout:not(.shown) p{visibility:hidden}body.test .fout:not(.shown){background:repeating-linear-gradient(135deg,transparent 0 7px,var(--wash) 7px 9px)}body.test .ng-outs li:not(.shown) .chip,body.test .ng-outs li:not(.shown) .ng-why{visibility:hidden}body.test .ng-outs li:not(.shown){border:1.5px dashed var(--line);border-radius:8px;padding-bottom:6px}body.test .chain-case:not(.shown) .act,body.test .chain-case:not(.shown) .lbl.ok,body.test .chain-case:not(.shown) .lbl.ko{visibility:hidden}
+body.test .tl-row{cursor:pointer}body.test .tl-row:not(.shown) .tl-what{visibility:hidden}
+body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:14px;color:var(--muted)}
+
+@media (max-width:820px){
+  .path{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .method{grid-template-columns:1fr}
+  .method li{border-left:0;border-top:1px solid var(--line);flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+  .method li:first-child{border-top:0}
+  .syl{grid-template-columns:1fr}
+  .zone{border-left:0;border-top:1px solid var(--line)}
+  .zone:first-child{border-top:0}
+  .tiles,.tiles.two{grid-template-columns:1fr}
+  .tw table{min-width:620px}
+}
+@media (max-width:460px){ .path{grid-template-columns:1fr} }
+@media print{
+  #toggle,.teststate{display:none!important}
+  body{background:#fff;font-size:11.5pt}
+  .wrap{gap:18px;padding-block:0}
+  .card,.tile,.tw,.path a,.method{break-inside:avoid}
+  .stage>h2{break-after:avoid}
+  body.test .hideable>.zbody,body.test td *{visibility:visible!important}
+}
+.tile ul{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:3px;font-size:15.5px}.tile ul li::marker{color:var(--h)}
+.tw td ul{list-style:disc;padding-left:1.1em;margin:4px 0 0;display:flex;flex-direction:column;gap:4px}.tw td ul li::marker{color:var(--h)}
+.flow{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.flow figcaption{font-family:var(--display);font-weight:600;font-size:19px;margin-bottom:14px}
+.frow,.fnext{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:44px}
+.frow{align-items:stretch}
+.fstep{border:2px solid var(--h);border-radius:10px;overflow:hidden;background:var(--surface)}
+.fn{background:var(--h);color:var(--surface);font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px}
+.fq{padding:10px 12px 4px;font-weight:700}
+.ffacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 12px 6px}
+.ffacts li{background:var(--hs);border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.3;text-align:center}
+.ffacts li b{display:block;font-size:19px;color:var(--h);font-family:var(--display)}
+.fsrc{padding:0 12px 10px;font-size:13.5px;color:var(--muted);font-style:italic}
+.fouts{display:flex;flex-direction:column;justify-content:center;gap:10px}
+.fout{position:relative;border-radius:10px;padding:10px 12px;display:flex;gap:10px;align-items:baseline;border:1.5px solid currentColor}
+.fout::before{content:"";position:absolute;right:100%;top:50%;width:44px;height:2px;margin-top:-1px;background:currentColor}
+.fout::after{content:"";position:absolute;right:100%;top:50%;margin-top:-6px;border-left:9px solid currentColor;border-block:6px solid transparent}
+.fout p{color:var(--ink);font-size:15.5px}
+.fout.nul{background:var(--nuls);color:var(--nul)} .fout.exe{background:var(--exes);color:var(--exe)} .fout.blue{background:var(--s2s);color:var(--s2)}
+.fchip{font-family:var(--mono);font-weight:500;font-size:12px;border:1.5px solid currentColor;border-radius:6px;padding:1px 6px;white-space:nowrap;background:var(--surface)}
+.fnext>div{display:flex;flex-direction:column;align-items:center;padding-top:14px;color:var(--h);background:linear-gradient(currentColor,currentColor) center top/2px calc(100% - 8px) no-repeat}
+.fnext>div::after{content:"";margin-top:6px;border-top:9px solid currentColor;border-inline:6px solid transparent}
+.fnote{margin-top:16px;background:var(--wash);border-radius:10px;padding:10px 12px;font-size:15px}
+@media (max-width:640px){
+  .frow,.fnext{grid-template-columns:1fr}
+  .fouts{margin-top:20px}
+  .fout::before,.fout::after{display:none}
+  .fout:first-child::before{display:block;right:auto;left:31px;top:auto;bottom:100%;width:2px;height:20px;margin:0 0 1px}
+  .fout:first-child::after{display:block;right:auto;left:26px;top:auto;bottom:100%;margin:0;border:0;border-top:9px solid currentColor;border-inline:6px solid transparent}
+}
+@media print{.flow{break-inside:avoid}}
+.foot-list{list-style:disc;padding-left:1.2em;margin-top:6px;display:flex;flex-direction:column;gap:4px}.foot-list li::marker{color:var(--h)}
+.tile .use{margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted)}.tile .use b{color:var(--h);font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-right:6px}.core.soft{color:var(--muted);border-color:var(--line)}
+</style>
+
+<div class="wrap">
+
+<header class="top">
+  <p class="eyebrow">DSCG · UE 1 · Chapitre 5</p>
+  <h1>Les acteurs de l'éthique et de la durabilité</h1>
+  <p class="lede">Ce chapitre répartit les rôles autour d'un risque éthique ou environnemental : qui décide, qui contrôle, qui est consulté, qui alerte et qui sanctionne. Il prolonge le droit des sociétés (organes, responsabilité des dirigeants) et rejoint le droit du travail (CSE, protection du salarié).</p>
+  <div class="legend">
+    <span>Sanctions :</span>
+    <span class="chip nul">L'acte disparaît</span>
+    <span class="chip di">De l'argent</span>
+    <span class="chip exe">L'acte est maintenu</span>
+    <span class="chip cl">Une mention est neutralisée</span>
+    <span class="core" style="--h:var(--s0)">Par cœur</span>
+  </div>
+</header>
+
+<nav class="path" aria-label="Les quatre questions">
+  <a class="t1" href="#interet"><span class="no">Question 1</span><b>La décision respecte-t-elle l'intérêt social ?</b><span>Non : faute de gestion, pas de nullité.</span></a>
+  <a class="t2" href="#organes"><span class="no">Question 2</span><b>Le bon organe a-t-il décidé ?</b><span>Non : acte hors des pouvoirs de l'organe.</span></a>
+  <a class="t3" href="#cse"><span class="no">Question 3</span><b>Les salariés ont-ils été consultés ?</b><span>Non : entrave, projet suspendu.</span></a>
+  <a class="t5" href="#alerte"><span class="no">Question 4</span><b>Celui qui alerte est-il protégé ?</b><span>Oui : représailles nulles.</span></a>
+</nav>
+
+<!-- 1 -->
+<section class="stage t0" id="principes">
+  <h2><span class="n">1</span>Qui fait quoi ?</h2>
+  <ol class="method">
+    <li><b>Décider</b><span>Gérant, président, directeur général, directoire.</span><i>Prévenir</i></li>
+    <li><b>Contrôler</b><span>Conseil d'administration, conseil de surveillance, comités.</span><i>Surveiller</i></li>
+    <li><b>Consulter</b><span>CSE : avis avant la décision, sans veto.</span><i>Dialoguer</i></li>
+    <li><b>Alerter</b><span>Lanceur d'alerte, CSE, salariés, ONG.</span><i>Détecter</i></li>
+    <li><b>Sanctionner</b><span>Juge (saisi par le parquet, qui poursuit), AMF dans son domaine.</span><i>Réprimer</i></li>
+  </ol>
+  <div class="card"><div class="foot">
+    <p class="memo"><span class="tag">Mémo</span><b>D C C A S</b> : « <b>D</b>ans <b>C</b>e <b>C</b>as, <b>A</b>ucun <b>S</b>uperpouvoir ». Décider, Contrôler, Consulter, Alerter, Sanctionner : chaque acteur n'a que son propre pouvoir.</p>
+    <p class="trap"><span class="tag">Piège</span>La responsabilité n'est jamais collective. N'écris pas « l'entreprise est responsable parce que le conseil aurait dû agir ». Nomme l'<b>obligation</b>, son <b>titulaire</b>, le <b>comportement</b> reproché et le <b>régime</b> de responsabilité.</p>
+    <p class="memo"><span class="tag">À l'examen</span>Le prof le répète : identifie l'acteur, qualifie son pouvoir, cite la règle, applique-la aux faits, conclus. La question « qui détient l'information ? » désigne souvent l'acteur compétent.</p>
+  </div></div>
+  <figure class="flow">
+    <figcaption>Un risque éthique ou environnemental apparaît : comment raisonner ?</figcaption>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 1</p><p class="fq">Quelle est la forme sociale, et quel organe est compétent ?</p><ul class="ffacts"><li><b>SAS</b>président</li><li><b>SA moniste</b>CA + DG</li><li><b>SA dualiste</b>directoire + CS</li></ul></div>
+      <div class="fouts"><div class="fout blue"><span class="fchip">Ensuite</span><p>Vérifie que cet organe a agi dans ses pouvoirs et dans l'intérêt social.</p></div></div>
+    </div>
+    <div class="fnext"><div></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 2</p><p class="fq">Une consultation ou une alerte s'imposait-elle ?</p><ul class="ffacts"><li><b>CSE</b>projet touchant l'emploi</li><li><b>Alerte</b>salarié, élu</li><li><b>ONG</b>publicité, action</li></ul></div>
+      <div class="fouts"><div class="fout nul"><span class="fchip">Si non respectée</span><p>Entrave, projet suspendu, ou représailles nulles.</p></div></div>
+    </div>
+    <div class="fnext"><div></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 3</p><p class="fq">Quelle conséquence juridique ?</p></div>
+      <div class="fouts"><div class="fout exe"><span class="fchip">Conclusion</span><p>Responsabilité du dirigeant, sanction de l'AMF ou du juge, protection du lanceur d'alerte.</p></div></div>
+    </div>
+  </figure>
+</section>
+
+<!-- 2 -->
+<section class="stage t1" id="interet">
+  <h2><span class="n">2</span>Intérêt social, raison d'être, mission</h2>
+
+  <article class="card">
+    <header><h3>Gestion dans l'intérêt social</h3><span class="core">Par cœur</span></header>
+    <p class="q">La décision du dirigeant, prise sans tenir compte d'un risque social ou environnemental, est-elle critiquable ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Majeure</b> la règle</h4><div class="zbody"><p>Toute société est gérée dans son <b>intérêt social</b> (l'intérêt propre de la personne morale, distinct de celui des associés ou des dirigeants), en <b>prenant en considération</b> les enjeux <b>sociaux et environnementaux</b> de son activité (loi PACTE, 2019).</p><p>C'est une obligation de <b>prise en compte</b>, pas de résultat. L'environnement ne prime pas automatiquement.</p></div></div>
+      <div class="zone"><h4><b>Mineure</b> dans les faits</h4><div class="zbody"><ul class="check"><li>Quel enjeu pertinent pour l'activité ?</li><li>Le dirigeant le connaissait-il (rapport, alerte) ?</li><li>L'a-t-il analysé et documenté ?</li><li>La société a-t-elle subi un préjudice ?</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> la sanction</h4><div class="zbody"><div class="chips"><span class="chip exe">Décision maintenue</span></div><p class="never">Jamais de nullité pour ce seul motif : la loi l'exclut.</p><div class="chips"><span class="chip di">Dommages-intérêts</span></div><p>Contre le dirigeant, pour faute de gestion, si la société subit un préjudice.</p></div></div>
+    </div>
+    <div class="foot">
+      <p class="ex"><span class="tag">Exemple</span>Le DG d'une PME de transport renouvelle un sous-traitant épinglé pour travail forcé, malgré une note de son service achats. La décision reste valable. Mais si la société perd un gros client à cause du scandale, le DG peut devoir l'indemniser.</p>
+      <p class="trap"><span class="tag">Contre-exemple</span>Choisir, après analyse écrite, un fournisseur moins vert mais seul capable de livrer à temps n'est pas une faute : l'enjeu a été pris en considération.</p>
+    </div>
+  </article>
+
+  <div class="tiles">
+    <div class="tile"><h3>Responsabilité du dirigeant <span class="core">Par cœur</span></h3><p>Trois causes : <b>infraction</b> aux lois et règlements, <b>violation des statuts</b>, <b>faute de gestion</b>. Un actionnaire peut aussi exercer l'<b>action sociale</b> : il agit au nom de la société, et l'indemnité revient à la société.</p><p class="eg"><b>Ex.</b> Ignorer un risque de pollution signalé, puis subir une amende.</p><p class="use"><b>Sert quand</b>le dirigeant a ignoré un risque : qui peut lui demander réparation ?</p></div>
+    <div class="tile"><h3>Raison d'être <span class="core soft">À comprendre</span></h3><p>Les <b>principes</b> que la société se donne et pour lesquels elle <b>affecte des moyens</b>. Facultative, inscrite dans les statuts. À ne pas confondre avec l'<b>objet social</b> : les activités exercées.</p><p class="eg"><b>Ex.</b> « Rendre l'alimentation saine accessible à tous ».</p><p class="use"><b>Sert quand</b>les statuts affichent un engagement : le conseil doit en tenir compte.</p></div>
+    <div class="tile"><h3>Intérêt commun <span class="core soft">À comprendre</span></h3><p>L'<b>intérêt commun des associés</b> justifie la <b>constitution</b> de la société. L'<b>intérêt social</b> guide sa <b>gestion</b>.</p><p class="eg"><b>Ex.</b> Une décision utile à l'associé majoritaire mais ruineuse pour la société viole l'intérêt social.</p><p class="use"><b>Sert quand</b>une décision avantage une personne plutôt que la société.</p></div>
+  </div>
+
+  <div class="tw"><table>
+    <caption>Raison d'être ou société à mission ?</caption>
+    <thead><tr><th>Critère</th><th>Raison d'être statutaire</th><th>Société à mission</th></tr></thead>
+    <tbody>
+      <tr><th>Contenu</th><td>Des principes, dans les statuts.</td><td>Raison d'être <b>et</b> objectifs sociaux et environnementaux, avec leurs modalités de suivi, dans les statuts.</td></tr>
+      <tr><th>Suivi</th><td>Aucun organe spécial. Le conseil la prend en considération.</td><td><b>Comité de mission</b> (au moins un salarié), qui fait un rapport annuel joint au rapport de gestion. Moins de 50 salariés : un <b>référent</b> suffit.</td></tr>
+      <tr><th>Contrôle</th><td>Interne.</td><td>Vérification par un <b>organisme tiers indépendant</b>, au moins tous les deux ans, et déclaration au greffe.</td></tr>
+      <tr><th>Si non respectée</th><td>Pas de sanction propre : risque de réputation, voire faute de gestion.</td><td><span class="chip cl">Mention retirée</span> Si une condition n'est plus remplie ou si l'organisme tiers constate que les objectifs ne sont pas tenus, le ministère public ou tout intéressé obtient en référé le retrait de la mention « société à mission », au besoin sous astreinte.</td></tr>
+      <tr><th>Exemple</th><td class="eg">Une coopérative inscrit « soutenir les producteurs locaux ».</td><td class="eg">Une SAS de cosmétiques s'engage à zéro plastique d'ici 2030 ; un organisme tiers vérifie tous les deux ans.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="trap"><span class="tag">Piège</span>Le comité de mission <b>suit</b> la mission, il ne <b>dirige</b> pas. La raison d'être n'est pas un slogan : une fois dans les statuts, elle devient un repère de gouvernance.</p></div></div>
+</section>
+
+<!-- 3 -->
+<section class="stage t2" id="organes">
+  <h2><span class="n">3</span>Direction, conseils, comités, censeurs</h2>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">À l'examen</span>Premier réflexe : <b>qualifier la forme sociale</b> avant d'identifier l'organe. Une même politique de réduction des émissions ne relève pas du même organe en SAS, en SA moniste ou en SA dualiste.</p></div></div>
+  <div class="tw"><table>
+    <caption>Qui dirige, qui contrôle ?</caption>
+    <thead><tr><th>Forme</th><th>Dirige</th><th>Contrôle</th><th>Exemple</th></tr></thead>
+    <tbody>
+      <tr><th>SNC, SCS, société civile, SARL</th><td>Le ou les <b>gérants</b>.</td><td>Les associés en assemblée.</td><td class="eg">La gérante d'une SARL choisit seule un nouveau transporteur.</td></tr>
+      <tr><th>SAS</th><td>Le <b>président</b> ; d'autres dirigeants si les statuts le prévoient.</td><td>Ce que prévoient les statuts.</td><td class="eg">Les statuts créent un comité stratégique qui donne un avis.</td></tr>
+      <tr><th>SA moniste</th><td>Le <b>directeur général</b> : le président du conseil (PDG) ou une autre personne.</td><td>Le <b>conseil d'administration</b> : il fixe les orientations et veille à leur mise en œuvre.</td><td class="eg">Le conseil fixe une trajectoire carbone, le DG l'applique.</td></tr>
+      <tr><th>SA dualiste</th><td>Le <b>directoire</b>, collégial.</td><td>Le <b>conseil de surveillance</b> : contrôle permanent de la gestion, autorisations.</td><td class="eg">Le conseil de surveillance demande un rapport sur les risques climat.</td></tr>
+    </tbody>
+  </table></div>
+
+  <article class="card">
+    <header><h3>Conseil de surveillance : contrôler sans gérer</h3><span class="core">Par cœur</span></header>
+    <p class="q">Le conseil de surveillance peut-il imposer ou prendre lui-même une décision de gestion ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Majeure</b> la règle</h4><div class="zbody"><p>Dans la SA dualiste, le <b>directoire</b> dirige et représente la société. Le <b>conseil de surveillance</b> exerce le <b>contrôle permanent</b> de sa gestion et donne les autorisations que prévoient la loi et les statuts.</p><p>L'assemblée peut toujours révoquer les membres du directoire. Le conseil de surveillance le peut aussi, si les statuts le prévoient.</p></div></div>
+      <div class="zone"><h4><b>Mineure</b> dans les faits</h4><div class="zbody"><ul class="check"><li>La société est-elle une SA dualiste ?</li><li>L'acte est-il de gestion ou de représentation ?</li><li>Une autorisation du conseil était-elle exigée ?</li><li>Que disent les statuts ?</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> la solution</h4><div class="zbody"><p>Acte de gestion : il relève du <b>directoire</b>. Le conseil vérifie, demande des explications et rend compte à l'assemblée.</p><p class="never">Il ne gère jamais à la place du directoire.</p></div></div>
+    </div>
+    <div class="foot">
+      <p class="ex"><span class="tag">Exemple</span>Le conseil de surveillance d'une SA de logistique veut rompre lui-même le contrat d'un sous-traitant polluant. Il ne le peut pas : il doit exiger du directoire un plan d'action, puis en rendre compte aux actionnaires.</p>
+      <p class="trap"><span class="tag">Piège</span>Ne présente jamais le conseil de surveillance comme un « second directoire ». Le CA <b>oriente</b> dans la SA moniste ; le conseil de surveillance <b>contrôle</b> dans la SA dualiste.</p>
+    </div>
+  </article>
+
+  <div class="tiles">
+    <div class="tile"><h3>Comités du conseil <span class="core soft">À comprendre</span></h3><p>Audit, rémunérations, nominations, risques, RSE, stratégie, conformité. Ils <b>préparent</b>, analysent et <b>recommandent</b>. Le conseil <b>décide</b>.</p><p class="eg"><b>Ex.</b> Le comité RSE propose un objectif climat ; le conseil le vote.</p><p class="use"><b>Sert quand</b>un comité prétend avoir tranché : la décision appartient au conseil.</p></div>
+    <div class="tile"><h3>Comité d'audit <span class="core soft">À comprendre</span></h3><p>Il suit l'élaboration de l'information <b>comptable, financière et de durabilité</b>, le contrôle interne et la gestion des risques. Il aide à prévenir le <b>greenwashing</b>.</p><p class="eg"><b>Ex.</b> Il demande d'où vient le chiffre « −40 % d'émissions » du rapport.</p><p class="use"><b>Sert quand</b>une information publiée est douteuse : qui devait la vérifier ?</p></div>
+    <div class="tile"><h3>Rémunérations et nominations <span class="core soft">À comprendre</span></h3><p>Le premier peut lier une part du variable des dirigeants à des <b>critères durables</b>. Le second veille aux <b>compétences</b> et à la <b>diversité</b> du conseil.</p><p class="eg"><b>Ex.</b> 20 % du bonus du DG dépend de la baisse des accidents du travail.</p><p class="use"><b>Sert quand</b>l'énoncé évoque les incitations des dirigeants : l'éthique agit aussi sur qui décide et comment il est payé.</p></div>
+  </div>
+
+  <article class="card">
+    <header><h3>Le censeur</h3></header>
+    <p class="q">Le censeur peut-il bloquer une décision, ou exiger un pouvoir que les statuts ne lui donnent pas ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Majeure</b> la règle</h4><div class="zbody"><p>Le censeur n'est pas un organe légal. Il est investi <b>par les statuts</b> d'une mission d'observation, de conseil ou de surveillance, <b>sans pouvoir de gestion</b> ni voix délibérative.</p></div></div>
+      <div class="zone"><h4><b>Mineure</b> dans les faits</h4><div class="zbody"><ul class="check"><li>Les statuts prévoient-ils un censeur ?</li><li>Quelle mission lui donnent-ils, exactement ?</li><li>L'acte contesté sort-il de cette mission ?</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> la solution</h4><div class="zbody"><p>Son avis est <b>consultatif</b>. L'organe compétent décide.</p><p class="never">Jamais de pouvoir implicite, ni de veto.</p></div></div>
+    </div>
+    <div class="foot"><p class="ex"><span class="tag">Exemple</span>Un censeur chargé de « suivre la politique sociale » assiste au conseil et pose des questions. Il ne peut ni voter ni empêcher un plan de départs.</p></div>
+  </article>
+</section>
+
+<!-- 4 -->
+<section class="stage t3" id="cse">
+  <h2><span class="n">4</span>Le CSE et les salariés</h2>
+  <div class="tiles">
+    <div class="tile"><h3>Mise en place <span class="core">Par cœur</span></h3><p>Obligatoire dès <b>11 salariés</b> pendant <b>12 mois consécutifs</b>. L'effectif se calcule selon le Code du travail : un temps partiel compte au prorata.</p><p class="eg"><b>Ex.</b> 9 temps plein et 4 mi-temps : 11 salariés.</p><p class="use"><b>Sert quand</b>une petite entreprise n'a pas de CSE : en devait-elle un ?</p></div>
+    <div class="tile"><h3>Mandat <span class="core">Par cœur</span></h3><p>Membres <b>élus</b> pour <b>4 ans</b>. Un accord de branche, de groupe ou d'entreprise peut fixer entre 2 et 4 ans.</p><p class="eg"><b>Ex.</b> Un accord d'entreprise fixe des mandats de 3 ans.</p><p class="use"><b>Sert quand</b>il faut dater les prochaines élections.</p></div>
+    <div class="tile"><h3>Rôle <span class="core soft">À comprendre</span></h3><p>Instance de <b>représentation</b> : information, consultation, alerte. Il ne dirige pas et n'a pas de veto.</p><p class="eg"><b>Ex.</b> Le CSE rend un avis défavorable ; l'employeur peut quand même décider.</p><p class="use"><b>Sert quand</b>l'énoncé fait du CSE un organe de direction : c'est faux.</p></div>
+  </div>
+
+  <article class="card">
+    <header><h3>Consultation du CSE</h3><span class="core">Par cœur</span></header>
+    <p class="q">L'employeur pouvait-il lancer son projet sans consulter le CSE ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Majeure</b> la règle</h4><div class="zbody"><p>À partir de <b>50 salariés</b>, le CSE est consulté <b>avant</b> les décisions sur l'organisation, la gestion et la marche générale de l'entreprise. Chaque année, il l'est sur les <b>orientations stratégiques</b>, la <b>situation économique et financière</b> et la <b>politique sociale</b>.</p><p>À chaque fois, il est <b>informé des conséquences environnementales</b>. Si l'entreprise publie un rapport de durabilité, il est aussi consulté sur ces informations.</p></div></div>
+      <div class="zone"><h4><b>Mineure</b> dans les faits</h4><div class="zbody"><ul class="check"><li>Effectif d'au moins 50 salariés</li><li>Projet touchant l'emploi, les conditions de travail ou l'organisation</li><li>Consultation avant la décision ?</li><li>Informations suffisantes, y compris environnementales</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> la sanction</h4><div class="zbody"><div class="chips"><span class="chip di">Délit d'entrave : 7 500 €</span></div><p>Le juge des référés peut aussi <b>suspendre</b> le projet jusqu'à la consultation. Dommages-intérêts possibles.</p><p class="never">L'avis rendu ne lie pas l'employeur.</p></div></div>
+    </div>
+    <div class="foot">
+      <p class="ex"><span class="tag">Exemple</span>Une usine de 120 salariés passe au travail en continu pour réduire sa consommation d'énergie. Projet écologique ou non, il change les horaires : consultation préalable obligatoire.</p>
+      <p class="trap"><span class="tag">Piège</span>La durabilité n'est pas qu'environnementale : un projet « vert » a souvent des effets sur l'emploi et les conditions de travail. C'est justement ce qui déclenche la consultation.</p>
+    </div>
+  </article>
+
+  <div class="tw"><table>
+    <caption>Les droits d'alerte du CSE</caption>
+    <thead><tr><th>Alerte</th><th>Quand ?</th><th>Suite</th><th>Exemple</th></tr></thead>
+    <tbody>
+      <tr><th>Droits des personnes</th><td>Atteinte aux droits des personnes, à leur santé physique ou mentale, aux libertés, non justifiée par la tâche.</td><td>Enquête immédiate de l'employeur ; à défaut, le conseil de prud'hommes.</td><td class="eg">Une surveillance vidéo des postes de travail en continu.</td></tr>
+      <tr><th>Danger grave et imminent</th><td>Un danger pour la vie ou la santé des salariés.</td><td>Enquête immédiate avec l'élu ; si désaccord, CSE réuni en urgence sous 24 h, puis l'inspection du travail.</td><td class="eg">Une presse dont le carter de sécurité est cassé.</td></tr>
+      <tr><th>Santé publique et environnement</th><td>Un produit ou un procédé fait peser un risque grave sur la santé publique ou l'environnement.</td><td>Alerte écrite à l'employeur ; en cas de désaccord ou sans suite dans le mois, le préfet.</td><td class="eg">Des rejets toxiques dans la rivière voisine.</td></tr>
+      <tr><th>Économique (50 salariés et plus)</th><td>Des faits qui affectent de manière préoccupante la situation économique.</td><td>Explications de l'employeur, rapport, expert-comptable.</td><td class="eg">La perte du premier client, qui fait 40 % du chiffre d'affaires.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot">
+    <p class="trap"><span class="tag">Piège</span>Le droit d'alerte du CSE n'est pas le statut de lanceur d'alerte. Le premier appartient à l'<b>instance représentative</b>. Le second protège une <b>personne physique</b> (loi Sapin 2). Identifie toujours le fondement de l'alerte.</p>
+    <p class="ex"><span class="tag">Salariés</span>Même hors du CSE, ils mettent en œuvre la politique éthique (formation, règles internes) et peuvent signaler. Une politique sans procédures ni canal d'alerte reste « purement déclarative ».</p>
+  </div></div>
+</section>
+
+<!-- 5 -->
+<section class="stage t5" id="alerte">
+  <h2><span class="n">5</span>Les lanceurs d'alerte</h2>
+
+  <article class="card">
+    <header><h3>Qualité de lanceur d'alerte</h3><span class="core">Par cœur</span></header>
+    <p class="q">La personne qui a signalé les faits a-t-elle le statut de lanceur d'alerte ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Majeure</b> la règle</h4><div class="zbody"><p>Le lanceur d'alerte est une <b>personne physique</b> qui signale ou divulgue, <b>sans contrepartie financière directe</b> et de <b>bonne foi</b>, des informations sur un <b>crime</b>, un <b>délit</b>, une <b>menace ou un préjudice pour l'intérêt général</b>, ou une <b>violation du droit</b> (loi Sapin 2 de 2016, réformée par la loi Waserman de 2022).</p><p>Hors du travail, il doit avoir eu <b>personnellement</b> connaissance des faits.</p></div></div>
+      <div class="zone"><h4><b>Mineure</b> dans les faits</h4><div class="zbody"><ul class="check"><li>Une personne physique, pas une société ni une association</li><li>Aucune rémunération du signalement</li><li>Bonne foi : il croyait les faits vrais</li><li>Information du champ, non couverte par un secret exclu</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> la solution</h4><div class="zbody"><p>Toutes les conditions : statut de lanceur d'alerte, puis vérifier le <b>canal</b> utilisé.</p><p class="never">Une condition manque : pas de protection de la loi Sapin 2.</p></div></div>
+    </div>
+    <div class="foot">
+      <p class="memo"><span class="tag">Mémo</span><b>Ni bot, ni mercenaire, ni troll</b> : un humain (personne physique), pas payé pour parler (sans contrepartie financière), sincère (de bonne foi).</p>
+      <p class="trap"><span class="tag">Piège</span>La <b>mauvaise foi</b> suppose que l'auteur <b>savait les faits faux</b> (Cass. soc., 8 juillet 2020). Que les faits ne soient pas prouvés, ou que l'enquête ne les confirme pas, ne suffit pas.</p>
+      <p class="ex"><span class="tag">Exclus</span>Les informations couvertes par le secret de la défense nationale, le secret médical, le secret judiciaire (délibérations, enquête, instruction) et le secret professionnel de l'avocat.</p>
+      <p class="memo"><span class="tag">À l'examen</span>Vérifie d'abord la qualification de lanceur d'alerte, <b>avant</b> d'appliquer le régime de protection. Tout dénonciateur n'est pas lanceur d'alerte.</p>
+    </div>
+  </article>
+
+  <figure class="flow">
+    <figcaption>Le lanceur d'alerte a-t-il utilisé un canal protégé ?</figcaption>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Canal 1 ou 2</p><p class="fq">Signalement interne ou externe ?</p><ul class="ffacts"><li><b>Interne</b>procédure de l'entreprise</li><li><b>Externe</b>AMF, AFA, CNIL, inspection…</li><li><b>Autre</b>Défenseur des droits, justice</li></ul><p class="fsrc">Au choix, depuis 2022 : plus d'interne obligatoire d'abord.</p></div>
+      <div class="fouts"><div class="fout exe"><span class="fchip">Toujours</span><p>Protégé, si la qualité de lanceur d'alerte est établie.</p></div></div>
+    </div>
+    <div class="fnext"><div></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Canal 3</p><p class="fq">Divulgation publique (presse, réseaux) ?</p><ul class="ffacts"><li><b>Silence</b>signalement externe resté sans suite</li><li><b>Danger</b>grave et imminent, ou manifeste pour l'intérêt général</li><li><b>Risque</b>représailles, preuves détruites, collusion</li></ul></div>
+      <div class="fouts"><div class="fout exe"><span class="fchip">Si oui</span><p>Protégé.</p></div><div class="fout nul"><span class="fchip">Si non</span><p>Pas de protection : la divulgation peut être fautive.</p></div></div>
+    </div>
+    <p class="fnote"><b>Mémo :</b> deux portes au choix, interne ou externe. La porte publique ne s'ouvre qu'avec une clé : autorité muette, danger, ou risque de représailles.</p>
+  </figure>
+
+  <article class="card">
+    <header><h3>Protection contre les représailles</h3><span class="core">Par cœur</span></header>
+    <p class="q">L'entreprise peut-elle sanctionner ou licencier le lanceur d'alerte ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Majeure</b> la règle</h4><div class="zbody"><p>Le lanceur d'alerte protégé ne peut subir <b>aucune représaille</b> : licenciement, sanction, rétrogradation, intimidation, mise à l'écart. Son identité, celle des personnes visées et les informations restent <b>confidentielles</b>.</p><p>Il n'est pas responsable, civilement ni pénalement, de son signalement, s'il avait des <b>motifs raisonnables</b> de le croire <b>nécessaire</b> à la sauvegarde des intérêts en cause. Cela vaut même s'il a emporté des documents auxquels il avait <b>accès licitement</b>.</p></div></div>
+      <div class="zone"><h4><b>Mineure</b> dans les faits</h4><div class="zbody"><ul class="check"><li>Qualité de lanceur d'alerte établie</li><li>Canal protégé</li><li>Mesure défavorable après le signalement</li><li>Lien entre la mesure et l'alerte</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> la sanction</h4><div class="zbody"><div class="chips"><span class="chip nul">Mesure nulle</span><span class="chip exe">Réintégration</span></div><p>Ou une indemnité. Recours en référé devant le conseil de prud'hommes.</p><div class="chips"><span class="chip di">Amendes</span></div><p>Contre ceux qui entravent ou poursuivent abusivement.</p></div></div>
+    </div>
+    <div class="foot">
+      <p class="ex"><span class="tag">Exemple</span>Une acheteuse signale à l'Agence française anticorruption des pots-de-vin versés à un client. Mutée au service courrier un mois plus tard, elle obtient l'annulation de la mutation.</p>
+      <p class="trap"><span class="tag">Aussi protégés</span>Les <b>facilitateurs</b> (personne ou association qui aide, syndicat), les <b>proches et collègues</b>, les <b>entités</b> que le lanceur d'alerte contrôle. Une association n'est jamais lanceur d'alerte : elle est facilitateur.</p>
+    </div>
+  </article>
+
+  <div class="tw"><table>
+    <caption>Les obligations et sanctions à connaître</caption>
+    <thead><tr><th>Règle</th><th>Contenu</th><th>Sanction ou délai</th></tr></thead>
+    <tbody>
+      <tr><th>Procédure interne</th><td>Obligatoire dès <b>50 salariés</b>, après avis du CSE. Confidentialité garantie.</td><td>Accusé de réception sous 7 jours ouvrés ; retour sous 3 mois.</td></tr>
+      <tr><th>Confidentialité</th><td>Identité de l'auteur, des personnes visées, informations recueillies.</td><td><span class="chip di">2 ans et 30 000 €</span> en cas de divulgation.</td></tr>
+      <tr><th>Obstacle au signalement</th><td>Empêcher la transmission d'une alerte.</td><td><span class="chip di">1 an et 15 000 €</span></td></tr>
+      <tr><th>Procédure abusive</th><td>Poursuivre le lanceur d'alerte pour le faire taire.</td><td><span class="chip di">Amende civile jusqu'à 60 000 €</span> plus dommages-intérêts.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot">
+    <p class="memo"><span class="tag">Réflexe</span>Trois questions, dans l'ordre : <b>recevabilité</b> (est-il lanceur d'alerte ?), <b>procédure</b> (quel canal, quel traitement ?), <b>protection</b> (confidentialité, représailles).</p>
+    <p class="ex"><span class="tag">CEDH</span>Une divulgation d'informations confidentielles n'est pas forcément une faute. Le juge met en balance la liberté d'expression, l'intérêt public de l'information et les intérêts de l'entreprise (Guja 2008, Halet 2023).</p>
+  </div></div>
+</section>
+
+<!-- 6 -->
+<section class="stage t4" id="externes">
+  <h2><span class="n">6</span>Juges, AMF, associations</h2>
+  <div class="tw"><table>
+    <caption>Les acteurs externes n'ont pas les mêmes pouvoirs</caption>
+    <thead><tr><th>Acteur</th><th>Nature et pouvoirs</th><th>À ne pas dire</th><th>Exemple</th></tr></thead>
+    <tbody>
+      <tr><th>Magistrats du siège</th><td>Ils <b>jugent</b> : ils tranchent les litiges et statuent sur les poursuites.</td><td>« Le juge décide de poursuivre. »</td><td class="eg">Le tribunal condamne une société pour pollution.</td></tr>
+      <tr><th>Magistrats du parquet</th><td>Ministère public : ils représentent les intérêts de la société, <b>exercent l'action publique</b> et décident des suites à donner aux faits.</td><td>« Le procureur rend le jugement. »</td><td class="eg">Le procureur reçoit une alerte et ouvre une enquête.</td></tr>
+      <tr><th>AMF</th><td><b>Autorité publique indépendante</b> : elle protège l'épargne, veille à l'information des investisseurs, contrôle, enquête et sanctionne dans son domaine. Ses décisions se contestent devant le juge.</td><td>« L'AMF est un tribunal. »</td><td class="eg">Une société cotée publie des chiffres climat gonflés : l'AMF enquête.</td></tr>
+      <tr><th>Associations, ONG</th><td>Contre-pouvoir : enquêtes, rapports, opinion publique, dialogue, et <b>action en justice</b> si elles sont recevables.</td><td>« L'ONG sanctionne l'entreprise. »</td><td class="eg">Une ONG publie un rapport sur le travail des enfants chez un sous-traitant.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="tiles two">
+    <div class="tile"><h3>Le juge rend l'éthique effective <span class="core soft">À comprendre</span></h3><p>Un principe éthique n'a d'effet juridique que s'il se rattache à une <b>obligation</b>, une <b>interdiction</b> ou un <b>droit</b>. Traduis-le : quel comportement, quelle norme, quelle faute, quel préjudice, quelle sanction ?</p><p class="eg"><b>Ex.</b> Une charte RSE non respectée devient un problème juridique si elle trompe le consommateur.</p><p class="use"><b>Sert quand</b>l'énoncé parle d'« éthique » en général : rattache-la à un texte.</p></div>
+    <div class="tile"><h3>Greenwashing <span class="core soft">À comprendre</span></h3><p>Présenter de façon <b>trompeuse ou exagérée</b> ses performances environnementales. Envers les consommateurs, c'est une <b>pratique commerciale trompeuse</b>. Pour une société cotée, l'AMF contrôle l'information publiée.</p><p class="eg"><b>Ex.</b> « Neutre en carbone » sans aucune réduction réelle des émissions.</p><p class="use"><b>Sert quand</b>une communication verte est contestée : qui peut agir ?</p></div>
+  </div>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">À l'examen</span>Plus une information est stratégique et réglementée, plus la gouvernance doit en prouver la <b>fiabilité</b>, la <b>traçabilité</b> et la <b>responsabilité</b> : qui l'a produite, qui l'a contrôlée, qui en répond.</p></div></div>
+</section>
+
+<!-- 7 -->
+<section class="stage t0" id="arrets">
+  <h2><span class="n">7</span>Arrêts à connaître</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Arrêt</th><th>Règle</th></tr></thead>
+    <tbody>
+      <tr><th>CEDH, Guja c. Moldova <span class="art">12 février 2008</span></th><td>Arrêt fondateur : grille de protection de celui qui divulgue des informations professionnelles (intérêt public, authenticité, canaux, bonne foi, préjudice, proportionnalité de la sanction).</td></tr>
+      <tr><th>CEDH, Halet c. Luxembourg <span class="art">14 février 2023</span></th><td>LuxLeaks : la condamnation pénale du salarié viole la liberté d'expression, vu l'intérêt public des informations.</td></tr>
+      <tr><th>Cass. soc. <span class="art">8 juillet 2020</span></th><td>La mauvaise foi du salarié qui dénonce suppose qu'il savait les faits faux. Faits non établis : il reste protégé.</td></tr>
+      <tr><th>Conseil constitutionnel <span class="art">17 mars 2022</span></th><td>Loi Waserman : censure d'un seul article pour un motif de procédure, sans remise en cause du régime de protection.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Cite l'arrêt à l'appui de la majeure, sans le raconter.</p>
+</section>
+
+<!-- 8 -->
+<section class="stage t0" id="corrections">
+  <h2><span class="n">8</span>Ce qui change par rapport au cours</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Le cours disait</th><th>Ce qui est juste</th><th>Source</th></tr></thead>
+    <tbody>
+      <tr><th>Le CSE est « nommé » pour 4 ans, durée réductible par « accord collectif ».</th><td>Les membres du CSE sont <b>élus</b> pour 4 ans. Un accord de <b>branche, de groupe ou d'entreprise</b> peut fixer entre 2 et 4 ans.</td><td><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035616843">Code du travail</a></td></tr>
+      <tr><th>CSE obligatoire à partir de « 11 salariés temps plein » pendant 12 mois.</th><td><b>11 salariés</b> pendant 12 mois consécutifs, effectif calculé selon le Code du travail : les temps partiels comptent au prorata. Pas besoin de 11 temps plein.</td><td><a href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000006160739/">Code du travail</a></td></tr>
+      <tr><th>SA à conseil d'administration : la direction est assurée « par un directeur général ».</th><td>Le conseil choisit : la direction générale est exercée par le <b>président du conseil</b> (PDG) ou par une autre personne, le directeur général.</td><td>Code de commerce</td></tr>
+      <tr><th>Fiche d'articles : l'alerte économique figure dans le texte sur le danger grave et imminent.</th><td>Deux textes distincts. Le texte cité vise le <b>danger grave et imminent</b> et le risque pour la <b>santé publique et l'environnement</b>. L'alerte <b>économique</b> a son propre texte et n'existe qu'à partir de <b>50 salariés</b>.</td><td><a href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000035610981/">Code du travail</a></td></tr>
+      <tr><th>« Loi Wasermann ».</th><td><b>Loi Waserman</b> (du député Sylvain Waserman), loi du 21 mars 2022 visant à améliorer la protection des lanceurs d'alerte.</td><td><a href="https://www.vie-publique.fr/loi/282472-loi-21-mars-2022-waserman-protection-des-lanceurs-dalerte">Vie publique</a></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<footer>
+  <p>En cas d'écart avec le support de cours, cette fiche prime sur le mandat et le seuil du CSE, les droits d'alerte du CSE et la direction générale de la SA. Les numéros d'articles sont volontairement absents. Pour vérifier une règle, consulte <a href="https://www.legifrance.gouv.fr/">Légifrance</a>.</p>
+  <p>Sources : <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051322322">nullité des décisions sociales (C. civ.)</a> · <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038528245">société à mission</a> · <a href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000035610981/">droits d'alerte du CSE</a> · <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035634273">délit d'entrave</a> · <a href="https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000045391755">canaux d'alerte (loi Sapin 2)</a> · <a href="https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000045389643">conditions de protection</a> · <a href="https://www.labase-lextenso.fr/jp-commente/cc/2020-07/18-13-593-CC-08072020-18_13593">Cass. soc., 8 juillet 2020</a> · <a href="https://www.conseil-constitutionnel.fr/decision/2022/2022839DC.htm">Cons. const., 17 mars 2022</a></p>
+</footer>
+
+</div>
+
+<button id="toggle" type="button" aria-pressed="false">Me tester</button>
+<p class="teststate" aria-live="polite">Récite la règle et la sanction, puis touche la zone pour vérifier.</p>
+
+<script>
+(function(){
+  var btn=document.getElementById('toggle');
+  function reveal(el){ el.classList.add('shown'); }
+  btn.addEventListener('click',function(){
+    var on=!document.body.classList.contains('test');
+    document.body.classList.toggle('test',on);
+    btn.setAttribute('aria-pressed',on?'true':'false');
+    btn.textContent=on?'Tout afficher':'Me tester';
+    document.querySelectorAll('.shown').forEach(function(e){e.classList.remove('shown')});
+    document.querySelectorAll('.hideable, tbody tr, .fout, .ng-outs li, .chain-case, .tl-row').forEach(function(e){
+      if(on){e.setAttribute('tabindex','0')}else{e.removeAttribute('tabindex')}
+    });
+  });
+  document.addEventListener('click',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    var t=ev.target.closest('.hideable, tbody tr, .fout, .ng-outs li, .chain-case, .tl-row');
+    if(t)reveal(t);
+  });
+  document.addEventListener('keydown',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    if(ev.key!=='Enter'&&ev.key!==' ')return;
+    var t=ev.target.closest&&ev.target.closest('.hideable, tbody tr, .fout, .ng-outs li, .chain-case, .tl-row');
+    if(t&&t===ev.target){ev.preventDefault();reveal(t)}
+  });
+})();
+</script>

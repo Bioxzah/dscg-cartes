@@ -1,0 +1,515 @@
+{
+ "schema": 1,
+ "deck": {
+  "id": "ue1-ch05",
+  "ue": "UE1",
+  "ueTitre": "Gestion juridique, fiscale et sociale",
+  "chapitre": 5,
+  "titre": "Acteurs de l'éthique et de la durabilité",
+  "themes": [
+   {
+    "id": "cadre",
+    "titre": "Intérêt social, raison d'être, mission",
+    "couleur": "sarcelle",
+    "ordre": 1
+   },
+   {
+    "id": "organes",
+    "titre": "Direction, conseils, comités, censeurs",
+    "couleur": "bleu",
+    "ordre": 2
+   },
+   {
+    "id": "cse",
+    "titre": "CSE et salariés",
+    "couleur": "violet",
+    "ordre": 3
+   },
+   {
+    "id": "externes",
+    "titre": "Juges, AMF, ONG",
+    "couleur": "vert",
+    "ordre": 4
+   },
+   {
+    "id": "alerte",
+    "titre": "Lanceurs d'alerte",
+    "couleur": "rouge",
+    "ordre": 5
+   },
+   {
+    "id": "methode",
+    "titre": "Méthode",
+    "couleur": "ardoise",
+    "ordre": 6
+   }
+  ]
+ },
+ "cards": [
+  {
+   "id": "ue1-ch05-001",
+   "theme": "cadre",
+   "type": "regle",
+   "question": "Depuis la loi PACTE, comment une société doit-elle être gérée ?",
+   "reponse": "Dans son **intérêt social**, en **prenant en considération** les enjeux **sociaux et environnementaux** de son activité.",
+   "source": "Art. 1833 al. 2 C. civ. (loi PACTE du 22 mai 2019)"
+  },
+  {
+   "id": "ue1-ch05-002",
+   "theme": "cadre",
+   "type": "regle",
+   "question": "Qu'est-ce que l'intérêt social ?",
+   "reponse": "L'intérêt **propre de la société**, personne morale, qui guide les décisions prises en son nom. Il ne se confond ni avec celui d'un associé, ni avec celui d'un dirigeant ou des salariés.",
+   "source": "Art. 1833 C. civ."
+  },
+  {
+   "id": "ue1-ch05-003",
+   "theme": "cadre",
+   "type": "regle",
+   "question": "« Prendre en considération » les enjeux sociaux et environnementaux : qu'est-ce que cela impose aux dirigeants ?",
+   "reponse": "**Identifier** les enjeux pertinents, en **tenir compte** et **documenter** l'arbitrage.\nCe n'est ni une obligation de résultat environnemental, ni une primauté de l'environnement sur l'intérêt social.",
+   "source": "Art. 1833 al. 2 C. civ."
+  },
+  {
+   "id": "ue1-ch05-004",
+   "theme": "cadre",
+   "type": "regle",
+   "question": "Une décision sociale prise sans considérer les enjeux sociaux et environnementaux peut-elle être annulée pour ce seul motif ?",
+   "reponse": "**Non** : la loi exclut la nullité pour la violation de cette règle. La sanction passe par la **responsabilité des dirigeants** (faute de gestion).",
+   "source": "Art. 1844-10 al. 3 C. civ."
+  },
+  {
+   "id": "ue1-ch05-005",
+   "theme": "cadre",
+   "type": "regle",
+   "question": "Qu'est-ce que la raison d'être d'une société ?",
+   "reponse": "Les **principes** dont la société se dote et pour le respect desquels elle entend **affecter des moyens** dans son activité. Elle est **facultative** et peut être inscrite dans les statuts.",
+   "source": "Art. 1835 C. civ."
+  },
+  {
+   "id": "ue1-ch05-006",
+   "theme": "cadre",
+   "type": "regle",
+   "question": "Raison d'être et objet social : quelle différence ?",
+   "reponse": "L'**objet social** délimite les **activités** exercées : il est obligatoire.\nLa **raison d'être** fixe les **principes** que la société s'engage à servir : elle est facultative.",
+   "source": "Art. 1835 C. civ."
+  },
+  {
+   "id": "ue1-ch05-007",
+   "theme": "cadre",
+   "type": "regle",
+   "question": "Quelles conditions faut-il remplir pour être une société à mission ?",
+   "reponse": "1. Des **statuts** qui fixent une raison d'être, des objectifs sociaux et environnementaux et leurs modalités de suivi.\n2. Un **comité de mission**.\n3. Une vérification par un **organisme tiers indépendant**.\n4. Une **déclaration au greffe**.",
+   "source": "Art. L. 210-10 C. com."
+  },
+  {
+   "id": "ue1-ch05-008",
+   "theme": "cadre",
+   "type": "regle",
+   "question": "Le comité de mission : composition et rôle ?",
+   "reponse": "Au moins **un salarié**. Il est chargé **exclusivement** de suivre la mission et joint un **rapport annuel** au rapport de gestion. Il ne dirige pas.\nMoins de 50 salariés : un **référent de mission** peut le remplacer.",
+   "source": "Art. L. 210-10 et L. 210-12 C. com."
+  },
+  {
+   "id": "ue1-ch05-009",
+   "theme": "cadre",
+   "type": "regle",
+   "question": "Une société à mission ne respecte pas ses objectifs : quelle sanction ?",
+   "reponse": "Si une condition manque ou si l'**organisme tiers** constate les objectifs non tenus : le ministère public ou tout intéressé obtient **en référé** le **retrait de la mention** « société à mission », au besoin sous astreinte.",
+   "source": "Art. L. 210-11 C. com."
+  },
+  {
+   "id": "ue1-ch05-010",
+   "theme": "cadre",
+   "type": "regle",
+   "question": "Pour quelles fautes un dirigeant de SA ou de SARL engage-t-il sa responsabilité civile ?",
+   "reponse": "Trois : une **infraction** aux lois et règlements, une **violation des statuts**, une **faute de gestion**.",
+   "source": "Art. L. 225-251 et L. 223-22 C. com."
+  },
+  {
+   "id": "ue1-ch05-011",
+   "theme": "cadre",
+   "type": "cas",
+   "question": "Le 3 mars N, le directeur général de la SA Verdal, fabricant d'emballages, renouvelle pour 4 M€ le contrat d'un fournisseur d'aluminium visé par une enquête pour pollution d'une rivière. Un rapport interne de janvier lui signalait ce risque ; il l'a écarté sans aucune analyse. En septembre, le fournisseur est condamné et Verdal perd deux clients qui refusent d'être associés à ce scandale. Un actionnaire minoritaire veut faire annuler la décision et agir contre le directeur général.\n\n**La décision peut-elle être annulée, et le directeur général engage-t-il sa responsabilité ?**",
+   "reponse": "**Problème** : une décision de gestion qui ignore un risque environnemental connu est-elle nulle, et constitue-t-elle une faute du dirigeant ?\n**Règle** : la société est gérée dans son intérêt social en prenant en considération les enjeux sociaux et environnementaux (art. 1833 C. civ.) ; la violation de cette règle n'entraîne pas la nullité (art. 1844-10 C. civ.) ; le dirigeant répond de ses fautes de gestion (art. L. 225-251 C. com.), et un actionnaire peut exercer l'action sociale (art. L. 225-252 C. com.).\n**Application** : le directeur général connaissait le risque par le rapport de janvier et n'a fait aucune analyse ; il n'a donc pas pris l'enjeu en considération. La nullité est exclue sur ce fondement. En revanche, ignorer un risque signalé est une faute de gestion, et la perte de deux clients est un préjudice pour la société, lié à cette décision.\n**Conclusion** : pas d'annulation pour ce motif. L'actionnaire peut agir au nom de la société en responsabilité contre le directeur général pour obtenir des dommages-intérêts versés à la société. Conseil : documenter à l'avenir l'analyse des risques avant chaque décision."
+  },
+  {
+   "id": "ue1-ch05-012",
+   "theme": "organes",
+   "type": "regle",
+   "question": "Qui dirige la société, selon sa forme ?",
+   "reponse": "SNC, SCS, société civile, SARL : le ou les **gérants**.\nSAS : le **président** (et un DG si les statuts le prévoient).\nSA à conseil d'administration : le **directeur général** (ou le président du conseil, alors PDG).\nSA dualiste : le **directoire**.",
+   "source": "C. com. et C. civ."
+  },
+  {
+   "id": "ue1-ch05-013",
+   "theme": "organes",
+   "type": "regle",
+   "question": "Dans une SA à conseil d'administration, qui peut exercer la direction générale ?",
+   "reponse": "Au choix du conseil : le **président du conseil** (on parle alors de PDG) ou une **autre personne**, nommée directeur général, éventuellement assistée de directeurs généraux délégués.",
+   "source": "Art. L. 225-51-1 C. com."
+  },
+  {
+   "id": "ue1-ch05-014",
+   "theme": "organes",
+   "type": "regle",
+   "question": "Quel est le rôle du conseil d'administration d'une SA ?",
+   "reponse": "Il **détermine les orientations** de l'activité et **veille à leur mise en œuvre**, conformément à l'intérêt social, en considérant les enjeux sociaux et environnementaux et, s'il y a lieu, la **raison d'être**.",
+   "source": "Art. L. 225-35 C. com."
+  },
+  {
+   "id": "ue1-ch05-015",
+   "theme": "organes",
+   "type": "regle",
+   "question": "SA dualiste : que font le directoire et le conseil de surveillance ?",
+   "reponse": "Le **directoire dirige** : gestion et représentation.\nLe **conseil de surveillance contrôle** en permanence cette gestion et donne certaines autorisations. Il ne gère jamais.",
+   "source": "Art. L. 225-64 et L. 225-68 C. com."
+  },
+  {
+   "id": "ue1-ch05-016",
+   "theme": "organes",
+   "type": "cas",
+   "question": "La SA Hydrel est une SA à directoire et conseil de surveillance. Le 14 mai N, inquiet du bilan carbone d'un fournisseur chinois, le conseil de surveillance vote une délibération qui « résilie » le contrat de ce fournisseur. Son président signe le même jour un contrat de 600 000 € avec un fournisseur européen. Le directoire, qui n'a pas été consulté, conteste.\n\n**Le conseil de surveillance pouvait-il prendre ces décisions ?**",
+   "reponse": "**Problème** : le conseil de surveillance d'une SA dualiste peut-il conclure ou rompre des contrats de gestion à la place du directoire ?\n**Règle** : le directoire assure la direction et la représentation de la société (art. L. 225-64 C. com.) ; le conseil de surveillance exerce le contrôle permanent de sa gestion (art. L. 225-68 C. com.). Il peut vérifier, demander des informations et, si les statuts le prévoient, révoquer les membres du directoire (art. L. 225-61 C. com.).\n**Application** : résilier un contrat fournisseur et en signer un autre sont des actes de gestion et de représentation. Ils relèvent du directoire. Le conseil de surveillance a agi hors de ses pouvoirs, même pour un motif environnemental légitime.\n**Conclusion** : non. Le conseil de surveillance doit demander des explications au directoire, faire des vérifications et en rendre compte à l'assemblée ; il peut révoquer le directoire si les statuts le lui permettent. Il ne gère pas à sa place."
+  },
+  {
+   "id": "ue1-ch05-017",
+   "theme": "organes",
+   "type": "regle",
+   "question": "Comités de rémunération et des nominations : quel rôle en matière de durabilité ?",
+   "reponse": "**Rémunérations** : intégrer des critères de **performance durable** pour éviter des incitations de court terme.\n**Nominations** : donner au conseil les **compétences** et la **diversité** nécessaires, préparer les successions.",
+   "source": "Pratique des sociétés cotées (code Afep-Medef)"
+  },
+  {
+   "id": "ue1-ch05-018",
+   "theme": "organes",
+   "type": "regle",
+   "question": "Qu'est-ce qu'un censeur, et d'où viennent ses pouvoirs ?",
+   "reponse": "Une personne investie **par les statuts** d'une mission d'observation, de conseil ou de surveillance. Organe **facultatif**, sans pouvoir de gestion ni voix délibérative : il n'a que les pouvoirs que les statuts lui donnent.",
+   "source": "Statuts (aucun texte légal)"
+  },
+  {
+   "id": "ue1-ch05-019",
+   "theme": "organes",
+   "type": "cas",
+   "question": "Les statuts de la SA Lumio prévoient un censeur chargé de « suivre la politique climat et en rendre compte au conseil d'administration ». Le 12 juin N, le censeur assiste au conseil qui examine le rachat d'une usine au charbon pour 9 M€. Il s'y oppose et affirme que son refus bloque l'opération. Le conseil hésite à voter.\n\n**Le refus du censeur empêche-t-il le conseil de décider ?**",
+   "reponse": "**Problème** : un censeur peut-il s'opposer à une décision du conseil d'administration ?\n**Règle** : le censeur n'est pas un organe légal ; il n'a que les pouvoirs que les statuts lui confèrent, sans pouvoir de gestion ; le conseil détermine les orientations de la société (art. L. 225-35 C. com.).\n**Application** : les statuts de Lumio lui donnent une mission de suivi et de compte rendu, pas de droit de veto. Son opposition est un avis, que le conseil doit entendre mais qui ne le lie pas.\n**Conclusion** : non, le conseil peut voter. Il a intérêt à consigner l'avis du censeur et à motiver sa décision au regard des enjeux environnementaux, pour limiter le risque de faute de gestion."
+  },
+  {
+   "id": "ue1-ch05-020",
+   "theme": "cse",
+   "type": "regle",
+   "question": "À partir de quel effectif un CSE doit-il être mis en place ?",
+   "reponse": "Quand l'entreprise compte **au moins 11 salariés** pendant **12 mois consécutifs**. L'effectif se calcule selon le Code du travail : un salarié à temps partiel compte au **prorata** de son temps de travail.",
+   "source": "Art. L. 2311-2 et L. 1111-2 C. trav."
+  },
+  {
+   "id": "ue1-ch05-021",
+   "theme": "cse",
+   "type": "regle",
+   "question": "Pour combien de temps les membres du CSE sont-ils élus ?",
+   "reponse": "**4 ans**. Un accord de branche, de groupe ou d'entreprise peut fixer une durée **entre 2 et 4 ans**.",
+   "source": "Art. L. 2314-33 et L. 2314-34 C. trav."
+  },
+  {
+   "id": "ue1-ch05-022",
+   "theme": "cse",
+   "type": "regle",
+   "question": "Sur quoi le CSE d'une entreprise d'au moins 50 salariés est-il consulté de façon récurrente ?",
+   "reponse": "Les **orientations stratégiques** ; la **situation économique et financière** ; la **politique sociale**, les conditions de travail et l'emploi.\nIl est aussi consulté ponctuellement sur l'organisation et la marche générale de l'entreprise.",
+   "source": "Art. L. 2312-8 et L. 2312-17 C. trav."
+  },
+  {
+   "id": "ue1-ch05-023",
+   "theme": "cse",
+   "type": "regle",
+   "question": "Quelle place a l'environnement dans les consultations du CSE ?",
+   "reponse": "À chaque consultation, il est **informé des conséquences environnementales** de l'activité ou du projet.\nSi l'entreprise publie un rapport de durabilité, il est aussi **consulté sur les informations de durabilité** et sur les moyens de les obtenir et de les vérifier.",
+   "source": "Art. L. 2312-8 et L. 2312-17 C. trav."
+  },
+  {
+   "id": "ue1-ch05-024",
+   "theme": "cse",
+   "type": "regle",
+   "question": "L'avis du CSE lie-t-il l'employeur ?",
+   "reponse": "**Non**, en principe : c'est un avis **consultatif**, pas un droit de veto. Mais l'employeur doit le recueillir **avant** de décider.",
+   "source": "Art. L. 2312-14 C. trav."
+  },
+  {
+   "id": "ue1-ch05-025",
+   "theme": "cse",
+   "type": "regle",
+   "question": "Que risque l'employeur qui décide sans consulter le CSE alors que la loi l'impose ?",
+   "reponse": "Un **délit d'entrave** (7 500 € d'amende). Le juge des référés peut aussi **suspendre** le projet jusqu'à la consultation, et des dommages-intérêts peuvent être dus au CSE.",
+   "source": "Art. L. 2317-1 C. trav."
+  },
+  {
+   "id": "ue1-ch05-026",
+   "theme": "cse",
+   "type": "regle",
+   "question": "Quels droits d'alerte le Code du travail donne-t-il au CSE ?",
+   "reponse": "1. Atteinte aux **droits des personnes** (santé, libertés).\n2. **Danger grave et imminent**.\n3. Risque grave pour la **santé publique ou l'environnement**.\n4. **Situation économique préoccupante** (à partir de 50 salariés).",
+   "source": "Art. L. 2312-59, L. 2312-60 et L. 2312-63 C. trav."
+  },
+  {
+   "id": "ue1-ch05-027",
+   "theme": "cse",
+   "type": "regle",
+   "question": "Un élu du CSE constate qu'un procédé de l'usine rejette un produit toxique dans la rivière. Quel droit exerce-t-il, et comment ?",
+   "reponse": "L'alerte **santé publique et environnement** : il alerte **immédiatement** l'employeur, par écrit consigné. Si l'employeur conteste ou ne donne pas suite dans le mois, l'élu peut saisir le **préfet**.",
+   "source": "Art. L. 2312-60, L. 4133-2 et L. 4133-3 C. trav."
+  },
+  {
+   "id": "ue1-ch05-028",
+   "theme": "cse",
+   "type": "regle",
+   "question": "Droit d'alerte du CSE et statut de lanceur d'alerte : est-ce le même régime ?",
+   "reponse": "**Non**. L'alerte du CSE est une prérogative de l'**instance représentative** du personnel (Code du travail). Le lanceur d'alerte est une **personne physique** protégée par la loi Sapin 2. Identifie toujours le fondement de l'alerte.",
+   "source": "C. trav. ; loi n° 2016-1691 du 9 déc. 2016"
+  },
+  {
+   "id": "ue1-ch05-029",
+   "theme": "cse",
+   "type": "cas",
+   "question": "La SAS Fermentis, brasserie de 180 salariés, annonce le 2 février N qu'elle remplace sa chaudière au fioul par une chaufferie biomasse. Le projet supprime l'équipe de nuit et modifie les horaires de 25 salariés. Le président veut lancer les travaux le 1er mars sans réunir le CSE : selon lui, un projet écologique n'a pas à être soumis aux salariés.\n\n**Le président peut-il se passer de l'avis du CSE ?**",
+   "reponse": "**Problème** : un projet environnemental qui modifie l'organisation du travail doit-il être soumis au CSE ?\n**Règle** : dans les entreprises d'au moins 50 salariés, le CSE est informé et consulté sur l'organisation, la gestion et la marche générale de l'entreprise, notamment les mesures qui touchent les effectifs et les conditions de travail, et il est informé de leurs conséquences environnementales (art. L. 2312-8 C. trav.) ; l'omission est un délit d'entrave (art. L. 2317-1 C. trav.).\n**Application** : Fermentis a 180 salariés ; le projet supprime une équipe et change les horaires de 25 salariés : il touche l'organisation et les conditions de travail. Son caractère écologique ne le dispense pas de la consultation, il en est même un objet.\n**Conclusion** : non. Le président doit consulter le CSE avant de lancer les travaux. L'avis ne le liera pas, mais sans consultation il risque l'entrave (7 500 €) et la suspension du projet en référé."
+  },
+  {
+   "id": "ue1-ch05-030",
+   "theme": "externes",
+   "type": "regle",
+   "question": "Magistrats du siège et du parquet : quelle différence ?",
+   "reponse": "Le **siège juge** : il tranche les litiges et rend les décisions.\nLe **parquet** (ministère public) représente les intérêts de la société, **exerce l'action publique** et décide des suites à donner aux faits.",
+   "source": "Ordonnance n° 58-1270 du 22 déc. 1958 ; C. proc. pén."
+  },
+  {
+   "id": "ue1-ch05-031",
+   "theme": "externes",
+   "type": "regle",
+   "question": "Qu'est-ce que l'AMF ?",
+   "reponse": "Une **autorité publique indépendante** qui protège l'épargne investie dans les instruments financiers, veille à l'**information des investisseurs** et au bon fonctionnement des marchés.",
+   "source": "Art. L. 621-1 C. mon. fin."
+  },
+  {
+   "id": "ue1-ch05-032",
+   "theme": "externes",
+   "type": "regle",
+   "question": "L'AMF est-elle un tribunal ?",
+   "reponse": "**Non**. C'est une autorité **administrative** de régulation : elle contrôle, enquête et sanctionne par sa commission des sanctions, dans son seul domaine. Ses décisions se contestent devant le **juge**.",
+   "source": "Art. L. 621-15 et L. 621-30 C. mon. fin."
+  },
+  {
+   "id": "ue1-ch05-033",
+   "theme": "externes",
+   "type": "regle",
+   "question": "Que surveille l'AMF en matière de durabilité ?",
+   "reponse": "L'**information de durabilité** des sociétés cotées et sa **gouvernance** : qui la produit et qui la contrôle (conseil, direction, comités), quels contrôles internes, quel lien avec l'information financière.",
+   "source": "Recommandations AMF ; ESMA"
+  },
+  {
+   "id": "ue1-ch05-034",
+   "theme": "externes",
+   "type": "regle",
+   "question": "De quels moyens disposent les associations et ONG face à une entreprise ?",
+   "reponse": "Enquêter, publier des **rapports**, alerter l'**opinion**, dialoguer avec l'entreprise, interpeller les pouvoirs publics et, si elles sont recevables, **agir en justice**. Elles n'ont aucun pouvoir de sanction.",
+   "source": "Cours ; fiche définitions"
+  },
+  {
+   "id": "ue1-ch05-035",
+   "theme": "externes",
+   "type": "regle",
+   "question": "Qu'est-ce que le greenwashing (écoblanchiment) ?",
+   "reponse": "Présenter de manière **trompeuse ou exagérée** les performances ou engagements environnementaux d'une entreprise, d'un produit ou d'un service. Envers les consommateurs, c'est une **pratique commerciale trompeuse**.",
+   "source": "Art. L. 121-2 C. consom."
+  },
+  {
+   "id": "ue1-ch05-036",
+   "theme": "alerte",
+   "type": "regle",
+   "question": "Quelle est la définition légale du lanceur d'alerte ?",
+   "reponse": "Une **personne physique** qui signale ou divulgue, **sans contrepartie financière directe** et de **bonne foi**, des informations sur un crime, un délit, une menace ou un préjudice pour l'intérêt général, ou une violation du droit.",
+   "source": "Art. 6 loi n° 2016-1691 du 9 déc. 2016 (Sapin 2), modifié par la loi n° 2022-401 du 21 mars 2022"
+  },
+  {
+   "id": "ue1-ch05-037",
+   "theme": "alerte",
+   "type": "memo",
+   "question": "Quel mémo pour les trois conditions personnelles du lanceur d'alerte ?",
+   "reponse": "« **Ni bot, ni mercenaire, ni troll** »\nUne **personne physique** (pas une société ni une association), **sans contrepartie financière** directe, de **bonne foi**.",
+   "source": "Art. 6 loi Sapin 2"
+  },
+  {
+   "id": "ue1-ch05-038",
+   "theme": "alerte",
+   "type": "regle",
+   "question": "Une association peut-elle avoir le statut de lanceur d'alerte ?",
+   "reponse": "**Non** : seule une personne physique peut l'être. L'association qui aide le lanceur d'alerte est protégée comme **facilitateur**.",
+   "source": "Art. 6 et 6-1 loi Sapin 2"
+  },
+  {
+   "id": "ue1-ch05-039",
+   "theme": "alerte",
+   "type": "regle",
+   "question": "Le lanceur d'alerte doit-il avoir eu personnellement connaissance des faits ?",
+   "reponse": "Seulement si les informations n'ont **pas** été obtenues dans un **cadre professionnel**. S'il les a apprises au travail, des faits rapportés par d'autres suffisent.",
+   "source": "Art. 6 I loi Sapin 2"
+  },
+  {
+   "id": "ue1-ch05-040",
+   "theme": "alerte",
+   "type": "regle",
+   "question": "Quelles informations sont exclues du régime des lanceurs d'alerte ?",
+   "reponse": "Celles couvertes par le secret de la **défense nationale**, le secret **médical**, le secret **judiciaire** (délibérations, enquête, instruction) et le secret professionnel de l'**avocat**.",
+   "source": "Art. 6 III loi Sapin 2"
+  },
+  {
+   "id": "ue1-ch05-041",
+   "theme": "alerte",
+   "type": "regle",
+   "question": "Cass. soc., 8 juillet 2020 : quand la mauvaise foi du salarié qui dénonce des faits est-elle établie ?",
+   "reponse": "Seulement s'il **savait les faits faux**. Que les faits dénoncés ne soient pas établis ne suffit pas.",
+   "source": "Cass. soc., 8 juill. 2020, n° 18-13.593"
+  },
+  {
+   "id": "ue1-ch05-042",
+   "theme": "alerte",
+   "type": "regle",
+   "question": "Par quels canaux le lanceur d'alerte peut-il signaler ?",
+   "reponse": "**Interne** (dans l'entité) ou **externe** (autorité compétente, Défenseur des droits, justice), **au choix**. Depuis 2022, le signalement interne préalable n'est plus obligatoire.",
+   "source": "Art. 8 I et II loi Sapin 2"
+  },
+  {
+   "id": "ue1-ch05-043",
+   "theme": "alerte",
+   "type": "regle",
+   "question": "Quand la divulgation publique d'une alerte est-elle protégée ?",
+   "reponse": "1. Après un signalement **externe resté sans suite** dans le délai.\n2. En cas de **danger grave et imminent** (danger imminent ou manifeste pour l'intérêt général, si l'information vient du travail).\n3. Si saisir l'autorité exposait à des **représailles** ou serait inefficace (preuves détruites, collusion).",
+   "source": "Art. 8 III loi Sapin 2"
+  },
+  {
+   "id": "ue1-ch05-044",
+   "theme": "alerte",
+   "type": "regle",
+   "question": "Quelles entreprises doivent avoir une procédure interne de recueil des signalements, et avec quels délais ?",
+   "reponse": "Celles d'**au moins 50 salariés**, après avis du CSE. Accusé de réception sous **7 jours ouvrés**, retour sur les suites sous **3 mois**, dans le respect de la confidentialité.",
+   "source": "Art. 8 I B loi Sapin 2 ; décret n° 2022-1284 du 3 oct. 2022"
+  },
+  {
+   "id": "ue1-ch05-045",
+   "theme": "alerte",
+   "type": "regle",
+   "question": "Que protège la confidentialité de l'alerte, et que risque celui qui la viole ?",
+   "reponse": "L'identité du **lanceur d'alerte**, celle des **personnes visées** et les **informations** recueillies. Les divulguer est puni de **2 ans** d'emprisonnement et **30 000 €** d'amende.",
+   "source": "Art. 9 loi Sapin 2"
+  },
+  {
+   "id": "ue1-ch05-046",
+   "theme": "alerte",
+   "type": "regle",
+   "question": "Qui est protégé en plus du lanceur d'alerte lui-même ?",
+   "reponse": "Les **facilitateurs** (personne ou association qui l'aide, syndicat), les **personnes physiques en lien** avec lui (collègues, proches) et les **entités qu'il contrôle**.",
+   "source": "Art. 6-1 loi Sapin 2"
+  },
+  {
+   "id": "ue1-ch05-047",
+   "theme": "alerte",
+   "type": "regle",
+   "question": "Quelle est la sanction d'une mesure de représailles contre un lanceur d'alerte protégé ?",
+   "reponse": "La mesure est **nulle** : un licenciement nul ouvre droit à la **réintégration** ou à une indemnisation. Le salarié peut saisir le conseil de prud'hommes **en référé**.",
+   "source": "Art. 10-1 et 12 loi Sapin 2 ; art. L. 1121-2 et L. 1132-4 C. trav."
+  },
+  {
+   "id": "ue1-ch05-048",
+   "theme": "alerte",
+   "type": "regle",
+   "question": "Le lanceur d'alerte protégé engage-t-il sa responsabilité pour avoir signalé ?",
+   "reponse": "**Non**, s'il avait des **motifs raisonnables** de croire le signalement **nécessaire** à la sauvegarde des intérêts en cause : irresponsabilité **civile** pour les dommages causés, et **pénale**, même pour la soustraction de documents auxquels il avait **accès licitement**.",
+   "source": "Art. 10-1 loi Sapin 2 ; art. 122-9 C. pén."
+  },
+  {
+   "id": "ue1-ch05-049",
+   "theme": "alerte",
+   "type": "regle",
+   "question": "Que risque celui qui fait obstacle à un signalement, ou qui poursuit abusivement un lanceur d'alerte ?",
+   "reponse": "Obstacle à la transmission : **1 an** d'emprisonnement et **15 000 €** d'amende.\nProcédure abusive ou dilatoire : **amende civile** jusqu'à **60 000 €**, en plus des dommages-intérêts.",
+   "source": "Art. 13 loi Sapin 2"
+  },
+  {
+   "id": "ue1-ch05-050",
+   "theme": "alerte",
+   "type": "memo",
+   "question": "Face à une alerte, quelles trois questions distinguer ?",
+   "reponse": "1. La **recevabilité** : la personne est-elle lanceur d'alerte ?\n2. La **procédure** : quel canal, quel traitement ?\n3. La **protection** : confidentialité, représailles interdites.",
+   "source": "Loi Sapin 2"
+  },
+  {
+   "id": "ue1-ch05-051",
+   "theme": "alerte",
+   "type": "regle",
+   "question": "CEDH, Grande Chambre, 14 février 2023, Halet c. Luxembourg : quelle solution ?",
+   "reponse": "La condamnation pénale du salarié qui avait transmis à la presse des documents fiscaux (LuxLeaks) viole la **liberté d'expression** : elle était **disproportionnée** au regard de l'**intérêt public** des informations.",
+   "source": "CEDH, GC, 14 févr. 2023, Halet c. Luxembourg, n° 21884/18"
+  },
+  {
+   "id": "ue1-ch05-052",
+   "theme": "alerte",
+   "type": "regle",
+   "question": "CEDH, Grande Chambre, 12 février 2008, Guja c. Moldova : quel apport ?",
+   "reponse": "Arrêt **fondateur** : il pose la grille de protection de celui qui divulgue des informations professionnelles. **Intérêt public**, **authenticité**, **canaux** utilisés, **bonne foi**, **préjudice** pour l'employeur, **proportionnalité** de la sanction, appréciés globalement.",
+   "source": "CEDH, GC, 12 févr. 2008, Guja c. Moldova, n° 14277/04"
+  },
+  {
+   "id": "ue1-ch05-053",
+   "theme": "alerte",
+   "type": "regle",
+   "question": "Conseil constitutionnel, 17 mars 2022, loi sur la protection des lanceurs d'alerte : que décide-t-il ?",
+   "reponse": "Il **censure un seul article** (l'article 11) pour un motif de **procédure** législative, sans remettre en cause le régime de protection. Ce n'est pas une validation de chaque disposition.",
+   "source": "Cons. const., déc. n° 2022-839 DC du 17 mars 2022"
+  },
+  {
+   "id": "ue1-ch05-054",
+   "theme": "alerte",
+   "type": "cas",
+   "question": "Mme Rocher est contrôleuse de gestion de la SA Nexalia, société cotée de 900 salariés. Le 10 janvier N, elle constate que le rapport de durabilité annonce une baisse de 40 % des émissions, alors que les données internes montrent une hausse. Le 20 janvier, sans en parler à sa hiérarchie, elle adresse un signalement à l'AMF. Le 15 mars, elle est licenciée pour manque de loyauté : la société lui reproche d'avoir ignoré la procédure interne.\n\n**Le licenciement de Mme Rocher est-il valable ?**",
+   "reponse": "**Problème** : une salariée qui signale directement à une autorité externe, sans passer par la procédure interne, est-elle protégée contre le licenciement ?\n**Règle** : le lanceur d'alerte est une personne physique qui signale, sans contrepartie financière directe et de bonne foi, une violation du droit ou une menace pour l'intérêt général (art. 6 loi Sapin 2) ; depuis 2022, il peut signaler directement à l'autorité externe compétente (art. 8 II) ; toute mesure de représailles est nulle (art. 10-1 ; art. L. 1121-2 C. trav.).\n**Application** : Mme Rocher est une personne physique, non rémunérée pour son signalement, de bonne foi puisqu'elle s'appuie sur les données internes. Une information de durabilité trompeuse publiée par une société cotée relève du droit et de l'AMF, autorité compétente. Elle n'avait pas à passer d'abord par la procédure interne. Le licenciement est motivé par l'alerte elle-même.\n**Conclusion** : non, le licenciement est nul. Mme Rocher peut saisir le conseil de prud'hommes en référé et demander sa réintégration ou une indemnisation."
+  },
+  {
+   "id": "ue1-ch05-055",
+   "theme": "alerte",
+   "type": "cas",
+   "question": "M. Diallo, technicien chez Chimar SAS (300 salariés), constate le 5 mai N qu'une cuve fuit : des solvants s'écoulent vers la nappe qui alimente en eau potable la commune voisine. Son chef lui demande de « ne pas faire de vagues ». Le lendemain, il publie des photos sur un réseau social et les envoie à un journal local, sans saisir aucune autorité. La société engage contre lui une procédure disciplinaire.\n\n**M. Diallo est-il protégé alors qu'il a rendu l'information publique directement ?**",
+   "reponse": "**Problème** : une divulgation publique faite sans signalement préalable à une autorité est-elle protégée ?\n**Règle** : la divulgation publique est protégée, notamment, en cas de danger imminent ou manifeste pour l'intérêt général lorsque l'information a été obtenue dans un cadre professionnel, en particulier en cas d'urgence ou de risque de préjudice irréversible (art. 8 III loi Sapin 2) ; les représailles sont interdites et nulles (art. 10-1).\n**Application** : M. Diallo a appris les faits dans son travail ; une pollution en cours de l'eau potable est un danger imminent et manifeste, au risque irréversible. Il est une personne physique, non payée, de bonne foi. La consigne de silence de son chef n'y change rien.\n**Conclusion** : oui, la divulgation directe est protégée. Toute sanction disciplinaire serait nulle. Le CSE pourrait en outre exercer son alerte santé publique et environnement."
+  },
+  {
+   "id": "ue1-ch05-056",
+   "theme": "alerte",
+   "type": "cas",
+   "question": "Mme Lenoir, gestionnaire de paie de la SARL Batinord, est en conflit avec son responsable. Le 4 avril N, elle dénonce à l'inspection du travail un prétendu travail dissimulé de 12 ouvriers. Or c'est elle qui a établi et transmis leurs déclarations sociales, toutes en règle. L'enquête le confirme. Batinord la licencie le 20 mai pour cette dénonciation.\n\n**Mme Lenoir peut-elle invoquer la protection du lanceur d'alerte ?**",
+   "reponse": "**Problème** : le salarié qui dénonce des faits qu'il sait faux bénéficie-t-il de la protection des lanceurs d'alerte ?\n**Règle** : la protection suppose la bonne foi (art. 6 loi Sapin 2 ; art. L. 1132-3-3 C. trav.) ; la mauvaise foi ne résulte que de la connaissance de la fausseté des faits dénoncés, pas du seul fait qu'ils ne sont pas établis (Cass. soc., 8 juill. 2020).\n**Application** : Mme Lenoir avait elle-même établi les déclarations régulières : elle savait que le travail dissimulé n'existait pas. Ce n'est pas une simple erreur, c'est une dénonciation qu'elle savait fausse, dans un contexte de conflit.\n**Conclusion** : non. Faute de bonne foi, elle n'est pas lanceur d'alerte ; le licenciement n'est pas nul pour ce motif. Si elle avait seulement cru, à tort, à une fraude, elle aurait été protégée."
+  },
+  {
+   "id": "ue1-ch05-057",
+   "theme": "methode",
+   "type": "memo",
+   "question": "Quel mémo pour les cinq fonctions à ne pas confondre entre les acteurs ?",
+   "reponse": "« **D**ans **C**e **C**as, **A**ucun **S**uperpouvoir »\n**D**écider (direction), **C**ontrôler (conseils), **C**onsulter (CSE), **A**lerter (lanceur d'alerte, CSE), **S**anctionner (juge, AMF). Chacun n'a que le sien.",
+   "source": "Cours, synthèse"
+  },
+  {
+   "id": "ue1-ch05-058",
+   "theme": "methode",
+   "type": "memo",
+   "question": "Quelle démarche suivre dans un cas pratique sur un risque éthique ou durable ?",
+   "reponse": "1. Qualifier la **forme sociale**, puis l'**organe compétent**.\n2. Rattacher au **texte**.\n3. Confronter aux **faits** : qui décide, contrôle, est consulté, alerte ?\n4. Conclure sur la **conséquence** : responsabilité, sanction, protection.",
+   "source": "Cours, réflexes pour l'épreuve"
+  },
+  {
+   "id": "ue1-ch05-059",
+   "theme": "methode",
+   "type": "regle",
+   "question": "Plusieurs acteurs auraient pu agir : la responsabilité devient-elle collective ?",
+   "reponse": "**Non**. Chacun répond dans son cadre : identifie l'**obligation**, son **titulaire**, le **comportement** reproché et le **régime** de responsabilité. Jamais « l'entreprise est responsable parce que le conseil aurait dû agir ».",
+   "source": "Cours, mise en perspective"
+  }
+ ]
+}
