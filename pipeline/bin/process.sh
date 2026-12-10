@@ -340,6 +340,8 @@ for entry in "${UES[@]}"; do
     key="$(echo "$ue-$(basename "$folder")" | tr ' /' '__')"
     num="$(chapter_number "$(basename "$folder")")"
     [ -z "$num" ] && num="$(chapter_number "$(basename "${pdfs[0]}")")"
+    # Not a chapter (e.g. "Cas synthèses"): exam cases are not a course, leave them alone.
+    [ -z "$num" ] && continue
 
     if [ "$has_fiche" = 1 ]; then
       if [ ! -f "$STATE/chapters/$key/manifest.tsv" ]; then
