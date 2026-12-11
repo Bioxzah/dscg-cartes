@@ -1,7 +1,7 @@
 @eyebrow DSCG · UE 4 · IFRS et consolidation · Chapitre 3
 @title Périmètre, pourcentages de contrôle et d'intérêts
 @lede Quelles sociétés entrent dans les comptes consolidés, et selon quelle méthode. Deux chiffres à ne jamais confondre : le pourcentage de contrôle (droits de vote, chaîne de contrôle exclusif) décide du périmètre et de la méthode ; le pourcentage d'intérêts (capital, produit des chaînes) répartit ensuite les capitaux propres. Chaque fois, la règle française (ANC 2020-01) puis la règle IFRS (IFRS 10, IFRS 11, IAS 28).
-@footer Fiche bâtie sur le cours de la prof (chapitre 3, version mise à jour) et ses exercices 1 à 3 du chapitre 3. Les solutions des exercices sont proposées par Claude : la prof n'a pas encore donné de corrigé. L'exercice 4 (groupe VLV) n'est pas repris : son organigramme n'a pas pu être lu.
+@footer Fiche bâtie sur le cours de la prof (chapitre 3, version mise à jour). Les exercices de la prof sont dans la rubrique Exercices.
 
 == 1 | t2 | controle-fr | Le contrôle en normes françaises
 -- box | Les trois étapes du chapitre | Que faut-il faire, dans l'ordre, pour chaque société de l'organigramme ? | *
@@ -173,34 +173,7 @@ Ex. FR sans les chaînes d'influence notable : 90 % × 70 % = **63 %**.
 Ex. IFRS : seule la chaîne de contrôle, **63 %** obligatoirement.
 trap: Le contrôle de M sur F3 est de **70 %** (via F1, contrôlée), pas 63 %. Les 30 % de F2 ne comptent pas pour le contrôle : F2 n'est que sous influence notable.
 
-== 7 | t1 | entrainement | Entraînement : les exercices de la prof
--- box | Exercice 1 : groupe Alice | Contrôle, nature et méthode (normes françaises) pour chaque société ?
-txt: Alice détient 42 % du capital de **Béa** (dont 20 % du capital en ADP sans droit de vote, aucune chez Alice), 50 % de **Cléa** (X a les 50 % restants, contrat de contrôle commun), 30 % de **Diana**, 10 % d'**Éléa**. Béa détient 70 % de **Fiona** ; Diana détient 90 % de **Garance**.
-txt: - **Béa** : 42 / 80 = **52,5 %** de droits de vote → contrôle exclusif → intégration globale (intérêts : 42 %).
-txt: - **Cléa** : 50 %, partagé avec X par contrat → contrôle conjoint → intégration proportionnelle.
-txt: - **Diana** : 30 % → influence notable → mise en équivalence.
-txt: - **Éléa** : 10 % → hors périmètre.
-txt: - **Fiona** : 70 % via Béa, contrôlée → contrôle exclusif → intégration globale (intérêts : 42 % × 70 % = 29,4 %).
-txt: - **Garance** : chaîne rompue (Diana n'est pas contrôlée) → **hors périmètre**.
-txt: IFRS : mêmes pourcentages (pas de droits de vote potentiels). Seule différence : Cléa, si c'est une **coentreprise**, est mise en équivalence.
-trap: Sur Béa, 42 % du capital donne **52,5 %** des votes : les ADP sans droit de vote sortent du dénominateur.
--- box | Exercice 2 : groupe MISTRAL | Contrôle, nature et méthode (normes françaises) pour chaque société ?
-txt: - **Tramontane** : 70 % → exclusif → globale. **Cers** : 60 % via Tramontane → exclusif → globale.
-txt: - **Bise** : 20 % via Cers (contrôlée) → influence notable → équivalence. Ses 10 % sur Tramontane ne comptent pas (Bise n'est pas contrôlée).
-txt: - **Ponan** : capital de 10 000 actions ordinaires + 10 000 ADP sans droit de vote ; MISTRAL a 6 000 ordinaires + 1 000 ADP. Les ADP **ne votent pas** : seules les 10 000 actions ordinaires comptent pour le contrôle, MISTRAL en a 6 000 → 6 000 / 10 000 = **60 %** → exclusif → globale. Intérêts (toutes les actions, ADP comprises) : (6 000 + 1 000) / 20 000 = **35 %**.
-txt: - **Autan** : 60 % → exclusif → globale. **Galerne** : 10 % direct + 20 % via Autan = **30 %** → influence notable → équivalence.
-txt: - **Sirocco** : 10 % → hors périmètre.
-trap: Ponan : 60 % de contrôle mais 35 % d'intérêts. Le contrôle compte les **votes**, les intérêts le **capital** (ADP comprises).
--- box | Exercice 3 : groupe LIRAN | Contrôle, nature et méthode (normes françaises) pour chaque société ?
-txt: - **Pivert** : 10 000 actions, dont 2 500 à vote double (aucune chez Liran) → 12 500 voix. Liran : 6 500 / 12 500 = **52 %** → exclusif → globale.
-txt: - **Promelle** 55 % et **Bernard** 60 % → exclusif → globale.
-txt: - **Urbin** : 30 % via Bernard, contrôle partagé avec deux autres groupes → conjoint → proportionnelle.
-txt: - **Moreau** : 57 % direct + 25 % via Pivert = **82 %** → exclusif → globale. Les 5 % d'Urbin ne comptent pas (Urbin n'est pas sous contrôle exclusif).
-txt: - **Rivoire** : 30 % via Promelle → influence notable → équivalence.
-txt: - **Saulzoir** : 25 % via Promelle + 35 % via Moreau = **60 %** → exclusif → globale.
-trap: Pivert : 65 % du capital ne donne que 52 % des voix, car les autres actionnaires ont des actions à vote double.
-
-== 8 | t2 | reciter | À réciter
+== 7 | t2 | reciter | À réciter
 -- compare | FR ou IFRS : ce qui change dans le chapitre | Normes françaises (ANC 2020-01) | IFRS (IFRS 10, 11, IAS 28)
 row: ① Définir le contrôle | **Trois formes** de contrôle exclusif : de **droit** (> 50 %), de **fait** (> 40 %, personne au-dessus), **contractuel** | **Trois critères cumulatifs** : **pouvoir**, **rendements** variables, **lien** entre les deux ;; on peut avoir le pouvoir sans majorité, ou la majorité sans pouvoir
 row: ② Obligations convertibles (droits de vote potentiels) | **Ignorées** | **Comptées** si convertibles **à tout moment**, au numérateur et au dénominateur

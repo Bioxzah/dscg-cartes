@@ -1,0 +1,101 @@
+@eyebrow DSCG · UE 4 · IFRS et consolidation · Chapitre 2 · Exercices
+@title Exercices : introduction à la consolidation
+@lede Les exercices de la prof du chapitre 2. Lis l'énoncé, cherche, puis ouvre le corrigé question par question. Le raisonnement commun : contrôle, cotation sur un marché réglementé, seuils, puis exemptions.
+@footer Énoncés : « Exercices Chapitre 2 introduction à la consolidation » de la prof. Les corrigés sont proposés par Claude : la prof n'a pas encore donné les siens. La question 5 de l'exercice 1 renvoie à des situations présentées dans un tableau qui n'a pas pu être lu dans le fichier.
+
+== 1 | t2 | ex1 | Exercice 1 : le groupe MISTRAL
+-- box | Énoncé | Obligation de consolider
+txt: MISTRAL détient **70 %** de TRAMONTANE (qui détient **60 %** de CERS), **60 %** d'AUTAN (qui détient **20 %** de GALERNE), **10 %** de SIROCCO et **10 %** de GALERNE. **Aucune** société du groupe n'est cotée sur un marché réglementé.
+graph: Mi@1.2,0 Si@0,0 Tr@0.4,1 Au@1.6,1 Ce@0.4,2 Ga@1.6,2 | Mi>Si 10 % | Mi>Tr 70 % | Mi>Au 60 % | Mi>Ga 10 % | Tr>Ce 60 % | Au>Ga 20 %
+txt: Travail demandé :
+txt: 1. Justifier l'obligation pour le groupe de présenter des comptes consolidés.
+txt: 2. Indiquer le référentiel à utiliser par le groupe.
+txt: 3. Indiquer les conditions entraînant l'obligation d'établir des comptes consolidés.
+txt: 4. Si l'une des sociétés du groupe était cotée sur un marché réglementé, quelles conséquences ?
+txt: 5. Indiquer dans chacune des situations proposées si le groupe doit consolider au titre de l'année N (tableau de situations non lisible dans le fichier).
+-- corrige | 1. Pourquoi le groupe doit-il consolider ?
+-- box | Réponse
+txt: **Étape 1, le contrôle** : MISTRAL contrôle exclusivement TRAMONTANE (70 %), AUTAN (60 %) et, à travers TRAMONTANE, CERS (60 %). Elle forme donc un **groupe** au sens de l'art. **L. 233-16 C. com.** : une société et les entreprises qu'elle contrôle.
+txt: **Étape 2, la cotation** : aucune société n'est cotée sur un marché réglementé, donc pas d'obligation automatique.
+txt: **Étape 3, les seuils** : l'obligation existe si l'ensemble dépasse **2 des 3 seuils** pendant **deux exercices consécutifs** (question 3).
+trap: Sans chiffres dans l'énoncé, conclus de façon **conditionnelle** : MISTRAL doit consolider **si** les seuils sont dépassés.
+-- fin
+-- corrige | 2. Quel référentiel ?
+-- box | Réponse
+txt: Groupe **non coté** : normes françaises, **règlement ANC 2020-01**, ou **IFRS sur option** (le Code de commerce dispense des règles françaises le groupe qui applique les IFRS adoptées par l'UE).
+txt: Les **comptes sociaux** de chaque société restent au **PCG**.
+-- fin
+-- corrige | 3. Les conditions de l'obligation
+-- flow | Faut-il établir des comptes consolidés ?
+step: Étape 1 | La société contrôle-t-elle exclusivement ou conjointement une ou plusieurs entreprises ? | Art. L. 233-16 C. com.
+out: nul | Si non | Pas de consolidation.
+next: Si oui
+step: Étape 2 | Ses titres sont-ils admis sur un marché réglementé ? | Règlement (CE) 1606/2002
+out: exe | Si oui | Comptes consolidés obligatoires, en IFRS.
+next: Si non
+step: Étape 3 | L'ensemble dépasse-t-il 2 des 3 seuils, deux exercices de suite ? | Art. L. 233-17 et D. 230-2 C. com.
+fact: **30 M€** total du bilan
+fact: **60 M€** chiffre d'affaires HT
+fact: **250** salariés
+out: blue | Si oui | Obligatoires : ANC 2020-01 ou IFRS sur option.
+out: nul | Si non | Pas d'obligation.
+trap: Les seuils se testent sur l'**ensemble contrôlé** (mère + filiales sous contrôle exclusif ou conjoint), sur les **deux derniers exercices**. Pense ensuite aux **exemptions** (sous-consolidation, intérêt négligeable).
+-- fin
+-- corrige | 4. Si une société du groupe était cotée sur un marché réglementé
+-- box | Réponse
+txt: **Plus de seuils** : la dispense liée à la taille ne joue pas quand une société à consolider a des titres admis sur un marché réglementé (art. L. 233-17 C. com.). Le groupe doit consolider.
+txt: **Référentiel** : si c'est la **mère** (MISTRAL) qui est cotée, ses comptes consolidés sont **obligatoirement en IFRS**. Si c'est une filiale qui a elle-même des filiales (TRAMONTANE), elle doit publier ses propres comptes consolidés en IFRS : la sous-consolidation ne lui est pas ouverte.
+txt: Les **comptes sociaux** restent au **PCG**.
+trap: Le cours de la prof ne traite que la cotation de la mère. Le cas d'une filiale cotée vient du Code de commerce : vérifie avec la prof jusqu'où aller à l'examen.
+-- fin
+-- corrige | 5. Les situations de l'année N
+-- box | Méthode, faute de tableau lisible
+txt: Pour chaque situation : regarde les **deux exercices précédents** (N−2 et N−1, jamais N), compte combien de seuils sont dépassés **chaque année**, et conclus.
+txt: - 2 seuils ou plus en N−2 **et** en N−1 : consolidation obligatoire en N.
+txt: - Un seul des deux exercices : pas d'obligation en N.
+trap: Les seuils actuels sont **30 M€ / 60 M€ / 250** (décret du 28 février 2024). Les anciens chiffres (24 M€ / 48 M€) traînent encore dans les manuels.
+-- fin
+
+== 2 | t3 | ex2 | Exercice 2 : Ramsay Santé
+-- box | Énoncé | Groupe coté
+txt: Le groupe **Ramsay Santé** exploite des cliniques en France et en Europe. Les actions de la société mère (holding) sont cotées sur **Euronext Paris**.
+txt: 1. La holding doit-elle établir des comptes consolidés en IFRS ?
+txt: 2. Dans quel référentiel établit-elle ses comptes sociaux ?
+-- corrige | 1. Comptes consolidés en IFRS ?
+-- box | Réponse
+txt: **Oui**. La holding **contrôle** des sociétés (les cliniques) : elle forme un groupe. Ses titres sont admis sur **Euronext Paris**, un **marché réglementé** : le règlement européen 1606/2002 l'oblige à établir ses comptes consolidés en **IFRS adoptées par l'UE**, **sans condition de seuils**.
+-- fin
+-- corrige | 2. Et ses comptes sociaux ?
+-- box | Réponse
+txt: Au **PCG** (règlement ANC 2014-03). En France, les IFRS ne concernent que les **comptes consolidés**.
+trap: Coté ou pas, une société française tient toujours ses comptes individuels au PCG.
+-- fin
+
+== 3 | t4 | ex3 | Exercice 3 : SA MODERNE D'IMPRESSION
+-- box | Énoncé | Cotation sur Euronext Growth
+txt: La SA « MODERNE D'IMPRESSION » détient des filiales partout en France. Elle est cotée sur **Euronext Growth**.
+txt: 1. Quels référentiels pour ses comptes individuels et consolidés ?
+txt: 2. Selon IFRS 10, quelles sont les deux exceptions où une mère n'a pas à présenter de comptes consolidés ?
+txt: 3. Les conditions sont-elles les mêmes en normes françaises ? Lesquelles ?
+-- corrige | 1. Quels référentiels ?
+-- box | Réponse
+txt: **Euronext Growth n'est pas un marché réglementé** : la société est traitée comme une société **non cotée**.
+txt: - **Comptes individuels** : **PCG**.
+txt: - **Comptes consolidés** : obligatoires si l'ensemble dépasse 2 des 3 seuils deux exercices de suite ; en **ANC 2020-01** ou en **IFRS sur option**.
+trap: Le piège de l'exercice : « cotée » ne veut pas dire « IFRS obligatoires ». Seul un **marché réglementé** (Euronext Paris) les impose.
+-- fin
+-- corrige | 2. Les deux exceptions d'IFRS 10
+-- box | Réponse
+txt: **① La mère intermédiaire**, si toutes ces conditions sont réunies :
+txt: - elle est elle-même filiale, et les autres propriétaires, **informés**, ne s'y opposent pas ;
+txt: - ses titres ne sont **pas négociés** sur un marché public, et aucune émission n'est en préparation ;
+txt: - sa propre mère publie des comptes consolidés **IFRS**.
+txt: **② L'entité d'investissement** (un fonds) : elle investit pour le rendement et évalue tout à la **juste valeur** ; ses filiales sont à la juste valeur, pas consolidées.
+-- fin
+-- corrige | 3. Et en normes françaises ?
+-- compare | Les exemptions : pas les mêmes conditions | Normes françaises | IFRS 10
+row: ① Mère déjà consolidée plus haut | **Sous-consolidation** (art. L. 233-17) ;; sa mère l'inclut dans des comptes consolidés **publiés** (pas forcément en IFRS) ;; pas d'opposition d'associés détenant **10 %** | **Mère intermédiaire** ;; sa mère publie en **IFRS** ;; **tous** les autres propriétaires informés ;; titres non négociés sur un marché public
+row: ② Cas propre au référentiel | **Intérêt négligeable** (art. L. 233-17-1) : **toutes** les filiales négligeables, seules et ensemble, justifié dans l'annexe | **Entité d'investissement**
+trap[FR ≠ IFRS]: Même idée pour ① (l'information existe déjà plus haut), mais IFRS 10 est plus exigeant. Pour ②, chaque référentiel a sa propre exemption : pas d'« intérêt négligeable » en IFRS, pas d'« entité d'investissement » en France.
+memo: Préalable commun : la mère n'est **pas cotée** sur un marché réglementé.
+-- fin

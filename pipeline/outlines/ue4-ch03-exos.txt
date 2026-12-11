@@ -1,0 +1,131 @@
+@eyebrow DSCG · UE 4 · IFRS et consolidation · Chapitre 3 · Exercices
+@title Exercices : périmètre, pourcentages de contrôle et d'intérêts
+@lede Les exercices de la prof du chapitre 3. Lis l'énoncé, cherche, puis ouvre le corrigé question par question. Méthode commune : pour chaque société, le pourcentage de contrôle (avec la chaîne), la nature du contrôle, puis la méthode.
+@footer Énoncés : « Exercices CHAP 3 pourcentage contrôle 2 » de la prof. Les corrigés sont proposés par Claude : la prof n'a pas encore donné les siens. L'exercice 4 (groupe VLV, participation circulaire) n'est pas repris : son organigramme est une image qui n'a pas pu être lue dans le fichier.
+
+== 1 | t2 | ex1 | Exercice 1 : le groupe Alice
+-- box | Énoncé | Pourcentage de contrôle et périmètre
+txt: La société **Alice** possède **42 %** des actions de **Béa**, dont **20 % du capital** est constitué d'actions à dividende prioritaire **sans droit de vote** ; les actions de Béa détenues par Alice ne sont **pas** privées du droit de vote.
+txt: Alice possède aussi **50 %** de **Cléa** (la société **X** en possède également 50 %), **30 %** de **Diana** et **10 %** d'**Éléa**. **Béa** possède **70 %** de **Fiona** ; **Diana** possède **90 %** de **Garance**.
+txt: Un **accord contractuel** prévoit l'exercice du contrôle sur l'activité de Cléa et liste les décisions essentielles qui exigent le consentement de tous les actionnaires participant au contrôle.
+graph: Al@1.2,0 Bé@0,1 Cl@0.8,1 Di@1.6,1 Él@2.6,0 Fi@0,2 X@0.8,2 Ga@1.6,2 | Al>Bé 42 % | Al>Cl 50 % | Al>Di 30 % | Al>Él 10 % | Bé>Fi 70 % | X>Cl 50 % | Di>Ga 90 %
+txt: Travail demandé :
+txt: 1. Définir le pourcentage de contrôle.
+txt: 2. Rappeler les deux référentiels existants en matière de comptes consolidés.
+txt: 3. Présenter l'organigramme du groupe avec les pourcentages de détention.
+txt: 4. Déterminer le pourcentage de contrôle d'Alice dans chaque société (normes françaises). Y a-t-il des différences en IFRS ?
+txt: 5. En déduire la nature du contrôle, le périmètre et la méthode de consolidation (normes françaises).
+-- corrige | 1. Définir le pourcentage de contrôle
+-- box | Définition
+txt: Le pourcentage de contrôle mesure les **droits de vote** dont la société mère dispose, **directement ou indirectement**, dans une société. Les droits de vote détenus par une filiale ne comptent que si la mère la **contrôle exclusivement** (sinon la chaîne est rompue).
+txt: Il sert à déterminer la **nature du contrôle**, donc l'entrée dans le **périmètre** et la **méthode** de consolidation.
+trap: Ne pas le confondre avec le **% d'intérêts**, qui mesure la part du **capital** (les droits financiers) et sert à partager les capitaux propres.
+-- fin
+-- corrige | 2. Les deux référentiels
+-- box | Réponse
+txt: - **Normes françaises** : Code de commerce et **règlement ANC 2020-01**.
+txt: - **Normes IFRS** adoptées par l'Union européenne : **IFRS 10** (contrôle), **IFRS 11** (partenariats), **IAS 28** (entreprises associées).
+memo: Cotée sur un marché réglementé : IFRS obligatoires. Sinon : ANC 2020-01, ou IFRS sur option.
+-- fin
+-- corrige | 3. L'organigramme
+-- box | Réponse
+txt: C'est le schéma de l'énoncé : Alice en tête ; Béa, Cléa, Diana et Éléa en dessous ; Fiona sous Béa, Garance sous Diana ; X à côté d'Alice dans Cléa.
+trap: Sur Béa, indique **42 % du capital** sur la flèche : les droits de vote se calculent à la question suivante.
+-- fin
+-- corrige | 4. Pourcentages de contrôle (normes françaises, puis IFRS)
+-- box | Le calcul qui piège : Béa
+txt: Les ADP **sans droit de vote** représentent 20 % du capital : seules **80 %** des actions votent.
+txt: Alice a 42 % du capital, que des actions qui votent : 42 / 80 = **52,5 %** des droits de vote.
+-- table | Pourcentage de contrôle d'Alice | Société | Calcul | % de contrôle
+| Béa | 42 / 80 | **52,5 %**
+| Cléa | Direct | **50 %**
+| Diana | Direct | **30 %**
+| Éléa | Direct | **10 %**
+| Fiona | Via Béa, contrôlée exclusivement : on reprend les 70 % | **70 %**
+| Garance | Via Diana, **non** contrôlée exclusivement : chaîne rompue | **0 %**
+trap[FR ≠ IFRS]: Ici, **aucune différence** de pourcentage : l'énoncé ne mentionne pas de droits de vote potentiels (obligations convertibles), seule source d'écart de calcul.
+-- fin
+-- corrige | 5. Nature du contrôle, périmètre et méthode (normes françaises)
+-- table | Synthèse | Société | Contrôle | Méthode
+| Béa | **52,5 %** : exclusif de droit (> 50 %) | Globale
+| Cléa | **50 %** : conjoint (avec X, contrat) | Proportionnelle
+| Diana | **30 %** : influence notable (≥ 20 %) | Équivalence
+| Éléa | **10 %** : aucun (< 20 %) | Exclue
+| Fiona | **70 %** : exclusif | Globale
+| Garance | **0 %** : chaîne rompue | Exclue
+memo: Périmètre : Alice (mère), Béa, Cléa, Diana, Fiona.
+trap[FR ≠ IFRS]: En IFRS, Cléa est un **partenariat**. Si c'est une **coentreprise** (droits sur l'actif net), elle est **mise en équivalence**, pas intégrée proportionnellement.
+trap: Garance est détenue à 90 %, mais par Diana, qui n'est que sous influence notable : Alice ne contrôle pas Garance.
+-- fin
+
+== 2 | t3 | ex2 | Exercice 2 : le groupe MISTRAL
+-- box | Énoncé | Pourcentage de contrôle et périmètre
+txt: MISTRAL détient **70 %** de **TRAMONTANE** (qui détient **60 %** de **CERS**), **60 %** d'**AUTAN** (qui détient **20 %** de **GALERNE**), **10 %** de **SIROCCO** et **10 %** de **GALERNE**. CERS détient **20 %** de **BISE**, qui détient **10 %** de TRAMONTANE.
+txt: **PONAN** : capital de **10 000 actions ordinaires** et **10 000 ADP sans droit de vote**. MISTRAL possède **6 000 actions ordinaires** et **1 000 ADP**.
+graph: Mi@1.2,0 Si@0,0 Tr@0.3,1 Po@1.05,1 Au@2.3,1 Bi@0,2 Ce@1.05,2 Ga@2.3,2 | Mi>Tr 70 % | Mi>Po (a) | Mi>Au 60 % | Mi>Si 10 % | Mi>Ga 10 % | Tr>Ce 60 % | Ce>Bi 20 % | Bi>Tr 10 % | Au>Ga 20 %
+txt: Travail demandé :
+txt: 1. Déterminer le pourcentage de contrôle de MISTRAL dans les différentes sociétés.
+txt: 2. En déduire la nature du contrôle, le périmètre et la méthode de consolidation (normes françaises).
+-- corrige | 1. Pourcentages de contrôle de MISTRAL
+-- box | Ponan : les ADP ne votent pas
+txt: Seules les **10 000 actions ordinaires** donnent des droits de vote ; MISTRAL en a **6 000**.
+txt: Contrôle : 6 000 / 10 000 = **60 %**.
+txt: Pour mémoire, les intérêts comptent tout le capital, ADP comprises : (6 000 + 1 000) / 20 000 = **35 %**.
+-- table | Pourcentage de contrôle de MISTRAL | Société | Calcul | % de contrôle
+| Tramontane | Direct | **70 %**
+| Cers | Via Tramontane, contrôlée : on reprend les 60 % | **60 %**
+| Bise | Via Cers, contrôlée : on reprend les 20 % | **20 %**
+| Ponan | 6 000 / 10 000 actions qui votent | **60 %**
+| Autan | Direct | **60 %**
+| Galerne | 10 % direct + 20 % via Autan, contrôlée | **30 %**
+| Sirocco | Direct | **10 %**
+trap: Les **10 % de Bise sur Tramontane** ne s'ajoutent pas : Bise n'est pas contrôlée exclusivement. Tramontane reste à 70 %.
+-- fin
+-- corrige | 2. Nature du contrôle, périmètre et méthode
+-- table | Synthèse | Société | Contrôle | Méthode
+| Tramontane | **70 %** : exclusif | Globale
+| Cers | **60 %** : exclusif | Globale
+| Bise | **20 %** : influence notable | Équivalence
+| Ponan | **60 %** : exclusif | Globale
+| Autan | **60 %** : exclusif | Globale
+| Galerne | **30 %** : influence notable | Équivalence
+| Sirocco | **10 %** : aucun | Exclue
+trap: Ponan : **60 %** de contrôle mais **35 %** d'intérêts. Le contrôle compte les **votes**, les intérêts le **capital**.
+memo: Galerne : deux petites lignes (10 % + 20 %) font une influence notable. Pense toujours à **additionner** les chaînes.
+-- fin
+
+== 3 | t4 | ex3 | Exercice 3 : le groupe LIRAN
+-- box | Énoncé | Pourcentage de contrôle et périmètre
+txt: SA LIRAN détient **55 %** de PROMELLE, **65 %** de PIVERT, **57 %** de MOREAU et **60 %** de BERNARD. PIVERT détient **25 %** de MOREAU. BERNARD détient **30 %** d'URBIN, qui détient **5 %** de MOREAU. PROMELLE détient **30 %** de RIVOIRE et **25 %** de SAULZOIR. MOREAU détient **35 %** de SAULZOIR.
+txt: **URBIN** est une filiale commune de gestion, contrôlée **conjointement** avec deux autres groupes.
+txt: **PIVERT** : capital de **10 000 actions**, dont **25 %** d'actions de préférence à **vote double**. LIRAN détient 65 % du capital et **aucune** action à vote double.
+graph: Li@1.6,0 Pr@0,1 Pi@0.95,1 Be@2.4,1 Mo@1.6,2 Ur@2.4,2 Ri@0,3 Sa@1,3 | Li>Pr 55 % | Li>Pi 65 % | Li>Mo 57 % | Li>Be 60 % | Pi>Mo 25 % | Be>Ur 30 % | Ur>Mo 5 % | Pr>Ri 30 % | Pr>Sa 25 % | Mo>Sa 35 %
+txt: Travail demandé :
+txt: 1. Déterminer le pourcentage de contrôle de LIRAN sur chacune des sociétés.
+txt: 2. En déduire la nature du contrôle, le périmètre et la méthode de consolidation (normes françaises).
+-- corrige | 1. Pourcentages de contrôle de LIRAN
+-- box | Pivert : le vote double des autres
+txt: 10 000 actions, dont 2 500 à vote double : 7 500 + 2 500 × 2 = **12 500 voix**.
+txt: LIRAN a 6 500 actions ordinaires : 6 500 / 12 500 = **52 %** des voix (pour 65 % du capital).
+-- table | Pourcentage de contrôle de LIRAN | Société | Calcul | % de contrôle
+| Promelle | Direct | **55 %**
+| Pivert | 6 500 / 12 500 | **52 %**
+| Bernard | Direct | **60 %**
+| Urbin | Via Bernard, contrôlée : on reprend les 30 % | **30 %**
+| Moreau | 57 % direct + 25 % via Pivert (contrôlée) ; les 5 % d'Urbin ne comptent pas | **82 %**
+| Rivoire | Via Promelle, contrôlée | **30 %**
+| Saulzoir | 25 % via Promelle + 35 % via Moreau, toutes deux contrôlées | **60 %**
+trap: Urbin n'est **pas** sous contrôle exclusif (contrôle conjoint) : ses 5 % sur Moreau sortent du calcul.
+-- fin
+-- corrige | 2. Nature du contrôle, périmètre et méthode
+-- table | Synthèse | Société | Contrôle | Méthode
+| Promelle | **55 %** : exclusif | Globale
+| Pivert | **52 %** : exclusif | Globale
+| Bernard | **60 %** : exclusif | Globale
+| Urbin | **30 %** : conjoint (avec deux autres groupes) | Proportionnelle
+| Moreau | **82 %** : exclusif | Globale
+| Rivoire | **30 %** : influence notable | Équivalence
+| Saulzoir | **60 %** : exclusif | Globale
+trap: Pivert : 65 % du capital ne donne que **52 %** des voix, car les **autres** actionnaires ont le vote double. Ça reste un contrôle exclusif.
+trap[FR ≠ IFRS]: En IFRS, Urbin est un **partenariat** : coentreprise → mise en équivalence ; activité conjointe → consolidation partielle.
+-- fin

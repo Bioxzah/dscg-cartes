@@ -1,0 +1,501 @@
+<title>Exercices : introduction à la consolidation</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout : chaque notion est une bande à trois colonnes fixes, Majeure | Mineure | Conclusion.
+   La position ne change jamais, pour que la mémoire spatiale aide. Une teinte par étape de la vie du contrat. */
+:root{
+  --bg:#f4f6fa; --surface:#ffffff; --ink:#172033; --muted:#566178; --line:#dce1ea; --wash:#eef1f6;
+  --s0:#44506a; --s0s:#e9ecf2;
+  --s1:#0b7a75; --s1s:#dff3f1;
+  --s2:#2a5bd7; --s2s:#e3ebfd;
+  --s3:#7440c4; --s3s:#efe6fb;
+  --s4:#33793a; --s4s:#e3f2e4;
+  --s5:#bf3350; --s5s:#fbe5ea;
+  --nul:#b3261e; --nuls:#fde7e5; --di:#8a5a00; --dis:#fdf0d0; --exe:#1f6f43; --exes:#def3e6; --cl:#5b3fb5; --cls:#ebe6fb;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+.wrap{max-width:1060px;margin:0 auto;padding-block:28px 96px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:36px}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--s2);outline-offset:2px;border-radius:4px}
+
+/* En-tête */
+.top{display:flex;flex-direction:column;gap:14px}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(34px,6vw,54px);line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+.lede{max-width:62ch;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;color:var(--muted)}
+
+/* Pastilles de sanction : la couleur dit la famille */
+.chip{display:inline-block;font-weight:700;font-size:13.5px;line-height:1.25;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.chip.nul{background:var(--nuls);color:var(--nul)}
+.chip.di{background:var(--dis);color:var(--di)}
+.chip.exe{background:var(--exes);color:var(--exe)}
+.chip.cl{background:var(--cls);color:var(--cl)}
+.art{font-family:var(--mono);font-size:12.5px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:1px 6px;white-space:nowrap}
+.stage:not(#arrets) .art{display:none}
+.core{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--h);border:1.5px solid var(--h);border-radius:4px;padding:1px 6px;white-space:nowrap}
+
+/* Parcours : les 4 questions */
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.path a{display:flex;flex-direction:column;gap:6px;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;border-top:5px solid var(--h)}
+.path b{font-family:var(--display);font-weight:600;font-size:17px;line-height:1.2}
+.path span{font-size:13.5px;color:var(--muted)}
+.path .no{color:var(--h);font-weight:700}
+
+/* Méthode */
+.method{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+.method li{padding:12px 14px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:4px;min-width:0}
+.method li:first-child{border-left:0}
+.method b{font-family:var(--display);font-weight:600;font-size:16px}
+.method span{font-size:13.5px;color:var(--muted)}
+.method i{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--muted)}
+
+/* Étapes */
+.stage{display:flex;flex-direction:column;gap:16px;--h:var(--s0);--hs:var(--s0s)}
+.t0{--h:var(--s0);--hs:var(--s0s)} .t1{--h:var(--s1);--hs:var(--s1s)} .t2{--h:var(--s2);--hs:var(--s2s)}
+.t3{--h:var(--s3);--hs:var(--s3s)} .t4{--h:var(--s4);--hs:var(--s4s)} .t5{--h:var(--s5);--hs:var(--s5s)}
+.stage>h2{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:800;font-size:clamp(24px,3.6vw,32px);letter-spacing:-.01em;line-height:1.1}
+.stage>h2 .n{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--h);color:var(--surface);font-size:20px}
+.stage>h2 small{font-family:var(--body);font-weight:400;font-size:14px;color:var(--muted);letter-spacing:0}
+
+/* Carte syllogisme */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.card>header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:14px 18px 0}
+.card h3{font-family:var(--display);font-weight:600;font-size:21px;line-height:1.2;margin-right:auto}
+.q{padding:6px 18px 14px;font-size:17px;color:var(--h);font-weight:700}
+.syl{display:grid;grid-template-columns:1.25fr 1fr 1fr;border-top:1px solid var(--line)}
+.zone{padding:14px 18px 16px;min-width:0;border-left:1px solid var(--line);position:relative}
+.zone:first-child{border-left:0}
+.zone h4{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.zone h4 b{color:var(--h);font-weight:500}
+.maj{background:var(--hs)}
+.zbody{display:flex;flex-direction:column;gap:8px}
+.zbody ul{display:flex;flex-direction:column;gap:6px}
+.check li{padding-left:26px;position:relative}
+.check li::before{content:"";position:absolute;left:0;top:.28em;width:15px;height:15px;border:2px solid var(--h);border-radius:3px}
+.dots li{padding-left:16px;position:relative}
+.dots li::before{content:"";position:absolute;left:2px;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--h)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.never{color:var(--muted);font-size:15px}
+.foot{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.ex,.trap,.memo{padding:10px 18px;font-size:15.5px}
+.ex+.trap,.ex+.memo,.trap+.memo,.memo+.ex,.memo+.trap,.trap+.ex{border-top:1px dashed var(--line)}
+.tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px;padding:1px 6px;border-radius:4px;background:var(--wash);color:var(--muted)}
+.trap .tag{background:var(--nuls);color:var(--nul)}
+.memo .tag{background:var(--hs);color:var(--h)}
+.memo b{font-family:var(--display);font-weight:800;letter-spacing:.04em;color:var(--h)}
+
+/* Tuiles */
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tiles.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tile h3{font-family:var(--display);font-weight:600;font-size:19px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.tile p{font-size:15.5px}
+
+/* Tableaux de comparaison */
+.tw{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+caption{caption-side:top;text-align:left;padding:12px 16px 10px;font-family:var(--display);font-weight:600;font-size:19px}
+th,td{text-align:left;vertical-align:top;padding:9px 14px;border-top:1px solid var(--line)}
+thead th{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);background:var(--hs)}
+tbody th{font-weight:700;min-width:8.5em;color:var(--h)}
+td .chip{margin:1px 0}
+td .art{margin-left:2px}
+
+.eg{font-size:14.5px;color:var(--muted)}
+.eg b{color:var(--h)}
+td.eg{font-size:14.5px;color:var(--muted);min-width:11em}
+.note{font-size:15.5px;color:var(--muted);max-width:75ch}
+.note b{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding-top:18px;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--muted)}
+footer a{text-decoration:underline;text-underline-offset:2px}
+
+/* Mode test : on cache la règle et la sanction, on récite, on touche pour vérifier */
+#toggle{position:fixed;z-index:20;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));font:700 16px var(--body);color:var(--surface);background:var(--ink);border:0;border-radius:999px;padding:12px 20px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#toggle[aria-pressed="true"]{background:var(--s5);color:var(--surface)}
+body.test .hideable{cursor:pointer}
+body.test .hideable:not(.shown)>.zbody{visibility:hidden}
+body.test .zone.hideable:not(.shown)::after{content:"Récite, puis touche pour vérifier";position:absolute;inset:38px 18px auto 18px;font-size:14.5px;color:var(--muted);border:1.5px dashed var(--h);border-radius:8px;padding:10px 12px;background:var(--surface)}
+body.test tbody tr{cursor:pointer}
+body.test tbody tr:not(.shown) td{color:transparent}
+body.test tbody tr:not(.shown) td *{visibility:hidden}
+body.test tbody tr:not(.shown) td{background:repeating-linear-gradient(135deg,transparent 0 7px,var(--wash) 7px 9px)}
+body.test .hid:not(.shown){cursor:pointer}
+body.test .hid:not(.shown) .v{visibility:hidden}
+.teststate{display:none}
+body.test .fout,body.test .ng-outs li,body.test .chain-case{cursor:pointer}body.test .fout:not(.shown) p{visibility:hidden}body.test .fout:not(.shown){background:repeating-linear-gradient(135deg,transparent 0 7px,var(--wash) 7px 9px)}body.test .ng-outs li:not(.shown) .chip,body.test .ng-outs li:not(.shown) .ng-why{visibility:hidden}body.test .ng-outs li:not(.shown){border:1.5px dashed var(--line);border-radius:8px;padding-bottom:6px}body.test .chain-case:not(.shown) .act,body.test .chain-case:not(.shown) .lbl.ok,body.test .chain-case:not(.shown) .lbl.ko{visibility:hidden}
+body.test .tl-row{cursor:pointer}body.test .tl-row:not(.shown) .tl-what{visibility:hidden}
+body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:14px;color:var(--muted)}
+
+@media (max-width:820px){
+  .path{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .method{grid-template-columns:1fr}
+  .method li{border-left:0;border-top:1px solid var(--line);flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+  .method li:first-child{border-top:0}
+  .syl{grid-template-columns:1fr}
+  .zone{border-left:0;border-top:1px solid var(--line)}
+  .zone:first-child{border-top:0}
+  .tiles,.tiles.two{grid-template-columns:1fr}
+  .tw table{min-width:620px}
+}
+@media (max-width:460px){ .path{grid-template-columns:1fr} }
+@media print{
+  #toggle,.teststate{display:none!important}
+  body{background:#fff;font-size:11.5pt}
+  .wrap{gap:18px;padding-block:0}
+  .card,.tile,.tw,.path a,.method{break-inside:avoid}
+  .stage>h2{break-after:avoid}
+  body.test .hideable>.zbody,body.test td *{visibility:visible!important}
+}
+.tile ul{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:3px;font-size:15.5px}.tile ul li::marker{color:var(--h)}
+.tw td ul{list-style:disc;padding-left:1.1em;margin:4px 0 0;display:flex;flex-direction:column;gap:4px}.tw td ul li::marker{color:var(--h)}
+.flow{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.flow figcaption{font-family:var(--display);font-weight:600;font-size:19px;margin-bottom:14px}
+.frow,.fnext{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:44px}
+.frow{align-items:stretch}
+.fstep{border:2px solid var(--h);border-radius:10px;overflow:hidden;background:var(--surface)}
+.fn{background:var(--h);color:var(--surface);font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px}
+.fq{padding:10px 12px 4px;font-weight:700}
+.ffacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 12px 6px}
+.ffacts li{background:var(--hs);border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.3;text-align:center}
+.ffacts li b{display:block;font-size:19px;color:var(--h);font-family:var(--display)}
+.fsrc{padding:0 12px 10px;font-size:13.5px;color:var(--muted);font-style:italic}
+.fouts{display:flex;flex-direction:column;justify-content:center;gap:10px}
+.fout{position:relative;border-radius:10px;padding:10px 12px;display:flex;gap:10px;align-items:baseline;border:1.5px solid currentColor}
+.fout::before{content:"";position:absolute;right:100%;top:50%;width:44px;height:2px;margin-top:-1px;background:currentColor}
+.fout::after{content:"";position:absolute;right:100%;top:50%;margin-top:-6px;border-left:9px solid currentColor;border-block:6px solid transparent}
+.fout p{color:var(--ink);font-size:15.5px}
+.fout.nul{background:var(--nuls);color:var(--nul)} .fout.exe{background:var(--exes);color:var(--exe)} .fout.blue{background:var(--s2s);color:var(--s2)}
+.fchip{font-family:var(--mono);font-weight:500;font-size:12px;border:1.5px solid currentColor;border-radius:6px;padding:1px 6px;white-space:nowrap;background:var(--surface)}
+.fnext>div{display:flex;flex-direction:column;align-items:center;padding-top:14px;color:var(--h);background:linear-gradient(currentColor,currentColor) center top/2px calc(100% - 8px) no-repeat}
+.fnext>div::after{content:"";margin-top:6px;border-top:9px solid currentColor;border-inline:6px solid transparent}
+.fnote{margin-top:16px;background:var(--wash);border-radius:10px;padding:10px 12px;font-size:15px}
+@media (max-width:640px){
+  .frow,.fnext{grid-template-columns:1fr}
+  .fouts{margin-top:20px}
+  .fout::before,.fout::after{display:none}
+  .fout:first-child::before{display:block;right:auto;left:31px;top:auto;bottom:100%;width:2px;height:20px;margin:0 0 1px}
+  .fout:first-child::after{display:block;right:auto;left:26px;top:auto;bottom:100%;margin:0;border:0;border-top:9px solid currentColor;border-inline:6px solid transparent}
+}
+@media print{.flow{break-inside:avoid}}
+.tile .use{margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted)}.tile .use b{color:var(--h);font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-right:6px}.core.soft{color:var(--muted);border-color:var(--line)}
+</style>
+
+<style>
+.graph{display:block;max-width:100%;height:auto;margin:6px auto 2px;overflow:visible}
+.graph path{fill:none;stroke:var(--h);stroke-width:2}
+.graph polygon{fill:var(--h)}
+.graph circle{fill:var(--surface);stroke:var(--h);stroke-width:2}
+.graph circle.mother{fill:var(--hs)}
+.graph text{font-family:var(--display);font-weight:600;font-size:16px;text-anchor:middle;fill:var(--ink)}
+.graph text.lb{font-family:var(--mono);font-weight:500;font-size:12px;fill:var(--muted)}
+</style>
+<style>
+.flow{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.flow figcaption{font-family:var(--display);font-weight:600;font-size:19px;margin-bottom:14px}
+.frow,.fnext{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:44px}
+.frow{align-items:stretch}
+.fstep{border:2px solid var(--h);border-radius:10px;overflow:hidden;background:var(--surface)}
+.fn{background:var(--h);color:var(--surface);font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px}
+.fq{padding:10px 12px 4px;font-weight:700}
+.ffacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 12px 6px}
+.ffacts li{background:var(--hs);border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.3;text-align:center}
+.ffacts li b{display:block;font-size:19px;color:var(--h);font-family:var(--display)}
+.fsrc{padding:0 12px 10px;font-size:13.5px;color:var(--muted);font-style:italic}
+.fouts{display:flex;flex-direction:column;justify-content:center;gap:10px}
+.fout{position:relative;border-radius:10px;padding:10px 12px;display:flex;gap:10px;align-items:baseline;border:1.5px solid currentColor}
+.fout::before{content:"";position:absolute;right:100%;top:50%;width:44px;height:2px;margin-top:-1px;background:currentColor}
+.fout::after{content:"";position:absolute;right:100%;top:50%;margin-top:-6px;border-left:9px solid currentColor;border-block:6px solid transparent}
+.fout p{color:var(--ink);font-size:15.5px}
+.fout.nul{background:var(--nuls);color:var(--nul)} .fout.exe{background:var(--exes);color:var(--exe)} .fout.blue{background:var(--s2s);color:var(--s2)}
+.fchip{font-family:var(--mono);font-weight:500;font-size:12px;border:1.5px solid currentColor;border-radius:6px;padding:1px 6px;white-space:nowrap;background:var(--surface)}
+.fnext>div{display:flex;flex-direction:column;align-items:center;padding-top:14px;color:var(--h);background:linear-gradient(currentColor,currentColor) center top/2px calc(100% - 8px) no-repeat}
+.fnext>div::after{content:"";margin-top:6px;border-top:9px solid currentColor;border-inline:6px solid transparent}
+.fnote{margin-top:16px;background:var(--wash);border-radius:10px;padding:10px 12px;font-size:15px}
+@media (max-width:640px){
+  .frow,.fnext{grid-template-columns:1fr}
+  .fouts{margin-top:20px}
+  .fout::before,.fout::after{display:none}
+  .fout:first-child::before{display:block;right:auto;left:31px;top:auto;bottom:100%;width:2px;height:20px;margin:0 0 1px}
+  .fout:first-child::after{display:block;right:auto;left:26px;top:auto;bottom:100%;margin:0;border:0;border-top:9px solid currentColor;border-inline:6px solid transparent}
+}
+@media print{.flow{break-inside:avoid}}
+</style>
+<style>
+.box .bbody{padding:4px 18px 16px;display:flex;flex-direction:column;gap:8px}
+.box .blist{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:4px}
+.box .blist li::marker{color:var(--h)}
+.zbody ul:not(.check){list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:4px;margin-top:4px}
+.zbody ul:not(.check) li::marker{color:var(--h)}
+.tile ul{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:3px;font-size:15px}
+.tile ul li::marker{color:var(--h)}
+.tile ul+p{margin-top:8px}
+@media (max-width:760px){.tw table:not(:has(tr>:nth-child(3))){min-width:0}}
+</style>
+<style>
+.compare{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.compare figcaption{font-family:var(--display);font-weight:600;font-size:19px;margin-bottom:14px}
+.cgrid{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr) minmax(0,1fr);gap:10px}
+.ctop{font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--h);padding:0 4px;align-self:end}
+.crow{font-family:var(--display);font-weight:600;font-size:16px;line-height:1.3;color:var(--h);padding:12px 12px;border-left:4px solid var(--h);background:var(--hs);border-radius:0 10px 10px 0}
+.ccell{border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.ccol{display:none}
+.chead{font-weight:700;font-size:16.5px}
+.cchecks{display:flex;flex-direction:column;gap:4px;font-size:15px}
+.cchecks li{padding-left:24px;position:relative}
+.cchecks li::before{content:"";position:absolute;left:2px;top:.35em;width:13px;height:13px;border:1.5px solid var(--h);border-radius:3px}
+.cchecks li::after{content:"";position:absolute;left:6px;top:calc(.35em + 2px);width:4px;height:7px;border:solid var(--h);border-width:0 2px 2px 0;transform:rotate(45deg)}
+@media (max-width:640px){
+  .cgrid{grid-template-columns:1fr}
+  .ccorner,.ctop{display:none}
+  .crow{margin-top:8px}
+  .ccol{display:block;font-family:var(--mono);font-weight:500;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+}
+@media print{.compare{break-inside:avoid}}
+</style>
+<style>
+.corr{background:var(--surface);border:1.5px solid var(--h);border-radius:12px;overflow:hidden}
+.corr>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;min-height:44px}
+.corr>summary::-webkit-details-marker{display:none}
+.corr .cq{font-family:var(--display);font-weight:600;font-size:16.5px;line-height:1.3}
+.corr .cbtn{flex:none;font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.04em;color:var(--h);border:1.5px solid var(--h);border-radius:8px;padding:6px 10px;background:var(--hs)}
+.corr[open] .cbtn{font-size:0}
+.corr[open] .cbtn::after{content:"Masquer";font-size:12px}
+.corr[open]>summary{border-bottom:1px solid var(--line);background:var(--hs)}
+.cbody{padding:14px 12px 16px;display:flex;flex-direction:column;gap:14px}
+#toggle{display:none}
+.cbody .tw table{min-width:0;font-size:14px}
+.cbody .tw th,.cbody .tw td{padding:8px 5px;hyphens:auto;overflow-wrap:break-word}
+@media (max-width:520px){.cbody{padding:12px 8px 14px}}
+.cbody .tw tr>:last-child{min-width:7.6em;hyphens:manual}
+.cbody .tw tr>:first-child{hyphens:manual}
+@media print{.corr .cbtn{display:none}.corr>summary{border-bottom:1px solid var(--line)}}
+</style>
+<div class="wrap">
+
+<header class="top">
+  <p class="eyebrow">DSCG · UE 4 · IFRS et consolidation · Chapitre 2 · Exercices</p>
+  <h1>Exercices : introduction à la consolidation</h1>
+  <p class="lede">Les exercices de la prof du chapitre 2. Lis l'énoncé, cherche, puis ouvre le corrigé question par question. Le raisonnement commun : contrôle, cotation sur un marché réglementé, seuils, puis exemptions.</p>
+</header>
+
+<section class="stage t2" id="ex1">
+  <h2><span class="n">1</span>Exercice 1 : le groupe MISTRAL</h2>
+  <article class="card box">
+    <header><h3>Énoncé</h3></header>
+    <p class="q">Obligation de consolider</p>
+    <div class="bbody"><p>MISTRAL détient <b>70 %</b> de TRAMONTANE (qui détient <b>60 %</b> de CERS), <b>60 %</b> d'AUTAN (qui détient <b>20 %</b> de GALERNE), <b>10 %</b> de SIROCCO et <b>10 %</b> de GALERNE. <b>Aucune</b> société du groupe n'est cotée sur un marché réglementé.</p><svg class="graph" viewBox="0 0 261.20000000000005 236" width="261.20000000000005" height="236" role="img" aria-label="Mi détient Si à 10 %, Mi détient Tr à 70 %, Mi détient Au à 60 %, Mi détient Ga à 10 %, Tr détient Ce à 60 %, Au détient Ga à 20 %"><path d="M147.4 34.0 Q101.2 34.0 57.0 34.0"/><polygon points="55.0,34.0 64.0,29.5 64.0,38.5"/><text class="lb" x="101.7" y="49.0">10 %</text><path d="M153.1 48.4 Q123.6 76.0 95.6 102.3"/><polygon points="94.1,103.6 97.6,94.2 103.8,100.8"/><text class="lb" x="138.0" y="94.7">70 %</text><path d="M178.3 52.5 Q190.8 76.0 202.4 97.7"/><polygon points="203.3,99.5 195.1,93.6 203.1,89.4"/><text class="lb" x="211.2" y="68.6">60 %</text><path d="M173.8 54.3 Q190.8 118.0 207.3 179.8"/><polygon points="207.8,181.7 201.1,174.2 209.8,171.9"/><text class="lb" x="214.4" y="115.2">10 %</text><path d="M78.8 139.0 Q78.8 160.0 78.8 179.0"/><polygon points="78.8,181.0 74.3,172.0 83.3,172.0"/><text class="lb" x="103.8" y="163.5">60 %</text><path d="M213.2 139.0 Q213.2 160.0 213.2 179.0"/><polygon points="213.2,181.0 208.7,172.0 217.7,172.0"/><text class="lb" x="238.2" y="163.5">20 %</text><circle class="mother" cx="168.4" cy="34" r="21"/><text x="168.4" y="39">Mi</text><circle class="" cx="34" cy="34" r="21"/><text x="34" y="39">Si</text><circle class="" cx="78.80000000000001" cy="118" r="21"/><text x="78.80000000000001" y="123">Tr</text><circle class="" cx="213.20000000000002" cy="118" r="21"/><text x="213.20000000000002" y="123">Au</text><circle class="" cx="78.80000000000001" cy="202" r="21"/><text x="78.80000000000001" y="207">Ce</text><circle class="" cx="213.20000000000002" cy="202" r="21"/><text x="213.20000000000002" y="207">Ga</text></svg><p>Travail demandé :</p><p>1. Justifier l'obligation pour le groupe de présenter des comptes consolidés.</p><p>2. Indiquer le référentiel à utiliser par le groupe.</p><p>3. Indiquer les conditions entraînant l'obligation d'établir des comptes consolidés.</p><p>4. Si l'une des sociétés du groupe était cotée sur un marché réglementé, quelles conséquences ?</p><p>5. Indiquer dans chacune des situations proposées si le groupe doit consolider au titre de l'année N (tableau de situations non lisible dans le fichier).</p></div>
+    
+  </article>
+
+  <details class="corr"><summary><span class="cq">1. Pourquoi le groupe doit-il consolider ?</span><span class="cbtn">Voir le corrigé</span></summary><div class="cbody" lang="fr">
+
+  <article class="card box">
+    <header><h3>Réponse</h3></header>
+    
+    <div class="bbody"><p><b>Étape 1, le contrôle</b> : MISTRAL contrôle exclusivement TRAMONTANE (70 %), AUTAN (60 %) et, à travers TRAMONTANE, CERS (60 %). Elle forme donc un <b>groupe</b> au sens de l'art. <b>L. 233-16 C. com.</b> : une société et les entreprises qu'elle contrôle.</p><p><b>Étape 2, la cotation</b> : aucune société n'est cotée sur un marché réglementé, donc pas d'obligation automatique.</p><p><b>Étape 3, les seuils</b> : l'obligation existe si l'ensemble dépasse <b>2 des 3 seuils</b> pendant <b>deux exercices consécutifs</b> (question 3).</p></div>
+    <div class="foot"><p class="trap"><span class="tag">Piège</span>Sans chiffres dans l'énoncé, conclus de façon <b>conditionnelle</b> : MISTRAL doit consolider <b>si</b> les seuils sont dépassés.</p></div>
+  </article>
+
+  </div></details>
+
+  <details class="corr"><summary><span class="cq">2. Quel référentiel ?</span><span class="cbtn">Voir le corrigé</span></summary><div class="cbody" lang="fr">
+
+  <article class="card box">
+    <header><h3>Réponse</h3></header>
+    
+    <div class="bbody"><p>Groupe <b>non coté</b> : normes françaises, <b>règlement ANC 2020-01</b>, ou <b>IFRS sur option</b> (le Code de commerce dispense des règles françaises le groupe qui applique les IFRS adoptées par l'UE).</p><p>Les <b>comptes sociaux</b> de chaque société restent au <b>PCG</b>.</p></div>
+    
+  </article>
+
+  </div></details>
+
+  <details class="corr"><summary><span class="cq">3. Les conditions de l'obligation</span><span class="cbtn">Voir le corrigé</span></summary><div class="cbody" lang="fr">
+
+  <figure class="flow">
+    <figcaption>Faut-il établir des comptes consolidés ?</figcaption>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 1</p><p class="fq">La société contrôle-t-elle exclusivement ou conjointement une ou plusieurs entreprises ?</p><p class="fsrc">Art. L. 233-16 C. com.</p></div>
+      <div class="fouts"><div class="fout nul"><span class="fchip">Si non</span><p>Pas de consolidation.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si oui</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 2</p><p class="fq">Ses titres sont-ils admis sur un marché réglementé ?</p><p class="fsrc">Règlement (CE) 1606/2002</p></div>
+      <div class="fouts"><div class="fout exe"><span class="fchip">Si oui</span><p>Comptes consolidés obligatoires, en IFRS.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si non</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 3</p><p class="fq">L'ensemble dépasse-t-il 2 des 3 seuils, deux exercices de suite ?</p><ul class="ffacts"><li><b>30 M€</b> total du bilan</li><li><b>60 M€</b> chiffre d'affaires HT</li><li><b>250</b> salariés</li></ul><p class="fsrc">Art. L. 233-17 et D. 230-2 C. com.</p></div>
+      <div class="fouts"><div class="fout blue"><span class="fchip">Si oui</span><p>Obligatoires : ANC 2020-01 ou IFRS sur option.</p></div><div class="fout nul"><span class="fchip">Si non</span><p>Pas d'obligation.</p></div></div>
+    </div>
+    
+  </figure>
+  <div class="card"><div class="foot"><p class="trap"><span class="tag">Piège</span>Les seuils se testent sur l'<b>ensemble contrôlé</b> (mère + filiales sous contrôle exclusif ou conjoint), sur les <b>deux derniers exercices</b>. Pense ensuite aux <b>exemptions</b> (sous-consolidation, intérêt négligeable).</p></div></div>
+
+  </div></details>
+
+  <details class="corr"><summary><span class="cq">4. Si une société du groupe était cotée sur un marché réglementé</span><span class="cbtn">Voir le corrigé</span></summary><div class="cbody" lang="fr">
+
+  <article class="card box">
+    <header><h3>Réponse</h3></header>
+    
+    <div class="bbody"><p><b>Plus de seuils</b> : la dispense liée à la taille ne joue pas quand une société à consolider a des titres admis sur un marché réglementé (art. L. 233-17 C. com.). Le groupe doit consolider.</p><p><b>Référentiel</b> : si c'est la <b>mère</b> (MISTRAL) qui est cotée, ses comptes consolidés sont <b>obligatoirement en IFRS</b>. Si c'est une filiale qui a elle-même des filiales (TRAMONTANE), elle doit publier ses propres comptes consolidés en IFRS : la sous-consolidation ne lui est pas ouverte.</p><p>Les <b>comptes sociaux</b> restent au <b>PCG</b>.</p></div>
+    <div class="foot"><p class="trap"><span class="tag">Piège</span>Le cours de la prof ne traite que la cotation de la mère. Le cas d'une filiale cotée vient du Code de commerce : vérifie avec la prof jusqu'où aller à l'examen.</p></div>
+  </article>
+
+  </div></details>
+
+  <details class="corr"><summary><span class="cq">5. Les situations de l'année N</span><span class="cbtn">Voir le corrigé</span></summary><div class="cbody" lang="fr">
+
+  <article class="card box">
+    <header><h3>Méthode, faute de tableau lisible</h3></header>
+    
+    <div class="bbody"><p>Pour chaque situation : regarde les <b>deux exercices précédents</b> (N−2 et N−1, jamais N), compte combien de seuils sont dépassés <b>chaque année</b>, et conclus.</p><ul class="blist"><li>2 seuils ou plus en N−2 <b>et</b> en N−1 : consolidation obligatoire en N.</li><li>Un seul des deux exercices : pas d'obligation en N.</li></ul></div>
+    <div class="foot"><p class="trap"><span class="tag">Piège</span>Les seuils actuels sont <b>30 M€ / 60 M€ / 250</b> (décret du 28 février 2024). Les anciens chiffres (24 M€ / 48 M€) traînent encore dans les manuels.</p></div>
+  </article>
+
+  </div></details>
+</section>
+
+<section class="stage t3" id="ex2">
+  <h2><span class="n">2</span>Exercice 2 : Ramsay Santé</h2>
+  <article class="card box">
+    <header><h3>Énoncé</h3></header>
+    <p class="q">Groupe coté</p>
+    <div class="bbody"><p>Le groupe <b>Ramsay Santé</b> exploite des cliniques en France et en Europe. Les actions de la société mère (holding) sont cotées sur <b>Euronext Paris</b>.</p><p>1. La holding doit-elle établir des comptes consolidés en IFRS ?</p><p>2. Dans quel référentiel établit-elle ses comptes sociaux ?</p></div>
+    
+  </article>
+
+  <details class="corr"><summary><span class="cq">1. Comptes consolidés en IFRS ?</span><span class="cbtn">Voir le corrigé</span></summary><div class="cbody" lang="fr">
+
+  <article class="card box">
+    <header><h3>Réponse</h3></header>
+    
+    <div class="bbody"><p><b>Oui</b>. La holding <b>contrôle</b> des sociétés (les cliniques) : elle forme un groupe. Ses titres sont admis sur <b>Euronext Paris</b>, un <b>marché réglementé</b> : le règlement européen 1606/2002 l'oblige à établir ses comptes consolidés en <b>IFRS adoptées par l'UE</b>, <b>sans condition de seuils</b>.</p></div>
+    
+  </article>
+
+  </div></details>
+
+  <details class="corr"><summary><span class="cq">2. Et ses comptes sociaux ?</span><span class="cbtn">Voir le corrigé</span></summary><div class="cbody" lang="fr">
+
+  <article class="card box">
+    <header><h3>Réponse</h3></header>
+    
+    <div class="bbody"><p>Au <b>PCG</b> (règlement ANC 2014-03). En France, les IFRS ne concernent que les <b>comptes consolidés</b>.</p></div>
+    <div class="foot"><p class="trap"><span class="tag">Piège</span>Coté ou pas, une société française tient toujours ses comptes individuels au PCG.</p></div>
+  </article>
+
+  </div></details>
+</section>
+
+<section class="stage t4" id="ex3">
+  <h2><span class="n">3</span>Exercice 3 : SA MODERNE D'IMPRESSION</h2>
+  <article class="card box">
+    <header><h3>Énoncé</h3></header>
+    <p class="q">Cotation sur Euronext Growth</p>
+    <div class="bbody"><p>La SA « MODERNE D'IMPRESSION » détient des filiales partout en France. Elle est cotée sur <b>Euronext Growth</b>.</p><p>1. Quels référentiels pour ses comptes individuels et consolidés ?</p><p>2. Selon IFRS 10, quelles sont les deux exceptions où une mère n'a pas à présenter de comptes consolidés ?</p><p>3. Les conditions sont-elles les mêmes en normes françaises ? Lesquelles ?</p></div>
+    
+  </article>
+
+  <details class="corr"><summary><span class="cq">1. Quels référentiels ?</span><span class="cbtn">Voir le corrigé</span></summary><div class="cbody" lang="fr">
+
+  <article class="card box">
+    <header><h3>Réponse</h3></header>
+    
+    <div class="bbody"><p><b>Euronext Growth n'est pas un marché réglementé</b> : la société est traitée comme une société <b>non cotée</b>.</p><ul class="blist"><li><b>Comptes individuels</b> : <b>PCG</b>.</li><li><b>Comptes consolidés</b> : obligatoires si l'ensemble dépasse 2 des 3 seuils deux exercices de suite ; en <b>ANC 2020-01</b> ou en <b>IFRS sur option</b>.</li></ul></div>
+    <div class="foot"><p class="trap"><span class="tag">Piège</span>Le piège de l'exercice : « cotée » ne veut pas dire « IFRS obligatoires ». Seul un <b>marché réglementé</b> (Euronext Paris) les impose.</p></div>
+  </article>
+
+  </div></details>
+
+  <details class="corr"><summary><span class="cq">2. Les deux exceptions d'IFRS 10</span><span class="cbtn">Voir le corrigé</span></summary><div class="cbody" lang="fr">
+
+  <article class="card box">
+    <header><h3>Réponse</h3></header>
+    
+    <div class="bbody"><p><b>① La mère intermédiaire</b>, si toutes ces conditions sont réunies :</p><ul class="blist"><li>elle est elle-même filiale, et les autres propriétaires, <b>informés</b>, ne s'y opposent pas ;</li><li>ses titres ne sont <b>pas négociés</b> sur un marché public, et aucune émission n'est en préparation ;</li><li>sa propre mère publie des comptes consolidés <b>IFRS</b>.</li></ul><p><b>② L'entité d'investissement</b> (un fonds) : elle investit pour le rendement et évalue tout à la <b>juste valeur</b> ; ses filiales sont à la juste valeur, pas consolidées.</p></div>
+    
+  </article>
+
+  </div></details>
+
+  <details class="corr"><summary><span class="cq">3. Et en normes françaises ?</span><span class="cbtn">Voir le corrigé</span></summary><div class="cbody" lang="fr">
+
+  <figure class="compare">
+    <figcaption>Les exemptions : pas les mêmes conditions</figcaption>
+    <div class="cgrid">
+      <div class="ccorner"></div><div class="ctop">Normes françaises</div><div class="ctop">IFRS 10</div>
+      <div class="crow">① Mère déjà consolidée plus haut</div><div class="ccell"><p class="ccol">Normes françaises</p><p class="chead"><b>Sous-consolidation</b> (art. L. 233-17)</p><ul class="cchecks"><li>sa mère l'inclut dans des comptes consolidés <b>publiés</b> (pas forcément en IFRS)</li><li>pas d'opposition d'associés détenant <b>10 %</b></li></ul></div><div class="ccell"><p class="ccol">IFRS 10</p><p class="chead"><b>Mère intermédiaire</b></p><ul class="cchecks"><li>sa mère publie en <b>IFRS</b></li><li><b>tous</b> les autres propriétaires informés</li><li>titres non négociés sur un marché public</li></ul></div>
+      <div class="crow">② Cas propre au référentiel</div><div class="ccell"><p class="ccol">Normes françaises</p><p class="chead"><b>Intérêt négligeable</b> (art. L. 233-17-1) : <b>toutes</b> les filiales négligeables, seules et ensemble, justifié dans l'annexe</p></div><div class="ccell"><p class="ccol">IFRS 10</p><p class="chead"><b>Entité d'investissement</b></p></div>
+    </div>
+  </figure>
+  <div class="card"><div class="foot"><p class="trap"><span class="tag">FR ≠ IFRS</span>Même idée pour ① (l'information existe déjà plus haut), mais IFRS 10 est plus exigeant. Pour ②, chaque référentiel a sa propre exemption : pas d'« intérêt négligeable » en IFRS, pas d'« entité d'investissement » en France.</p><p class="memo"><span class="tag">Mémo</span>Préalable commun : la mère n'est <b>pas cotée</b> sur un marché réglementé.</p></div></div>
+
+  </div></details>
+</section>
+
+<footer>
+  <p>Énoncés : « Exercices Chapitre 2 introduction à la consolidation » de la prof. Les corrigés sont proposés par Claude : la prof n'a pas encore donné les siens. La question 5 de l'exercice 1 renvoie à des situations présentées dans un tableau qui n'a pas pu être lu dans le fichier.</p>
+</footer>
+
+</div>
+
+<button id="toggle" type="button" aria-pressed="false">Me tester</button>
+<p class="teststate" aria-live="polite">Récite la règle et la sanction, puis touche la zone pour vérifier.</p>
+
+<script>
+(function(){
+  var btn=document.getElementById('toggle');
+  function reveal(el){ el.classList.add('shown'); }
+  btn.addEventListener('click',function(){
+    var on=!document.body.classList.contains('test');
+    document.body.classList.toggle('test',on);
+    btn.setAttribute('aria-pressed',on?'true':'false');
+    btn.textContent=on?'Tout afficher':'Me tester';
+    document.querySelectorAll('.shown').forEach(function(e){e.classList.remove('shown')});
+    document.querySelectorAll('.hideable, tbody tr, .fout, .ng-outs li, .chain-case, .tl-row').forEach(function(e){
+      if(on){e.setAttribute('tabindex','0')}else{e.removeAttribute('tabindex')}
+    });
+  });
+  document.addEventListener('click',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    var t=ev.target.closest('.hideable, tbody tr, .fout, .ng-outs li, .chain-case, .tl-row');
+    if(t)reveal(t);
+  });
+  document.addEventListener('keydown',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    if(ev.key!=='Enter'&&ev.key!==' ')return;
+    var t=ev.target.closest&&ev.target.closest('.hideable, tbody tr, .fout, .ng-outs li, .chain-case, .tl-row');
+    if(t&&t===ev.target){ev.preventDefault();reveal(t)}
+  });
+})();
+</script>

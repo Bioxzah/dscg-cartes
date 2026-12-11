@@ -1,0 +1,231 @@
+@eyebrow DSCG · UE 4 · IFRS et consolidation · Chapitre 1 · Exercices
+@title Exercices : normalisation et cadre conceptuel IFRS
+@lede Les exercices de la prof du chapitre 1. Lis l'énoncé, cherche, puis ouvre le corrigé question par question. Beaucoup de questions sont rédactionnelles : le corrigé donne le plan et les mots-clés attendus.
+@footer Énoncés : « Exercices cadre conceptuel IFRS - V2 » de la prof. Les corrigés sont proposés par Claude, à partir du cours de la prof : elle n'a pas encore donné les siens.
+
+== 1 | t0 | ex1 | Exercice 1 : la normalisation comptable internationale
+-- box | Énoncé | Questions de cours
+txt: 1. En quoi consiste la normalisation comptable internationale et quel est son objectif ?
+txt: 2. Quel organisme en est chargé aujourd'hui, et depuis quand ?
+txt: 3. Quel organisme avant, et pourquoi ce changement ?
+txt: 4. Quelle est la structure de l'IASB, avec le rôle de chaque organe ?
+txt: 5. Comment s'appellent les anciennes et les actuelles normes ?
+txt: 6. Quelle est la procédure d'adoption dans l'UE ?
+txt: 7. Quelles entreprises doivent appliquer les IFRS à leurs comptes consolidés ?
+-- corrige | 1. Normalisation internationale : définition et objectif
+-- box | Réponse
+txt: Élaborer des **règles comptables communes** à plusieurs pays.
+txt: **Objectif** : une information financière **comparable** et **transparente** d'un pays à l'autre, utile aux **investisseurs** sur des marchés de capitaux mondialisés.
+-- fin
+-- corrige | 2. et 3. De l'IASC à l'IASB
+-- table | Deux organismes | Organisme | Période | À retenir
+| **IASC** | 1973 à 2001 | Créé par des organisations comptables nationales. Normes **IAS**, d'application **volontaire**, avec **peu de pouvoir**.
+| **IASB** | Depuis **2001** | Organisme **privé et indépendant**, à Londres, sous la Fondation IFRS. Normes **IFRS**.
+memo[Pourquoi le changement]: L'IASC manquait d'**indépendance** et d'**autorité** : ses normes n'étaient pas imposées. L'IASB, plus indépendant, devait produire des normes acceptées par les marchés et les régulateurs, ce qui a permis l'adoption européenne de 2005.
+-- fin
+-- corrige | 4. La structure de la Fondation IFRS
+-- table | Qui fait quoi | Organe | Rôle
+| Monitoring Board | Autorités publiques (Commission européenne, SEC…) : veille à l'intérêt général, approuve la nomination des trustees.
+| Fondation IFRS (22 trustees) | Stratégie, financement, nomination des membres de l'IASB et de l'IFRIC.
+| **IASB** (14 membres) | Élabore et adopte les normes IFRS, après consultation publique.
+| ISSB | Normes de durabilité (IFRS S1, S2).
+| **IFRIC** | Interprétations, de même valeur que les normes une fois approuvées par l'IASB.
+| Advisory Council, ASAF | Conseil stratégique ; lien avec les normalisateurs nationaux.
+-- fin
+-- corrige | 5. Les noms des normes
+-- box | Réponse
+txt: - **IAS** (International Accounting Standards) : les normes de l'**IASC**, toujours en vigueur tant qu'elles ne sont pas remplacées (IAS 1, IAS 28…).
+txt: - **IFRS** (International Financial Reporting Standards) : les normes de l'**IASB** (IFRS 10, IFRS 16…).
+txt: - Les interprétations : **SIC** (anciennes) et **IFRIC** (actuelles).
+-- fin
+-- corrige | 6. L'adoption dans l'Union européenne
+-- flow | Comment une norme IFRS devient applicable en France
+step: Étape 1 | L'IASB publie la norme. | Organisme privé : pas de force obligatoire
+next: Puis
+step: Étape 2 | L'EFRAG rend un avis technique. | Image fidèle, intérêt public européen, qualité de l'information
+next: Puis
+step: Étape 3 | L'ARC (représentants des États) vote ; la Commission adopte le règlement. |
+next: Puis
+step: Étape 4 | Contrôle du Parlement et du Conseil, publication au Journal officiel de l'UE. |
+out: exe | Résultat | Norme applicable : « IFRS **telles qu'adoptées par l'UE** ».
+memo: « L'**E**xpert conseille, l'**A**ssemblée des États vote, le **C**hef adopte » : EFRAG, ARC, Commission.
+trap: L'UE peut **adopter ou rejeter**, en tout ou en partie, mais **jamais modifier** une norme.
+-- fin
+-- corrige | 7. Qui doit appliquer les IFRS ?
+-- box | Réponse
+txt: Depuis **2005** (règlement européen 1606/2002), les sociétés dont les titres sont **cotés sur un marché réglementé** de l'UE, pour leurs **comptes consolidés**.
+txt: Les autres groupes peuvent les choisir sur **option**. Les comptes **individuels** français restent au **PCG**.
+-- fin
+
+== 2 | t2 | ex2 | Exercice 2 : NOVALUX et les caractéristiques qualitatives
+-- box | Énoncé | Cadre conceptuel
+txt: NOVALUX, société mère française de technologies vertes, cotée sur **Euronext Paris**, publie des comptes consolidés. Extraits :
+txt: - **a.** La méthode d'amortissement des machines a changé cette année, **sans justification** dans l'annexe.
+txt: - **b.** Une dépréciation importante sur une filiale italienne, avec une note **très lacunaire**.
+txt: - **c.** Résultats consolidés publiés avec **six semaines de retard**.
+txt: - **d.** Compte de résultat présenté de façon **très personnalisée**, difficile à lire.
+txt: - **e.** Informations **détaillées** sur les contrats pluriannuels, qui permettent d'anticiper la performance.
+txt: - **f.** Les CAC ont soulevé un point d'attention sur la **qualité des estimations** des tests de dépréciation.
+txt: 1. Définir le cadre conceptuel de l'IASB et son rôle. 2. Quel référentiel pour NOVALUX ? 3. Pour chaque point, quelle caractéristique qualitative est respectée ou non ? Justifier.
+-- corrige | 1. Le cadre conceptuel et son rôle
+-- box | Réponse
+txt: Un ensemble de **principes généraux** (version 2018) qui sert de base commune aux normes. Il **ne prime pas** sur une norme.
+txt: Objectif de l'information financière : être **utile aux investisseurs, prêteurs et créanciers** pour leurs décisions.
+txt: Quatre rôles : **orienter** l'IASB quand il écrit les normes, **combler les vides** quand aucune norme ne traite une opération, aider à **interpréter**, **harmoniser** les normes entre elles.
+-- fin
+-- corrige | 2. Le référentiel de NOVALUX
+-- box | Réponse
+txt: **IFRS adoptées par l'UE**, obligatoires pour ses comptes consolidés : NOVALUX est cotée sur Euronext Paris, un **marché réglementé**.
+-- fin
+-- corrige | 3. Les caractéristiques qualitatives, point par point
+-- table | Analyse | Point | Caractéristique en jeu | Respectée ?
+| a. Méthode changée sans justification | **Comparabilité** (d'un exercice à l'autre) | **Non**
+| b. Note lacunaire sur la dépréciation | **Représentation fidèle** (information exhaustive) et compréhensibilité | **Non**
+| c. Six semaines de retard | **Rapidité** | **Non**
+| d. Présentation très personnalisée | **Comparabilité** et **compréhensibilité** | **Non**
+| e. Contrats pluriannuels détaillés | **Pertinence** (valeur prédictive) | **Oui**
+| f. Doute des CAC sur les estimations | **Représentation fidèle** (sans erreur significative) et **vérifiabilité** | **Non**
+memo: Deux caractéristiques **essentielles** : pertinence et représentation fidèle. Quatre **complémentaires** : comparabilité, vérifiabilité, rapidité, compréhensibilité. Annonce d'abord la catégorie, puis justifie avec le fait de l'énoncé.
+-- fin
+
+== 3 | t1 | ex3 | Exercice 3 : Helion, comptabiliser, décomptabiliser, évaluer
+-- box | Énoncé | Composantes des états financiers
+txt: Le groupe Helion clôture en IFRS. Opérations :
+txt: - **1.** Achat d'une machine **240 000 €**, mise en service immédiatement.
+txt: - **2.** Vente d'un véhicule de valeur nette **18 000 €** pour **20 000 €**.
+txt: - **3.** Immeuble au coût historique de **600 000 €** ; une expertise l'estime à **820 000 €**.
+txt: - **4.** Une créance de **50 000 €** devient définitivement irrécouvrable.
+txt: - **5.** Portefeuille d'actions acheté **90 000 €**, juste valeur à la clôture **112 000 €**.
+txt: - **6.** Une provision pour litige (**60 000 €**) ne répond plus aux critères d'obligation actuelle.
+txt: Questions : définir les cinq éléments ; contenu d'un jeu complet d'états financiers ; quand comptabiliser ou décomptabiliser ; quelles opérations posent une question d'évaluation et quelles méthodes ; pourquoi la juste valeur est pertinente (IFRS 13).
+-- corrige | Les cinq éléments des états financiers
+-- table | Définitions | Élément | Définition
+| Actif | Ressource économique **contrôlée**, issue d'événements passés, qui générera des avantages futurs.
+| Passif | **Obligation actuelle** de transférer une ressource, née d'événements passés.
+| Capitaux propres | Ce qui reste des actifs après déduction des passifs.
+| Produits | Hausse d'actif ou baisse de passif qui augmente les capitaux propres, hors apports.
+| Charges | Baisse d'actif ou hausse de passif qui diminue les capitaux propres, hors distributions.
+-- fin
+-- corrige | Le jeu complet d'états financiers
+-- box | Réponse (IAS 1)
+txt: - **État de la situation financière** (bilan) ;
+txt: - **état du résultat net et des autres éléments du résultat global** ;
+txt: - **état des variations des capitaux propres** ;
+txt: - **état des flux de trésorerie** (IAS 7) ;
+txt: - **notes annexes**.
+-- fin
+-- corrige | Comptabiliser, décomptabiliser ou évaluer : les 6 opérations
+-- table | Analyse | Opération | Décision | Effet
+| 1. Machine | **Comptabilisation** d'un actif, au **coût historique** | Actif + 240 000
+| 2. Véhicule vendu | **Décomptabilisation** | Sortie de 18 000, plus-value de **2 000**
+| 3. Immeuble | **Évaluation** : coût historique (600 000) ou **juste valeur** (820 000) | Écart de 220 000 si juste valeur
+| 4. Créance irrécouvrable | **Décomptabilisation** : plus d'avantage futur | Charge de 50 000
+| 5. Actions | **Évaluation** à la **juste valeur** | Gain latent de **22 000**
+| 6. Provision | **Décomptabilisation** : plus d'obligation actuelle | Reprise (produit) de 60 000
+memo: **Comptabiliser** : l'élément répond à la définition et s'évalue de façon fiable. **Décomptabiliser** : il n'y répond plus (vente, perte, extinction). **Évaluer** : deux bases, **coût historique** ou **valeur actuelle** (juste valeur, valeur d'utilité, valeur de remboursement).
+-- fin
+-- corrige | Pourquoi la juste valeur (IFRS 13) ?
+-- box | Réponse
+txt: **Juste valeur** (IFRS 13) : le prix qui serait reçu pour vendre un actif, ou payé pour transférer un passif, lors d'une **transaction normale** entre intervenants du marché, à la date d'évaluation.
+txt: Elle est **pertinente** quand un **prix de marché** existe (titres cotés, immeubles de placement) : elle montre la valeur **actuelle**, ce qui intéresse les investisseurs.
+trap: Limite : elle rend le résultat et le bilan plus **volatils** (exercices 6 et 7).
+-- fin
+
+== 4 | t4 | ex4 | Exercice 4 : classer les postes du bilan (IAS 1)
+-- box | Énoncé | Courant ou non courant ?
+txt: Classer : trésorerie, stocks, créances clients, emprunt à long terme, avantages au personnel (retraite), fournisseurs, immobilisations corporelles, impôts différés passif.
+-- corrige | Le classement
+-- table | État de la situation financière | Élément | Classement
+| Trésorerie | Actif **courant**
+| Stocks | Actif **courant** (cycle d'exploitation)
+| Créances clients | Actif **courant**
+| Immobilisations corporelles | Actif **non courant**
+| Emprunt à long terme | Passif **non courant** (la part à moins de 12 mois passe en courant)
+| Avantages au personnel (retraite) | Passif **non courant**
+| Fournisseurs | Passif **courant**
+| Impôts différés passif | Passif **non courant**, toujours
+memo: **Courant** : réalisé ou réglé dans les **12 mois** ou dans le **cycle d'exploitation**. Le reste est non courant.
+trap: Les **impôts différés** ne sont **jamais** classés en courant (IAS 1), même s'ils se retournent dans l'année.
+-- fin
+
+== 5 | t3 | ex5 | Exercice 5 : Auralis, résultat net et résultat global
+-- box | Énoncé | IAS 1
+txt: Résultat net **+ 320 000 €** ; écarts de conversion **− 15 000 €** ; gains actuariels **+ 10 000 €**, comptabilisés directement en capitaux propres.
+txt: 1. Différence entre résultat net et résultat global ? 2. Calculer le résultat global. 3. Pourquoi ces éléments ne passent-ils pas par le résultat net ? 4. Les deux présentations possibles selon IAS 1 ?
+-- corrige | 1. Résultat net et résultat global
+-- box | Réponse
+txt: **Résultat global = résultat net + autres éléments du résultat global (OCI)**. Les OCI sont des gains et pertes comptabilisés **directement en capitaux propres**.
+-- fin
+-- corrige | 2. Le calcul
+-- box | Réponse
+txt: 320 000 − 15 000 + 10 000 = **315 000 €**.
+-- fin
+-- corrige | 3. Pourquoi pas en résultat net ?
+-- box | Réponse
+txt: Ce sont des variations **latentes**, liées à des facteurs **externes** (cours des devises, hypothèses actuarielles) et non à la performance opérationnelle de l'exercice. Les passer en résultat net le rendrait **volatil** et moins représentatif.
+txt: Certains OCI seront plus tard **recyclés** en résultat net (écarts de conversion, à la cession de la filiale), d'autres **jamais** (écarts actuariels).
+-- fin
+-- corrige | 4. Les deux présentations
+-- box | Réponse
+txt: - Un **état unique** : résultat net, puis OCI, puis résultat global ;
+txt: - **deux états** : un compte de résultat, puis un état du résultat global qui part du résultat net.
+-- fin
+
+== 6 | t5 | ex6 | Exercice 6 : coût historique ou juste valeur
+-- box | Énoncé | Texte sur le débat (Christine Lagarde, crise financière)
+txt: Le coût historique fige la valeur d'un actif au jour de l'achat ; la juste valeur le réévalue selon le marché. Pendant la crise, la chute des marchés a fait s'effondrer mécaniquement la valeur comptable des actifs.
+txt: 1. Expliquer en quoi la juste valeur peut amplifier la volatilité lors des crises. 2. Montrer, à partir du texte, les avantages et limites du coût historique pour les entreprises industrielles.
+-- corrige | 1. Juste valeur et crises
+-- flow | L'effet boule de neige
+step: Étape 1 | Les marchés chutent. |
+next: Donc
+step: Étape 2 | Les actifs à la juste valeur sont dépréciés mécaniquement : pertes en résultat, capitaux propres en baisse. |
+next: Donc
+step: Étape 3 | Les investisseurs perdent confiance, les ventes d'actifs s'accélèrent. |
+next: Donc
+step: Étape 4 | Les prix baissent encore : nouvelles pertes comptables. |
+out: nul | Résultat | La comptabilité **amplifie** le cycle (effet procyclique).
+-- fin
+-- corrige | 2. Le coût historique pour une entreprise industrielle
+-- compare | Avantages et limites | Avantages | Limites
+row: Coût historique | **Stabilité** : bilan qui ne s'envole pas quand les prix montent, ne s'effondre pas en crise ;; valeur **vérifiable** (facture) ;; adaptée à des machines **gardées** pour produire, pas pour être vendues | Valeurs **déconnectées** du marché ;; actifs anciens **sous-évalués** ;; moins **pertinent** pour un investisseur
+memo[Plan]: I. Stabilité et prudence (exemple de la machine à 500 000 € moins amortissements). II. Mais une image qui s'éloigne de la réalité économique.
+-- fin
+
+== 7 | t2 | ex7 | Exercice 7 : pertinence économique ou prudence
+-- box | Énoncé | Texte sur l'équilibre recherché par la Fondation IFRS
+txt: Les normalisateurs cherchent à concilier la **pertinence économique** (refléter le marché) et la **prudence** (éviter des variations excessives).
+txt: 1. Pourquoi ces deux objectifs entrent-ils en tension ? 2. Comment la Fondation IFRS tente-t-elle de les concilier ?
+-- corrige | 1. La tension
+-- box | Réponse
+txt: La **pertinence** pousse vers la **juste valeur** : une image actuelle, utile aux investisseurs, mais **volatile**.
+txt: La **prudence** pousse vers le **coût historique** : stable et fiable, mais qui peut **sous-évaluer** l'entreprise.
+txt: Quand les marchés sont instables, la juste valeur peut donner une image trop optimiste ou trop pessimiste ; le coût historique, une image dépassée.
+-- fin
+-- corrige | 2. La conciliation
+-- box | Réponse
+txt: Une **approche mixte** : la juste valeur là où elle est pertinente (instruments financiers, titres cotés), le **coût historique** pour d'autres actifs (immobilisations corporelles), par souci de stabilité et de continuité d'activité.
+txt: Plus des **informations en annexe** et l'ajustement régulier des normes, pour une information à la fois fiable, pertinente et compréhensible.
+-- fin
+
+== 8 | t4 | ex8 | Exercice 8 : Solarys Énergie, la communication financière
+-- box | Énoncé | Société cotée
+txt: Solarys Énergie, cotée sur **Euronext Paris**, publie des comptes consolidés, une communication périodique, une information permanente (règlement MAR), un prospectus pour lever des fonds et un rapport de durabilité (normes ISSB).
+txt: 1. Justifier le référentiel de ses états financiers consolidés. 2. Communication périodique ou information permanente ? 3. Rôle du prospectus ? 4. Apport du reporting durable ISSB ?
+-- corrige | 1. Le référentiel
+-- box | Réponse
+txt: **IFRS adoptées par l'UE**, obligatoires : Solarys est cotée sur un **marché réglementé** et publie des comptes consolidés (règlement européen 1606/2002, depuis 2005).
+-- fin
+-- corrige | 2. Périodique ou permanente
+-- table | La différence | Type | Contenu
+| **Périodique** | À dates fixes : comptes annuels, semestriels, parfois trimestriels, avec annexes et commentaires de gestion.
+| **Permanente** | **Sans délai**, dès qu'un événement peut influencer le cours (règlement **MAR**) : avertissement sur résultats, événement majeur.
+-- fin
+-- corrige | 3. Le prospectus
+-- box | Réponse
+txt: Document publié pour **lever des fonds** auprès du public : risques, gouvernance, comptes, stratégie. Il permet aux investisseurs de décider **en connaissance de cause**.
+-- fin
+-- corrige | 4. Le reporting durable
+-- box | Réponse
+txt: Les normes **ISSB** (IFRS S1 principes généraux, **S2 climat**) ajoutent des informations **extra-financières** (environnement, social, gouvernance) qui éclairent les **risques et la performance à long terme**, que les états financiers seuls ne montrent pas.
+-- fin
