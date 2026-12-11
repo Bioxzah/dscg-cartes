@@ -21,6 +21,8 @@ export interface Deck {
   ueTitre: string;
   chapitre: number;
   titre: string;
+  /** Optional part of the UE (« Audit », « Fusions »…): groups the fiches under a subheading. */
+  partie?: string;
   themes: Theme[];
 }
 

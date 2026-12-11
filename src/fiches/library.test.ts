@@ -22,15 +22,35 @@ describe('ficheShelves', () => {
 
   it('keeps only decks with a fiche, in catalog order', () => {
     expect(ficheShelves(tree, has)).toEqual([
-      { ue: 'UE1', ueTitre: 'Titre UE1', fiches: [{ deckId: 'ue1-ch01', chapitre: 1, titre: 'Contrats' }] },
+      { ue: 'UE1', ueTitre: 'Titre UE1', groups: [{ fiches: [{ deckId: 'ue1-ch01', chapitre: 1, titre: 'Contrats' }] }] },
       {
         ue: 'UE4',
         ueTitre: 'Titre UE4',
-        fiches: [
-          { deckId: 'ue4-ch00', chapitre: 0, titre: 'Prérequis' },
-          { deckId: 'ue4-ch02', chapitre: 2, titre: 'Intro conso' },
+        groups: [
+          {
+            fiches: [
+              { deckId: 'ue4-ch00', chapitre: 0, titre: 'Prérequis' },
+              { deckId: 'ue4-ch02', chapitre: 2, titre: 'Intro conso' },
+            ],
+          },
         ],
       },
+    ]);
+  });
+
+  it('groups the fiches of a UE by part, in the order of their first chapter', () => {
+    const withPart = (d: Deck, partie: string) => ({ ...d, partie }) as Deck;
+    const ue4 = ue('UE4', [
+      withPart(deck('ue4-ch02', 'UE4', 2, 'Intro conso'), 'Conso'),
+      withPart(deck('ue4-ch13', 'UE4', 13, 'Audit'), 'Audit'),
+      withPart(deck('ue4-ch14', 'UE4', 14, 'Conso suite'), 'Conso'),
+      withPart(deck('ue4-ch15', 'UE4', 15, 'Fusions'), 'Fusions'),
+    ]);
+    const shelf = ficheShelves([ue4], () => true)[0]!;
+    expect(shelf.groups.map((g) => [g.partie, g.fiches.map((f) => f.deckId)])).toEqual([
+      ['Conso', ['ue4-ch02', 'ue4-ch14']],
+      ['Audit', ['ue4-ch13']],
+      ['Fusions', ['ue4-ch15']],
     ]);
   });
 
