@@ -6,7 +6,8 @@ const tpl = fs.readFileSync(templateFile, 'utf8');
 const head = tpl.slice(0, tpl.indexOf('<div class="wrap">'));
 const tail = tpl.slice(tpl.indexOf('<button id="toggle"'));
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-const il = (s) => esc(s.trim()).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+// Digit groups (« 6 500 ») never break across lines.
+const il = (s) => esc(s.trim()).replace(/(\d) (?=\d{3}\b)/g, '$1\u202f').replace(/(\d) %/g, '$1\u202f%').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
 const meta = { zones: 'Règle|le principe;Dans l\'énoncé|à chercher;Résultat|la réponse' };
 const out = [];
 let block = null; // current open block
@@ -62,7 +63,7 @@ ${b.tiles.map((t) => `    <div class="tile"><h3>${il(t.title)}</h3>${t.lines.map
   if (b.type === 'box') {
     let html = '', list = [];
     const flush = () => { if (list.length) html += `<ul class="blist">${list.map((x) => `<li>${il(x)}</li>`).join('')}</ul>`; list = []; };
-    for (const t of b.lines) { if (t.startsWith('- ')) list.push(t.slice(2)); else { flush(); html += `<p>${il(t)}</p>`; } }
+    for (const t of b.lines) { if (t.startsWith('- ')) list.push(t.slice(2)); else if (t.startsWith('graph:')) { flush(); html += graph(t.slice(6)); } else { flush(); html += `<p>${il(t)}</p>`; } }
     flush();
     usesBox = true;
     return `<article class="card box">
@@ -128,7 +129,7 @@ function graph(spec) {
   const X = 112, Y = 84, P = 34, R = 21;
   const nodes = new Map(nodeSpec.split(/\s+/).map((n) => { const [name, xy] = n.split('@'); const [x, y] = xy.split(',').map(Number); return [name, { x: P + x * X, y: P + y * Y }]; }));
   const edges = edgeSpecs.map((e) => { const m = e.match(/^(\S+)>(\S+)\s*(.*)$/); return { from: m[1], to: m[2], label: m[3] }; });
-  const w = Math.max(...[...nodes.values()].map((n) => n.x)) + P, h = Math.max(...[...nodes.values()].map((n) => n.y)) + P;
+  const w = Math.max(...[...nodes.values()].map((n) => n.x)) + P + 14, h = Math.max(...[...nodes.values()].map((n) => n.y)) + P;
   const f = (n) => n.toFixed(1);
   const parts = edges.map(({ from, to, label }) => {
     const a = nodes.get(from), b = nodes.get(to);
@@ -246,6 +247,27 @@ const FLOW_CSS = `<style>
 @media print{.flow{break-inside:avoid}}
 </style>
 `;
+let usesCorrige = false;
+let inCorrige = false;
+const CORRIGE_CSS = `<style>
+.corr{background:var(--surface);border:1.5px solid var(--h);border-radius:12px;overflow:hidden}
+.corr>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;min-height:44px}
+.corr>summary::-webkit-details-marker{display:none}
+.corr .cq{font-family:var(--display);font-weight:600;font-size:16.5px;line-height:1.3}
+.corr .cbtn{flex:none;font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.04em;color:var(--h);border:1.5px solid var(--h);border-radius:8px;padding:6px 10px;background:var(--hs)}
+.corr[open] .cbtn{font-size:0}
+.corr[open] .cbtn::after{content:"Masquer";font-size:12px}
+.corr[open]>summary{border-bottom:1px solid var(--line);background:var(--hs)}
+.cbody{padding:14px 12px 16px;display:flex;flex-direction:column;gap:14px}
+#toggle{display:none}
+.cbody .tw table{min-width:0;font-size:14px}
+.cbody .tw th,.cbody .tw td{padding:8px 5px;hyphens:auto;overflow-wrap:break-word}
+@media (max-width:520px){.cbody{padding:12px 8px 14px}}
+.cbody .tw tr>:last-child{min-width:7.6em;hyphens:manual}
+.cbody .tw tr>:first-child{hyphens:manual}
+@media print{.corr .cbtn{display:none}.corr>summary{border-bottom:1px solid var(--line)}}
+</style>
+`;
 const FOOT = { ex: ['ex', 'Exemple'], fil: ['ex', 'Fil rouge'], trap: ['trap', 'Piège'], memo: ['memo', 'Mémo'] };
 for (const raw of fs.readFileSync(outlineFile, 'utf8').split('\n')) {
   const line = raw.trim();
@@ -262,6 +284,19 @@ for (const raw of fs.readFileSync(outlineFile, 'utf8').split('\n')) {
   if (line.startsWith('-- ')) {
     close();
     const [type, ...rest] = line.slice(3).split('|').map((s) => s.trim());
+    // An exercise's answer, hidden until asked for: "-- corrige | Question 1 : …", its blocks, then "-- fin".
+    if (type === 'corrige') {
+      if (inCorrige) throw new Error('corrigé non fermé avant : ' + line);
+      usesCorrige = inCorrige = true;
+      section.parts.push(`<details class="corr"><summary><span class="cq">${il(rest[0] ?? '')}</span><span class="cbtn">Voir le corrigé</span></summary><div class="cbody" lang="fr">`);
+      continue;
+    }
+    if (type === 'fin') {
+      if (!inCorrige) throw new Error('« -- fin » sans corrigé ouvert');
+      inCorrige = false;
+      section.parts.push('</div></details>');
+      continue;
+    }
     if (type === 'card') block = { type, title: rest[0], q: rest[1], core: rest[2] === '*', z1: [], z2: [], z3: [], foot: [] };
     else if (type === 'table') block = { type, caption: rest[0], head: rest.slice(1), rows: [], foot: [] };
     else if (type === 'tiles') block = { type, tiles: [], foot: [] };
@@ -282,6 +317,7 @@ for (const raw of fs.readFileSync(outlineFile, 'utf8').split('\n')) {
   if (block?.type === 'compare' && (m = line.match(/^row:\s*(.*)$/))) { block.rows.push(m[1].split(' | ').map((x) => x.trim())); continue; }
   if (block?.type === 'card' && (m = line.match(/^zones:\s*(.*)$/))) { block.zones = m[1]; continue; }
   if (block?.type === 'box' && (m = line.match(/^txt:\s*(.*)$/))) { block.lines.push(m[1]); continue; }
+  if (block?.type === 'box' && line.startsWith('graph:')) { block.lines.push(line); continue; }
   if (block?.type === 'flow' && (m = line.match(/^(step|out|next|note|fact):\s*(.*)$/))) {
     const f = m[2].split('|').map((x) => x.trim());
     if (m[1] === 'step') block.steps.push({ n: f[0], q: f[1], src: f[2], outs: [], facts: [] });
@@ -295,7 +331,8 @@ for (const raw of fs.readFileSync(outlineFile, 'utf8').split('\n')) {
   throw new Error('ligne non comprise : ' + line);
 }
 close();
-const html = `${head.replace(/<title>[^<]*<\/title>/, `<title>${esc(meta.title)}</title>`)}${usesGraph ? GRAPH_CSS : ''}${usesFlow ? FLOW_CSS : ''}${BOX_CSS}${usesCompare ? COMPARE_CSS : ''}${usesJournal ? JOURNAL_CSS : ''}<div class="wrap">
+if (inCorrige) throw new Error('corrigé non fermé en fin de fichier');
+const html = `${head.replace(/<title>[^<]*<\/title>/, `<title>${esc(meta.title)}</title>`)}${usesGraph ? GRAPH_CSS : ''}${usesFlow ? FLOW_CSS : ''}${BOX_CSS}${usesCompare ? COMPARE_CSS : ''}${usesJournal ? JOURNAL_CSS : ''}${usesCorrige ? CORRIGE_CSS : ''}<div class="wrap">
 
 <header class="top">
   <p class="eyebrow">${esc(meta.eyebrow)}</p>
