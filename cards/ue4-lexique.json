@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "deck": {
+    "id": "ue4-lexique",
+    "ue": "UE4",
+    "ueTitre": "Comptabilité et audit",
+    "chapitre": -2,
+    "titre": "Lexique normes françaises / IFRS",
+    "themes": [
+      {
+        "id": "textes",
+        "titre": "Textes et états financiers",
+        "couleur": "sarcelle",
+        "ordre": 1
+      },
+      {
+        "id": "consolidation",
+        "titre": "Périmètre et méthodes",
+        "couleur": "bleu",
+        "ordre": 2
+      },
+      {
+        "id": "retraitements",
+        "titre": "Les retraitements",
+        "couleur": "vert",
+        "ordre": 3
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ue4-lexique-001",
+      "theme": "textes",
+      "type": "regle",
+      "question": "Quels textes pour les comptes consolidés, en normes françaises et en IFRS ?",
+      "reponse": "FR : Code de commerce + **règlement ANC 2020-01**.\nIFRS : **IFRS 10** (avec IFRS 11, IFRS 12, IAS 28, IFRS 3).",
+      "source": ""
+    },
+    {
+      "id": "ue4-lexique-002",
+      "theme": "textes",
+      "type": "regle",
+      "question": "En IFRS, comment s'appelle le bilan ?",
+      "reponse": "**État de la situation financière**, avec des actifs et passifs **courants / non courants**.",
+      "source": "IAS 1"
+    },
+    {
+      "id": "ue4-lexique-003",
+      "theme": "textes",
+      "type": "regle",
+      "question": "En IFRS, comment s'appelle le compte de résultat ?",
+      "reponse": "**État du résultat net et des autres éléments du résultat global** : il ajoute le résultat global (OCI).",
+      "source": "IAS 1"
+    },
+    {
+      "id": "ue4-lexique-004",
+      "theme": "textes",
+      "type": "regle",
+      "question": "En IFRS, comment s'appellent l'annexe et le tableau des flux de trésorerie ?",
+      "reponse": "**Notes annexes** et **état des flux de trésorerie** (IAS 7).",
+      "source": ""
+    },
+    {
+      "id": "ue4-lexique-005",
+      "theme": "textes",
+      "type": "regle",
+      "question": "En IFRS, comment s'appellent les « comptes consolidés » ?",
+      "reponse": "**États financiers consolidés**.",
+      "source": "IFRS 10"
+    },
+    {
+      "id": "ue4-lexique-006",
+      "theme": "consolidation",
+      "type": "regle",
+      "question": "En IFRS, comment s'appelle le contrôle exclusif ?",
+      "reponse": "Le **contrôle** (IFRS 10) : pouvoir, rendements variables, lien entre les deux.",
+      "source": "IFRS 10"
+    },
+    {
+      "id": "ue4-lexique-007",
+      "theme": "consolidation",
+      "type": "regle",
+      "question": "En IFRS, comment s'appelle le contrôle conjoint ?",
+      "reponse": "Un **partenariat** (IFRS 11) : **coentreprise** ou **activité conjointe**.",
+      "source": "IFRS 11"
+    },
+    {
+      "id": "ue4-lexique-008",
+      "theme": "consolidation",
+      "type": "regle",
+      "question": "« Partenariat » en IFRS : quel terme en normes françaises ?",
+      "reponse": "Le **contrôle conjoint**.",
+      "source": "IFRS 11"
+    },
+    {
+      "id": "ue4-lexique-009",
+      "theme": "consolidation",
+      "type": "regle",
+      "question": "En IFRS, comment s'appelle une société sous influence notable ?",
+      "reponse": "Une **entreprise associée** (IAS 28).",
+      "source": "IAS 28"
+    },
+    {
+      "id": "ue4-lexique-010",
+      "theme": "consolidation",
+      "type": "regle",
+      "question": "En IFRS, comment s'appelle l'intégration globale ?",
+      "reponse": "La **consolidation** (intégration globale), pour une entité **contrôlée**.",
+      "source": "IFRS 10"
+    },
+    {
+      "id": "ue4-lexique-011",
+      "theme": "consolidation",
+      "type": "regle",
+      "question": "Intégration proportionnelle des normes françaises : que devient-elle en IFRS ?",
+      "reponse": "Coentreprise : **mise en équivalence**.\nActivité conjointe : **consolidation partielle** (hors programme).",
+      "source": "IFRS 11"
+    },
+    {
+      "id": "ue4-lexique-012",
+      "theme": "consolidation",
+      "type": "regle",
+      "question": "En IFRS, comment s'appellent les intérêts minoritaires ?",
+      "reponse": "**Participations ne donnant pas le contrôle**.",
+      "source": "IFRS 10"
+    },
+    {
+      "id": "ue4-lexique-013",
+      "theme": "consolidation",
+      "type": "regle",
+      "question": "En IFRS, comment s'appelle l'entité ad hoc ?",
+      "reponse": "Une **entité structurée** (IFRS 12), consolidée si IFRS 10 conclut au contrôle.",
+      "source": "IFRS 12"
+    },
+    {
+      "id": "ue4-lexique-014",
+      "theme": "consolidation",
+      "type": "regle",
+      "question": "Sous-consolidation (normes françaises) : quel équivalent en IFRS ?",
+      "reponse": "L'exemption de la **mère intermédiaire** (IFRS 10).",
+      "source": "IFRS 10"
+    },
+    {
+      "id": "ue4-lexique-015",
+      "theme": "consolidation",
+      "type": "regle",
+      "question": "En IFRS, comment s'appelle l'écart d'acquisition ?",
+      "reponse": "Le **goodwill** : jamais amorti, testé chaque année (IAS 36).",
+      "source": "IAS 36"
+    },
+    {
+      "id": "ue4-lexique-016",
+      "theme": "consolidation",
+      "type": "regle",
+      "question": "Restrictions sévères et durables (normes françaises) : quel équivalent en IFRS ?",
+      "reponse": "Pas de notion propre : l'**absence de pouvoir** (activités dirigées par un État, un tribunal, un liquidateur) fait disparaître le contrôle, donc la filiale sort du périmètre.",
+      "source": "IFRS 10"
+    },
+    {
+      "id": "ue4-lexique-017",
+      "theme": "consolidation",
+      "type": "cas",
+      "question": "Énoncé en IFRS, deux associés contrôlent ensemble une SARL et se partagent son actif net. Quels mots employer sur la copie ?",
+      "reponse": "**Partenariat** de type **coentreprise** (IFRS 11), **mise en équivalence** (IAS 28). Pas « contrôle conjoint » ni « intégration proportionnelle ».",
+      "source": ""
+    },
+    {
+      "id": "ue4-lexique-018",
+      "theme": "consolidation",
+      "type": "cas",
+      "question": "Énoncé en IFRS : comment désigner les associés extérieurs d'une filiale contrôlée à 80 % ?",
+      "reponse": "**Participations ne donnant pas le contrôle** (20 %), pas « intérêts minoritaires ».",
+      "source": ""
+    },
+    {
+      "id": "ue4-lexique-019",
+      "theme": "consolidation",
+      "type": "qcm",
+      "question": "Quel terme est propre aux normes françaises ?",
+      "reponse": "**Intérêts minoritaires**. Les IFRS disent « participations ne donnant pas le contrôle » ; « partenariat », « entreprise associée » et « entité structurée » sont des termes IFRS.",
+      "source": "",
+      "choix": [
+        "Partenariat",
+        "Entreprise associée",
+        "Intérêts minoritaires",
+        "Entité structurée"
+      ],
+      "bonne": 2
+    },
+    {
+      "id": "ue4-lexique-020",
+      "theme": "retraitements",
+      "type": "regle",
+      "question": "Crédit-bail en normes françaises : que devient-il en IFRS ?",
+      "reponse": "**IFRS 16** : presque **toutes les locations** du preneur passent au bilan (droit d'utilisation + dette locative), pas seulement le crédit-bail.",
+      "source": "IFRS 16"
+    },
+    {
+      "id": "ue4-lexique-021",
+      "theme": "retraitements",
+      "type": "regle",
+      "question": "Subvention d'investissement : normes françaises et IFRS ?",
+      "reponse": "FR : **capitaux propres**.\nIFRS : **produit différé** au passif, ou déduite du coût du bien.",
+      "source": "IAS 20"
+    },
+    {
+      "id": "ue4-lexique-022",
+      "theme": "retraitements",
+      "type": "regle",
+      "question": "Primes et frais d'un emprunt obligataire : normes françaises et IFRS ?",
+      "reponse": "FR : dette au montant remboursé, primes et frais à l'**actif**.\nIFRS : **coût amorti** au taux d'intérêt effectif.",
+      "source": "IFRS 9"
+    },
+    {
+      "id": "ue4-lexique-023",
+      "theme": "retraitements",
+      "type": "regle",
+      "question": "Frais de développement : normes françaises et IFRS ?",
+      "reponse": "FR : activation **sur option**.\nIFRS : activation **obligatoire** si les critères sont remplis.",
+      "source": "IAS 38"
+    },
+    {
+      "id": "ue4-lexique-024",
+      "theme": "retraitements",
+      "type": "regle",
+      "question": "Écarts de conversion latents : normes françaises et IFRS ?",
+      "reponse": "FR : perte provisionnée, gain ignoré.\nIFRS : gain **et** perte en **résultat**.",
+      "source": ""
+    }
+  ]
+}

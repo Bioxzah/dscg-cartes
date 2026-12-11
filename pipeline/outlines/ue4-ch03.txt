@@ -198,6 +198,13 @@ txt: - **Saulzoir** : 25 % via Promelle + 35 % via Moreau = **60 %** → exclusi
 trap: Pivert : 65 % du capital ne donne que 52 % des voix, car les autres actionnaires ont des actions à vote double.
 
 == 8 | t2 | reciter | À réciter
+-- compare | Les termes dans les deux normes | Normes françaises (ANC 2020-01) | IFRS
+row: Diriger seul | Contrôle **exclusif** → intégration **globale** | **Contrôle** (IFRS 10) → **consolidation** (intégration globale)
+row: Diriger à plusieurs | Contrôle **conjoint** → intégration **proportionnelle** | **Partenariat** (IFRS 11) ;; coentreprise → **mise en équivalence** ;; activité conjointe → consolidation partielle
+row: Participer sans diriger | Influence notable → mise en équivalence | Influence notable sur une **entreprise associée** (IAS 28) → mise en équivalence
+row: Part des autres actionnaires | **Intérêts minoritaires** | **Participations ne donnant pas le contrôle**
+row: Structure créée pour une opération | Entité **ad hoc** | Entité **structurée** (IFRS 12)
+memo[Lexique]: Ces termes sont repris, avec ceux des autres chapitres, dans la fiche « Lexique : normes françaises / IFRS ».
 -- table | | Question | Réponse
 | % de contrôle / % d'intérêts | Votes → périmètre et méthode. Capital → partage groupe / minoritaires.
 | Contrôle exclusif : sources | De droit (> 50 %), de fait (> 40 % deux exercices, personne au-dessus), contractuel ou statutaire.

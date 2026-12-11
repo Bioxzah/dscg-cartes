@@ -1,0 +1,47 @@
+# Cumulative table: add the new chapter's terms at every UE 4 chapter (Hugo, 2026-12-11).
+@eyebrow DSCG · UE 4 · IFRS et consolidation · Lexique
+@title Lexique : normes françaises / IFRS
+@lede À partir de 2027, le dossier de consolidation est posé soit en normes françaises (règlement ANC 2020-01), soit en IFRS. Il faut donc employer les mots du référentiel de l'énoncé. Ce tableau grandit avec chaque chapitre : pour chaque notion, le terme français, son équivalent IFRS, et ce qui change sur le fond.
+@footer Tableau bâti à partir des cours de la prof (chapitres 1 à 3 d'IFRS et consolidation, prérequis DCG), sur son conseil : y ajouter, à chaque chapitre, les notions dans les deux normes.
+
+== 1 | t1 | textes | Les textes et les états financiers
+-- compare | Les textes | Normes françaises | IFRS
+row: Comptes consolidés | Code de commerce + **règlement ANC 2020-01** | **IFRS 10**, IFRS 11, IFRS 12, IAS 28, IFRS 3
+row: Comptes individuels | **PCG**, toujours en France, même pour un groupe coté | IAS 27, non appliquée aux comptes sociaux français
+row: Le nom des comptes | **Comptes consolidés** | **États financiers consolidés**
+-- compare | Les états financiers | Normes françaises | IFRS
+row: Patrimoine | **Bilan** ;; actif immobilisé / circulant | **État de la situation financière** ;; actifs et passifs **non courants / courants**
+row: Performance | **Compte de résultat** | **État du résultat net et des autres éléments du résultat global** ;; ajoute le **résultat global** (OCI)
+row: Trésorerie | Tableau des flux de trésorerie | **État des flux de trésorerie** (IAS 7)
+row: Capitaux propres | Tableau de variation des capitaux propres | **État des variations des capitaux propres**
+row: Explications | **Annexe** | **Notes annexes**
+memo[Sur la copie]: Énoncé en IFRS : écris « état de la situation financière », pas « bilan », et « participations ne donnant pas le contrôle », pas « intérêts minoritaires ». Le correcteur vérifie que tu parles la langue du référentiel.
+
+== 2 | t2 | consolidation | Périmètre et méthodes
+-- compare | Obligation et exemptions (chapitre 2) | Normes françaises | IFRS
+row: Mère déjà incluse dans les comptes d'un groupe plus large | **Sous-consolidation** (art. L. 233-17 C. com.) | **Mère intermédiaire** (IFRS 10)
+row: Exemption propre au référentiel | **Intérêt négligeable** de toutes les filiales | **Entité d'investissement** : filiales à la juste valeur
+row: Filiale qui clôture à une autre date | Plus de 3 mois d'écart : **comptes intermédiaires** | Écart **jamais supérieur à 3 mois**
+-- compare | Contrôle et méthodes (chapitre 3) | Normes françaises (ANC 2020-01) | IFRS
+row: Diriger seul | **Contrôle exclusif** (de droit, de fait, contractuel) ;; méthode : **intégration globale** | **Contrôle** (IFRS 10 : pouvoir, rendements, lien) ;; méthode : **consolidation** (intégration globale)
+row: Diriger à plusieurs, par contrat | **Contrôle conjoint** ;; méthode : **intégration proportionnelle** | **Partenariat** (IFRS 11) ;; **coentreprise** : mise en équivalence ;; **activité conjointe** : consolidation partielle
+row: Participer sans diriger | **Influence notable** ;; méthode : **mise en équivalence** | **Influence notable** sur une **entreprise associée** (IAS 28) ;; méthode : **mise en équivalence**
+row: Structure créée pour une opération | **Entité ad hoc** | **Entité structurée** (IFRS 12), consolidée si IFRS 10 conclut au contrôle
+row: Part des autres actionnaires | **Intérêts minoritaires** | **Participations ne donnant pas le contrôle**
+row: Droits de vote potentiels | **Ignorés** | **Pris en compte** s'ils sont exerçables à tout moment
+row: Exclusion obligatoire | **Restrictions sévères et durables** (contrôle ou trésorerie) | **Absence de pouvoir** (État, tribunal, liquidateur) : pas de contrôle
+row: Exclusions facultatives | Cession prévue, intérêt négligeable, coûts ou délais excessifs | **Aucune** : seule la matérialité joue
+row: Chaînes retenues pour le % d'intérêts | Contrôle exclusif et conjoint ;; influence notable **sur option** | **Chaînes de contrôle seulement**
+trap[Partenariat]: « Partenariat » n'est pas le nom IFRS de l'**intégration proportionnelle**, mais du **contrôle conjoint**. La méthode dépend ensuite du type de partenariat : coentreprise en équivalence, activité conjointe en consolidation partielle.
+memo[Goodwill]: L'**écart d'acquisition** des normes françaises s'appelle **goodwill** en IFRS : jamais amorti, testé chaque année (IAS 36). Il sera détaillé dans un prochain chapitre.
+
+== 3 | t4 | retraitements | Les retraitements (prérequis)
+-- compare | Même opération, deux traitements | Normes françaises | IFRS
+row: Crédit-bail et locations | **Crédit-bail** retraité en consolidation : actif + dette | **IFRS 16** : presque **toutes les locations** du preneur au bilan (droit d'utilisation + dette locative)
+row: Frais de développement | Activation **sur option** | Activation **obligatoire** si les critères sont remplis (IAS 38)
+row: Emprunt obligataire : primes et frais | Dette au montant remboursé ;; primes et frais à l'**actif** | **Coût amorti** (IFRS 9) au **taux d'intérêt effectif**
+row: Subvention d'investissement | **Capitaux propres** | **Produit différé** au passif, ou déduite du coût du bien (IAS 20)
+row: Écarts de conversion latents | Perte provisionnée, gain ignoré (476 / 477) | Gain **et** perte **en résultat**
+row: Participation des salariés | Charge, juste avant l'impôt | **Charge de personnel**, dans le résultat opérationnel
+row: Engagements de retraite | Sur option dans les comptes sociaux ;; **obligatoires en consolidation** depuis l'ANC 2020-01 | Provision **obligatoire** (IAS 19)
+row: Coûts d'emprunt d'un actif long à construire | Incorporés **sur option** | Incorporés **obligatoirement** (IAS 23)
