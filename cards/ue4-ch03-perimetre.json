@@ -1,0 +1,528 @@
+{
+  "schema": 1,
+  "deck": {
+    "id": "ue4-ch03",
+    "ue": "UE4",
+    "ueTitre": "Comptabilité et audit",
+    "chapitre": 3,
+    "titre": "Périmètre, pourcentages de contrôle et d'intérêts",
+    "themes": [
+      {
+        "id": "controle-fr",
+        "titre": "Le contrôle en normes françaises",
+        "couleur": "bleu",
+        "ordre": 1
+      },
+      {
+        "id": "controle-ifrs",
+        "titre": "Le contrôle en IFRS",
+        "couleur": "violet",
+        "ordre": 2
+      },
+      {
+        "id": "pct-controle",
+        "titre": "Le pourcentage de contrôle",
+        "couleur": "sarcelle",
+        "ordre": 3
+      },
+      {
+        "id": "perimetre",
+        "titre": "Exclusions et dates",
+        "couleur": "rouge",
+        "ordre": 4
+      },
+      {
+        "id": "methodes",
+        "titre": "Les méthodes de consolidation",
+        "couleur": "vert",
+        "ordre": 5
+      },
+      {
+        "id": "interets",
+        "titre": "Le pourcentage d'intérêts",
+        "couleur": "ardoise",
+        "ordre": 6
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ue4-ch03-001",
+      "theme": "controle-fr",
+      "type": "regle",
+      "question": "Pourcentage de contrôle et pourcentage d'intérêts : à quoi sert chacun ?",
+      "reponse": "**% de contrôle** (droits de vote) : décide du **périmètre** et de la **méthode**.\n**% d'intérêts** (capital) : **répartit** les capitaux propres entre groupe et minoritaires.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-002",
+      "theme": "controle-fr",
+      "type": "regle",
+      "question": "Quelles sociétés composent le périmètre de consolidation ?",
+      "reponse": "La **mère** + les sociétés sous **contrôle exclusif**, sous **contrôle conjoint** et sous **influence notable** (hors cas d'exclusion).",
+      "source": "ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch03-003",
+      "theme": "controle-fr",
+      "type": "regle",
+      "question": "Définition du contrôle exclusif ?",
+      "reponse": "Le pouvoir de **diriger** les politiques financières et opérationnelles d'une entreprise afin de tirer avantage de ses activités.",
+      "source": "ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch03-004",
+      "theme": "controle-fr",
+      "type": "memo",
+      "question": "Les trois sources du contrôle exclusif ?",
+      "reponse": "**D**roit, **F**ait, **C**ontrat (ou statuts).\n« **D**ominer **F**orce le **C**ontrôle »",
+      "source": "C. com. L. 233-3"
+    },
+    {
+      "id": "ue4-ch03-005",
+      "theme": "controle-fr",
+      "type": "regle",
+      "question": "Contrôle exclusif de droit : condition ?",
+      "reponse": "Détenir, directement ou indirectement, la **majorité des droits de vote**. Réfutable par un pacte d'actionnaires ou un contrat.",
+      "source": "C. com. L. 233-3"
+    },
+    {
+      "id": "ue4-ch03-006",
+      "theme": "controle-fr",
+      "type": "regle",
+      "question": "Contrôle exclusif de fait : condition et présomption ?",
+      "reponse": "Désigner la majorité des dirigeants pendant **deux exercices successifs**.\nPrésumé si la société a détenu **plus de 40 %** des droits de vote et qu'**aucun autre** associé n'en détenait davantage.",
+      "source": "C. com. L. 233-3"
+    },
+    {
+      "id": "ue4-ch03-007",
+      "theme": "controle-fr",
+      "type": "regle",
+      "question": "Contrôle exclusif contractuel ou statutaire ?",
+      "reponse": "Une **influence dominante** tirée d'un **contrat** ou des **statuts**, sans majorité du capital ni des votes : la consolidante peut utiliser les actifs comme les siens.",
+      "source": "ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch03-008",
+      "theme": "controle-fr",
+      "type": "regle",
+      "question": "Les trois conditions du contrôle conjoint ?",
+      "reponse": "1. Un **contrôle** existe.\n2. Il est **partagé** entre un **nombre limité** d'associés (aucun ne décide seul).\n3. Décisions prises **en commun**, selon un **accord contractuel**.",
+      "source": "ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch03-009",
+      "theme": "controle-fr",
+      "type": "regle",
+      "question": "Influence notable : définition et présomption ?",
+      "reponse": "Pouvoir de **participer** aux politiques financières et opérationnelles sans les contrôler.\nPrésumée à partir de **20 %** des droits de vote ; la présomption peut être renversée.",
+      "source": "C. com. L. 233-17-2"
+    },
+    {
+      "id": "ue4-ch03-010",
+      "theme": "controle-fr",
+      "type": "memo",
+      "question": "Les indices d'une influence notable ?",
+      "reponse": "**T**ransactions significatives, **R**eprésentation au conseil, **I**nformations techniques essentielles, participation aux **P**olitiques (dividendes), **É**change de dirigeants.\n« Tu la sens aux **TRIPÉ**s »",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-011",
+      "theme": "controle-fr",
+      "type": "regle",
+      "question": "Synthèse des seuils en normes françaises ?",
+      "reponse": "**> 50 %** : contrôle exclusif.\n**> 40 %**, personne au-dessus : présomption de contrôle exclusif.\n**≥ 20 %** : influence notable présumée.\n**< 20 %** : hors périmètre.\nContrôle conjoint : partage par contrat, quel que soit le pourcentage.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-012",
+      "theme": "controle-fr",
+      "type": "cas",
+      "question": "Une société détient 42 % des votes ; un autre actionnaire en détient 45 %. Contrôle exclusif de fait ?",
+      "reponse": "**Non** : la présomption exige qu'**aucun autre** associé ne détienne une fraction supérieure. Il reste l'**influence notable** (≥ 20 %).",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-013",
+      "theme": "controle-fr",
+      "type": "cas",
+      "question": "Trois actionnaires à 30 % et un à 10 % ; un accord organise les décisions stratégiques. Quel contrôle ?",
+      "reponse": "**Contrôle conjoint** des trois actionnaires à 30 % : aucun ne décide seul et un contrat régit les décisions. Normes françaises : intégration proportionnelle.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-014",
+      "theme": "controle-fr",
+      "type": "regle",
+      "question": "Une entité ad hoc entre-t-elle dans le périmètre ?",
+      "reponse": "**Oui**, dès que le groupe la **contrôle** par contrats, accords ou clauses statutaires, même sans détenir ses titres. En IFRS : si elle remplit les critères d'**IFRS 10**.",
+      "source": "ANC 2020-01, IFRS 10"
+    },
+    {
+      "id": "ue4-ch03-015",
+      "theme": "controle-ifrs",
+      "type": "memo",
+      "question": "Les trois critères du contrôle selon IFRS 10 ?",
+      "reponse": "**P**ouvoir sur les activités pertinentes, exposition à des **R**endements variables, **L**ien entre pouvoir et rendements.\n« **P**rends **R**apidement le **L**oot »",
+      "source": "IFRS 10"
+    },
+    {
+      "id": "ue4-ch03-016",
+      "theme": "controle-ifrs",
+      "type": "regle",
+      "question": "IFRS 10 : qu'est-ce que le « pouvoir » ?",
+      "reponse": "Des droits **effectifs** qui donnent la capacité **actuelle** de diriger les **activités pertinentes** (celles qui pèsent sur les rendements).",
+      "source": "IFRS 10"
+    },
+    {
+      "id": "ue4-ch03-017",
+      "theme": "controle-ifrs",
+      "type": "regle",
+      "question": "Un investisseur a le pouvoir mais agit pour le compte d'un mandant. Contrôle ?",
+      "reponse": "**Non** : c'est un **mandataire**. Le contrôle suppose d'agir **pour son propre compte**.",
+      "source": "IFRS 10"
+    },
+    {
+      "id": "ue4-ch03-018",
+      "theme": "controle-ifrs",
+      "type": "cas",
+      "question": "Majorité des droits de vote, mais les activités sont dirigées par un liquidateur. Contrôle en IFRS ?",
+      "reponse": "**Non** : pas de **pouvoir** effectif. La filiale est **exclue** du périmètre.",
+      "source": "IFRS 10"
+    },
+    {
+      "id": "ue4-ch03-019",
+      "theme": "controle-ifrs",
+      "type": "regle",
+      "question": "Activité conjointe ou coentreprise (IFRS 11) : la différence ?",
+      "reponse": "**Activité conjointe** : droits sur les **actifs** et obligations sur les **passifs**.\n**Coentreprise** : droits sur l'**actif net** seulement.",
+      "source": "IFRS 11"
+    },
+    {
+      "id": "ue4-ch03-020",
+      "theme": "controle-ifrs",
+      "type": "regle",
+      "question": "Méthode pour une coentreprise et pour une activité conjointe en IFRS ?",
+      "reponse": "Coentreprise : **mise en équivalence**.\nActivité conjointe : **consolidation partielle** (hors programme UE 4).",
+      "source": "IFRS 11, IAS 28"
+    },
+    {
+      "id": "ue4-ch03-021",
+      "theme": "controle-ifrs",
+      "type": "cas",
+      "question": "Alpha et Bêta créent une SARL dont elles se partageront l'actif net à la dissolution, sous contrôle conjoint. Méthode en IFRS ?",
+      "reponse": "**Coentreprise** (droits sur l'actif net) → **mise en équivalence**.",
+      "source": "IFRS 11"
+    },
+    {
+      "id": "ue4-ch03-022",
+      "theme": "controle-ifrs",
+      "type": "regle",
+      "question": "Qu'est-ce qu'une entreprise associée (IAS 28) ?",
+      "reponse": "Une entité sur laquelle l'investisseur a une **influence notable**. Seuil de **20 %** des votes = simple présomption, dans les deux sens.",
+      "source": "IAS 28"
+    },
+    {
+      "id": "ue4-ch03-023",
+      "theme": "controle-ifrs",
+      "type": "regle",
+      "question": "Seule différence FR / IFRS dans le calcul du pourcentage de contrôle ?",
+      "reponse": "Les **droits de vote potentiels** (ex. obligations convertibles exerçables à tout moment) : comptés en **IFRS**, ignorés en normes françaises.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-024",
+      "theme": "controle-ifrs",
+      "type": "qcm",
+      "question": "Contrôle conjoint d'une coentreprise : quelle méthode en normes françaises et en IFRS ?",
+      "reponse": "FR : **intégration proportionnelle**. IFRS : **mise en équivalence**.",
+      "source": "ANC 2020-01, IFRS 11",
+      "choix": [
+        "Proportionnelle (FR) et proportionnelle (IFRS)",
+        "Proportionnelle (FR) et mise en équivalence (IFRS)",
+        "Mise en équivalence (FR) et proportionnelle (IFRS)",
+        "Globale (FR) et mise en équivalence (IFRS)"
+      ],
+      "bonne": 1
+    },
+    {
+      "id": "ue4-ch03-025",
+      "theme": "pct-controle",
+      "type": "regle",
+      "question": "Règle de la chaîne pour le pourcentage de contrôle ?",
+      "reponse": "Les votes d'une filiale sur une sous-filiale ne comptent que si la mère **contrôle exclusivement** la filiale. On reprend son % **tel quel** (sans multiplier). Sinon, chaîne **rompue**.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-026",
+      "theme": "pct-controle",
+      "type": "regle",
+      "question": "Plusieurs chaînes mènent à une société : comment calculer le contrôle ?",
+      "reponse": "On **additionne** les détentions directes de la mère et celles des sociétés qu'elle **contrôle exclusivement**.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-027",
+      "theme": "pct-controle",
+      "type": "calcul",
+      "question": "M détient 70 % de A, A 40 % de B, B 60 % de C. Contrôle de M sur A, B, C et méthodes ?",
+      "reponse": "A : **70 %** → exclusif → intégration globale.\nB : **40 %** (via A) → influence notable → mise en équivalence.\nC : chaîne rompue (B non contrôlée) → **hors périmètre**.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-028",
+      "theme": "pct-controle",
+      "type": "calcul",
+      "question": "M détient 70 % de A et 15 % de B ; A détient 40 % de B ; B détient 60 % de C. Contrôle de M sur B et C ?",
+      "reponse": "B : 15 % + 40 % = **55 %** → exclusif.\nC : **60 %** (via B, contrôlée) → exclusif.\nToutes en intégration globale.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-029",
+      "theme": "pct-controle",
+      "type": "regle",
+      "question": "Titres comptés dans les droits de vote (ANC 2020-01) ?",
+      "reponse": "Actions **ordinaires**, actions à **droit de vote double** (×2), **certificats de droit de vote**.",
+      "source": "ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch03-030",
+      "theme": "pct-controle",
+      "type": "memo",
+      "question": "Titres retirés du calcul des droits de vote ?",
+      "reponse": "Actions **P**ropres, **A**DP sans droit de vote, **C**ertificats d'investissement, **A**utocontrôle.\n« Pas de vote en **PACA** »",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-031",
+      "theme": "pct-controle",
+      "type": "regle",
+      "question": "Certificat de droit de vote / certificat d'investissement : lequel compte pour le contrôle, lequel pour les intérêts ?",
+      "reponse": "**Droit de vote** : contrôle seulement.\n**Investissement** : intérêts seulement.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-032",
+      "theme": "pct-controle",
+      "type": "calcul",
+      "question": "M : 100 000 actions ordinaires + 10 000 à vote double de F1. F1 : 200 000 ordinaires + 12 000 à vote double. % de contrôle ?",
+      "reponse": "(100 000 + 10 000 × 2) / (200 000 + 12 000 × 2) = **53,57 %**, en FR comme en IFRS.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-033",
+      "theme": "pct-controle",
+      "type": "calcul",
+      "question": "M : 100 000 ordinaires + 10 000 à vote double + 10 000 OCA (convertibles à tout moment en 10 000 actions). F1 : 200 000 ordinaires + 20 000 à vote double. % de contrôle FR et IFRS ?",
+      "reponse": "FR : 120 000 / 240 000 = **50 %**.\nIFRS : (120 000 + 10 000) / (240 000 + 10 000) = **52 %**.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-034",
+      "theme": "pct-controle",
+      "type": "calcul",
+      "question": "M détient 20 000 actions de F1 (100 000 actions), qui détient 5 000 de ses propres actions. % de contrôle ?",
+      "reponse": "20 000 / (100 000 − 5 000) = **21,05 %** → influence notable. Même résultat en IFRS.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-035",
+      "theme": "pct-controle",
+      "type": "cas",
+      "question": "Alice détient 42 % du capital de Béa, dont 20 % du capital est en ADP sans droit de vote (Alice n'en a pas). Contrôle ?",
+      "reponse": "42 / 80 = **52,5 %** des votes → **contrôle exclusif** → intégration globale. Intérêts : **42 %**.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-036",
+      "theme": "pct-controle",
+      "type": "cas",
+      "question": "Une société a 10 000 actions, dont 2 500 à vote double. La mère détient 6 500 actions ordinaires (65 %). Contrôle ?",
+      "reponse": "Voix : 7 500 + 2 500 × 2 = 12 500. Mère : 6 500 / 12 500 = **52 %** → contrôle exclusif.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-037",
+      "theme": "pct-controle",
+      "type": "regle",
+      "question": "Actions propres : effet sur le contrôle ?",
+      "reponse": "Leurs droits de vote sont **supprimés** : on les retire du **dénominateur**. Une société ne peut détenir plus de **10 %** de ses actions.",
+      "source": "C. com. L. 233-31"
+    },
+    {
+      "id": "ue4-ch03-038",
+      "theme": "pct-controle",
+      "type": "regle",
+      "question": "Autocontrôle et participations réciproques ou circulaires : au programme 2027 ?",
+      "reponse": "**Non** pour les calculs. Il suffit de les reconnaître.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-039",
+      "theme": "perimetre",
+      "type": "regle",
+      "question": "Exclusion obligatoire du périmètre en normes françaises ?",
+      "reponse": "**Restrictions sévères et durables** qui remettent en cause le **contrôle** (ou l'influence) ou les **transferts de trésorerie** vers le groupe.",
+      "source": "ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch03-040",
+      "theme": "perimetre",
+      "type": "memo",
+      "question": "Les trois exclusions facultatives (art. L. 233-19) ?",
+      "reponse": "**C**ession ultérieure prévue, intérêt **N**égligeable, **C**oûts excessifs ou délais incompatibles.\n« **C**'est **N**on **C**onsolidé »",
+      "source": "C. com. L. 233-19"
+    },
+    {
+      "id": "ue4-ch03-041",
+      "theme": "perimetre",
+      "type": "regle",
+      "question": "Exclusions en IFRS ?",
+      "reponse": "Pas de « restrictions sévères » ni d'exclusion facultative : seul compte le **contrôle effectif**. Sans pouvoir réel (État, tribunal, liquidateur…), exclusion obligatoire.",
+      "source": "IFRS 10"
+    },
+    {
+      "id": "ue4-ch03-042",
+      "theme": "perimetre",
+      "type": "cas",
+      "question": "Le groupe veut céder la moitié des titres d'une filiale et garder l'autre. Comment apprécier le contrôle ?",
+      "reponse": "Sur la seule fraction **gardée durablement**.",
+      "source": "ANC 2020-01, art. 212-1"
+    },
+    {
+      "id": "ue4-ch03-043",
+      "theme": "perimetre",
+      "type": "regle",
+      "question": "L'exclusion du périmètre est-elle un choix de gestion ?",
+      "reponse": "**Non** : elle s'impose quand ses conditions sont réunies, et se **justifie dans l'annexe**.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-044",
+      "theme": "perimetre",
+      "type": "regle",
+      "question": "Date d'entrée dans le périmètre ?",
+      "reponse": "Date d'**acquisition** des titres ; si achats en plusieurs fois, date de **prise de contrôle** ou d'influence notable ; ou date prévue **au contrat** de transfert du contrôle.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-045",
+      "theme": "perimetre",
+      "type": "regle",
+      "question": "Date de sortie du périmètre ?",
+      "reponse": "Date de **perte du contrôle** ou de l'influence notable.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-046",
+      "theme": "methodes",
+      "type": "regle",
+      "question": "Méthode selon le contrôle en normes françaises ?",
+      "reponse": "Exclusif : intégration **globale**.\nConjoint : intégration **proportionnelle**.\nInfluence notable : mise en **équivalence**.",
+      "source": "ANC 2020-01"
+    },
+    {
+      "id": "ue4-ch03-047",
+      "theme": "methodes",
+      "type": "regle",
+      "question": "Consolider, c'est quoi en une phrase ?",
+      "reponse": "**Remplacer** les titres de participation par la **quote-part des capitaux propres** (résultat compris) de la société détenue.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-048",
+      "theme": "methodes",
+      "type": "regle",
+      "question": "Intégration globale : les trois opérations ?",
+      "reponse": "1. Reprendre les comptes à **100 %**.\n2. **Éliminer** les opérations réciproques.\n3. **Partager** capitaux propres et résultat entre groupe et **minoritaires** (IFRS : participations ne donnant pas le contrôle).",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-049",
+      "theme": "methodes",
+      "type": "regle",
+      "question": "Intégration proportionnelle : à quel pourcentage, avec quels minoritaires ?",
+      "reponse": "Au **% d'intérêts**. **Aucun** intérêt minoritaire.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-050",
+      "theme": "methodes",
+      "type": "regle",
+      "question": "Mise en équivalence : que fait-on des créances et dettes avec la société ?",
+      "reponse": "On les **garde** (comme avec un tiers). Seuls les **résultats internes** sont neutralisés, sur les titres mis en équivalence.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-051",
+      "theme": "methodes",
+      "type": "regle",
+      "question": "Mise en équivalence : où va l'écart entre valeur d'équivalence et coût des titres ?",
+      "reponse": "En **réserves consolidées** (richesse des années passées) et en **résultat consolidé** (richesse de l'exercice).",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-052",
+      "theme": "methodes",
+      "type": "qcm",
+      "question": "Une société sous influence notable : quelle méthode ?",
+      "reponse": "**Mise en équivalence**, dans les deux référentiels.",
+      "source": "ANC 2020-01, IAS 28",
+      "choix": [
+        "Intégration globale",
+        "Intégration proportionnelle",
+        "Mise en équivalence",
+        "Hors périmètre"
+      ],
+      "bonne": 2
+    },
+    {
+      "id": "ue4-ch03-053",
+      "theme": "interets",
+      "type": "regle",
+      "question": "Comment calculer un pourcentage d'intérêts indirect ?",
+      "reponse": "On **multiplie** les pourcentages le long de chaque chaîne, puis on **additionne** les chaînes, à l'intérieur du périmètre.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-054",
+      "theme": "interets",
+      "type": "calcul",
+      "question": "A détient 80 % de B, qui détient 60 % de C. Intérêts de A dans C ?",
+      "reponse": "80 % × 60 % = **48 %**.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-055",
+      "theme": "interets",
+      "type": "regle",
+      "question": "Chaînes retenues pour les intérêts : normes françaises et IFRS ?",
+      "reponse": "Via contrôle exclusif : **retenue** dans les deux.\nVia contrôle conjoint : FR **oui**, IFRS **non**.\nVia influence notable : FR **sur option**, IFRS **non**.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-056",
+      "theme": "interets",
+      "type": "calcul",
+      "question": "M : 90 % de F1 (contrôle), 20 % de F2 (influence notable). F1 : 70 % de F3 ; F2 : 30 % de F3. Intérêts de M dans F3 ?",
+      "reponse": "FR, toutes chaînes : 90 % × 70 % + 20 % × 30 % = **69 %**.\nFR sans l'influence notable : **63 %**.\nIFRS : **63 %** obligatoirement.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-057",
+      "theme": "interets",
+      "type": "cas",
+      "question": "Même groupe (M : 90 % de F1, 20 % de F2 ; F1 : 70 % de F3 ; F2 : 30 % de F3). Contrôle de M sur F3 ?",
+      "reponse": "**70 %** (via F1, contrôlée). Les 30 % de F2 ne comptent pas : F2 n'est pas sous contrôle exclusif. Ne pas confondre avec les **63 %** d'intérêts.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-058",
+      "theme": "interets",
+      "type": "calcul",
+      "question": "Ponan : 10 000 actions ordinaires et 10 000 ADP sans droit de vote. Mistral détient 6 000 ordinaires et 1 000 ADP. Contrôle et intérêts ?",
+      "reponse": "Contrôle : 6 000 / 10 000 = **60 %** (exclusif).\nIntérêts : 7 000 / 20 000 = **35 %**.",
+      "source": ""
+    }
+  ]
+}

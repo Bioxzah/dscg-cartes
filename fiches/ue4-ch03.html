@@ -1,0 +1,630 @@
+<title>Périmètre, pourcentages de contrôle et d'intérêts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout : chaque notion est une bande à trois colonnes fixes, Majeure | Mineure | Conclusion.
+   La position ne change jamais, pour que la mémoire spatiale aide. Une teinte par étape de la vie du contrat. */
+:root{
+  --bg:#f4f6fa; --surface:#ffffff; --ink:#172033; --muted:#566178; --line:#dce1ea; --wash:#eef1f6;
+  --s0:#44506a; --s0s:#e9ecf2;
+  --s1:#0b7a75; --s1s:#dff3f1;
+  --s2:#2a5bd7; --s2s:#e3ebfd;
+  --s3:#7440c4; --s3s:#efe6fb;
+  --s4:#33793a; --s4s:#e3f2e4;
+  --s5:#bf3350; --s5s:#fbe5ea;
+  --nul:#b3261e; --nuls:#fde7e5; --di:#8a5a00; --dis:#fdf0d0; --exe:#1f6f43; --exes:#def3e6; --cl:#5b3fb5; --cls:#ebe6fb;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+.wrap{max-width:1060px;margin:0 auto;padding-block:28px 96px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:36px}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--s2);outline-offset:2px;border-radius:4px}
+
+/* En-tête */
+.top{display:flex;flex-direction:column;gap:14px}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(34px,6vw,54px);line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+.lede{max-width:62ch;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;color:var(--muted)}
+
+/* Pastilles de sanction : la couleur dit la famille */
+.chip{display:inline-block;font-weight:700;font-size:13.5px;line-height:1.25;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.chip.nul{background:var(--nuls);color:var(--nul)}
+.chip.di{background:var(--dis);color:var(--di)}
+.chip.exe{background:var(--exes);color:var(--exe)}
+.chip.cl{background:var(--cls);color:var(--cl)}
+.art{font-family:var(--mono);font-size:12.5px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:1px 6px;white-space:nowrap}
+.stage:not(#arrets) .art{display:none}
+.core{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--h);border:1.5px solid var(--h);border-radius:4px;padding:1px 6px;white-space:nowrap}
+
+/* Parcours : les 4 questions */
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.path a{display:flex;flex-direction:column;gap:6px;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;border-top:5px solid var(--h)}
+.path b{font-family:var(--display);font-weight:600;font-size:17px;line-height:1.2}
+.path span{font-size:13.5px;color:var(--muted)}
+.path .no{color:var(--h);font-weight:700}
+
+/* Méthode */
+.method{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+.method li{padding:12px 14px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:4px;min-width:0}
+.method li:first-child{border-left:0}
+.method b{font-family:var(--display);font-weight:600;font-size:16px}
+.method span{font-size:13.5px;color:var(--muted)}
+.method i{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--muted)}
+
+/* Étapes */
+.stage{display:flex;flex-direction:column;gap:16px;--h:var(--s0);--hs:var(--s0s)}
+.t0{--h:var(--s0);--hs:var(--s0s)} .t1{--h:var(--s1);--hs:var(--s1s)} .t2{--h:var(--s2);--hs:var(--s2s)}
+.t3{--h:var(--s3);--hs:var(--s3s)} .t4{--h:var(--s4);--hs:var(--s4s)} .t5{--h:var(--s5);--hs:var(--s5s)}
+.stage>h2{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:800;font-size:clamp(24px,3.6vw,32px);letter-spacing:-.01em;line-height:1.1}
+.stage>h2 .n{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--h);color:var(--surface);font-size:20px}
+.stage>h2 small{font-family:var(--body);font-weight:400;font-size:14px;color:var(--muted);letter-spacing:0}
+
+/* Carte syllogisme */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.card>header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:14px 18px 0}
+.card h3{font-family:var(--display);font-weight:600;font-size:21px;line-height:1.2;margin-right:auto}
+.q{padding:6px 18px 14px;font-size:17px;color:var(--h);font-weight:700}
+.syl{display:grid;grid-template-columns:1.25fr 1fr 1fr;border-top:1px solid var(--line)}
+.zone{padding:14px 18px 16px;min-width:0;border-left:1px solid var(--line);position:relative}
+.zone:first-child{border-left:0}
+.zone h4{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.zone h4 b{color:var(--h);font-weight:500}
+.maj{background:var(--hs)}
+.zbody{display:flex;flex-direction:column;gap:8px}
+.zbody ul{display:flex;flex-direction:column;gap:6px}
+.check li{padding-left:26px;position:relative}
+.check li::before{content:"";position:absolute;left:0;top:.28em;width:15px;height:15px;border:2px solid var(--h);border-radius:3px}
+.dots li{padding-left:16px;position:relative}
+.dots li::before{content:"";position:absolute;left:2px;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--h)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.never{color:var(--muted);font-size:15px}
+.foot{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.ex,.trap,.memo{padding:10px 18px;font-size:15.5px}
+.ex+.trap,.ex+.memo,.trap+.memo,.memo+.ex,.memo+.trap,.trap+.ex{border-top:1px dashed var(--line)}
+.tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px;padding:1px 6px;border-radius:4px;background:var(--wash);color:var(--muted)}
+.trap .tag{background:var(--nuls);color:var(--nul)}
+.memo .tag{background:var(--hs);color:var(--h)}
+.memo b{font-family:var(--display);font-weight:800;letter-spacing:.04em;color:var(--h)}
+
+/* Tuiles */
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tiles.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tile h3{font-family:var(--display);font-weight:600;font-size:19px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.tile p{font-size:15.5px}
+
+/* Tableaux de comparaison */
+.tw{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+caption{caption-side:top;text-align:left;padding:12px 16px 10px;font-family:var(--display);font-weight:600;font-size:19px}
+th,td{text-align:left;vertical-align:top;padding:9px 14px;border-top:1px solid var(--line)}
+thead th{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);background:var(--hs)}
+tbody th{font-weight:700;min-width:8.5em;color:var(--h)}
+td .chip{margin:1px 0}
+td .art{margin-left:2px}
+
+.eg{font-size:14.5px;color:var(--muted)}
+.eg b{color:var(--h)}
+td.eg{font-size:14.5px;color:var(--muted);min-width:11em}
+.note{font-size:15.5px;color:var(--muted);max-width:75ch}
+.note b{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding-top:18px;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--muted)}
+footer a{text-decoration:underline;text-underline-offset:2px}
+
+/* Mode test : on cache la règle et la sanction, on récite, on touche pour vérifier */
+#toggle{position:fixed;z-index:20;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));font:700 16px var(--body);color:var(--surface);background:var(--ink);border:0;border-radius:999px;padding:12px 20px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#toggle[aria-pressed="true"]{background:var(--s5);color:var(--surface)}
+body.test .hideable{cursor:pointer}
+body.test .hideable:not(.shown)>.zbody{visibility:hidden}
+body.test .zone.hideable:not(.shown)::after{content:"Récite, puis touche pour vérifier";position:absolute;inset:38px 18px auto 18px;font-size:14.5px;color:var(--muted);border:1.5px dashed var(--h);border-radius:8px;padding:10px 12px;background:var(--surface)}
+body.test tbody tr{cursor:pointer}
+body.test tbody tr:not(.shown) td{color:transparent}
+body.test tbody tr:not(.shown) td *{visibility:hidden}
+body.test tbody tr:not(.shown) td{background:repeating-linear-gradient(135deg,transparent 0 7px,var(--wash) 7px 9px)}
+body.test .hid:not(.shown){cursor:pointer}
+body.test .hid:not(.shown) .v{visibility:hidden}
+.teststate{display:none}
+body.test .fout,body.test .ng-outs li,body.test .chain-case{cursor:pointer}body.test .fout:not(.shown) p{visibility:hidden}body.test .fout:not(.shown){background:repeating-linear-gradient(135deg,transparent 0 7px,var(--wash) 7px 9px)}body.test .ng-outs li:not(.shown) .chip,body.test .ng-outs li:not(.shown) .ng-why{visibility:hidden}body.test .ng-outs li:not(.shown){border:1.5px dashed var(--line);border-radius:8px;padding-bottom:6px}body.test .chain-case:not(.shown) .act,body.test .chain-case:not(.shown) .lbl.ok,body.test .chain-case:not(.shown) .lbl.ko{visibility:hidden}
+body.test .tl-row{cursor:pointer}body.test .tl-row:not(.shown) .tl-what{visibility:hidden}
+body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:14px;color:var(--muted)}
+
+@media (max-width:820px){
+  .path{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .method{grid-template-columns:1fr}
+  .method li{border-left:0;border-top:1px solid var(--line);flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+  .method li:first-child{border-top:0}
+  .syl{grid-template-columns:1fr}
+  .zone{border-left:0;border-top:1px solid var(--line)}
+  .zone:first-child{border-top:0}
+  .tiles,.tiles.two{grid-template-columns:1fr}
+  .tw table{min-width:620px}
+}
+@media (max-width:460px){ .path{grid-template-columns:1fr} }
+@media print{
+  #toggle,.teststate{display:none!important}
+  body{background:#fff;font-size:11.5pt}
+  .wrap{gap:18px;padding-block:0}
+  .card,.tile,.tw,.path a,.method{break-inside:avoid}
+  .stage>h2{break-after:avoid}
+  body.test .hideable>.zbody,body.test td *{visibility:visible!important}
+}
+.tile ul{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:3px;font-size:15.5px}.tile ul li::marker{color:var(--h)}
+.tw td ul{list-style:disc;padding-left:1.1em;margin:4px 0 0;display:flex;flex-direction:column;gap:4px}.tw td ul li::marker{color:var(--h)}
+.flow{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.flow figcaption{font-family:var(--display);font-weight:600;font-size:19px;margin-bottom:14px}
+.frow,.fnext{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:44px}
+.frow{align-items:stretch}
+.fstep{border:2px solid var(--h);border-radius:10px;overflow:hidden;background:var(--surface)}
+.fn{background:var(--h);color:var(--surface);font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px}
+.fq{padding:10px 12px 4px;font-weight:700}
+.ffacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 12px 6px}
+.ffacts li{background:var(--hs);border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.3;text-align:center}
+.ffacts li b{display:block;font-size:19px;color:var(--h);font-family:var(--display)}
+.fsrc{padding:0 12px 10px;font-size:13.5px;color:var(--muted);font-style:italic}
+.fouts{display:flex;flex-direction:column;justify-content:center;gap:10px}
+.fout{position:relative;border-radius:10px;padding:10px 12px;display:flex;gap:10px;align-items:baseline;border:1.5px solid currentColor}
+.fout::before{content:"";position:absolute;right:100%;top:50%;width:44px;height:2px;margin-top:-1px;background:currentColor}
+.fout::after{content:"";position:absolute;right:100%;top:50%;margin-top:-6px;border-left:9px solid currentColor;border-block:6px solid transparent}
+.fout p{color:var(--ink);font-size:15.5px}
+.fout.nul{background:var(--nuls);color:var(--nul)} .fout.exe{background:var(--exes);color:var(--exe)} .fout.blue{background:var(--s2s);color:var(--s2)}
+.fchip{font-family:var(--mono);font-weight:500;font-size:12px;border:1.5px solid currentColor;border-radius:6px;padding:1px 6px;white-space:nowrap;background:var(--surface)}
+.fnext>div{display:flex;flex-direction:column;align-items:center;padding-top:14px;color:var(--h);background:linear-gradient(currentColor,currentColor) center top/2px calc(100% - 8px) no-repeat}
+.fnext>div::after{content:"";margin-top:6px;border-top:9px solid currentColor;border-inline:6px solid transparent}
+.fnote{margin-top:16px;background:var(--wash);border-radius:10px;padding:10px 12px;font-size:15px}
+@media (max-width:640px){
+  .frow,.fnext{grid-template-columns:1fr}
+  .fouts{margin-top:20px}
+  .fout::before,.fout::after{display:none}
+  .fout:first-child::before{display:block;right:auto;left:31px;top:auto;bottom:100%;width:2px;height:20px;margin:0 0 1px}
+  .fout:first-child::after{display:block;right:auto;left:26px;top:auto;bottom:100%;margin:0;border:0;border-top:9px solid currentColor;border-inline:6px solid transparent}
+}
+@media print{.flow{break-inside:avoid}}
+.tile .use{margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted)}.tile .use b{color:var(--h);font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-right:6px}.core.soft{color:var(--muted);border-color:var(--line)}
+</style>
+
+<style>
+.graph{display:block;max-width:100%;height:auto;margin:6px auto 2px;overflow:visible}
+.graph path{fill:none;stroke:var(--h);stroke-width:2}
+.graph polygon{fill:var(--h)}
+.graph circle{fill:var(--surface);stroke:var(--h);stroke-width:2}
+.graph circle.mother{fill:var(--hs)}
+.graph text{font-family:var(--display);font-weight:600;font-size:16px;text-anchor:middle;fill:var(--ink)}
+.graph text.lb{font-family:var(--mono);font-weight:500;font-size:12px;fill:var(--muted)}
+</style>
+<style>
+.flow{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.flow figcaption{font-family:var(--display);font-weight:600;font-size:19px;margin-bottom:14px}
+.frow,.fnext{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:44px}
+.frow{align-items:stretch}
+.fstep{border:2px solid var(--h);border-radius:10px;overflow:hidden;background:var(--surface)}
+.fn{background:var(--h);color:var(--surface);font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px}
+.fq{padding:10px 12px 4px;font-weight:700}
+.ffacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 12px 6px}
+.ffacts li{background:var(--hs);border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.3;text-align:center}
+.ffacts li b{display:block;font-size:19px;color:var(--h);font-family:var(--display)}
+.fsrc{padding:0 12px 10px;font-size:13.5px;color:var(--muted);font-style:italic}
+.fouts{display:flex;flex-direction:column;justify-content:center;gap:10px}
+.fout{position:relative;border-radius:10px;padding:10px 12px;display:flex;gap:10px;align-items:baseline;border:1.5px solid currentColor}
+.fout::before{content:"";position:absolute;right:100%;top:50%;width:44px;height:2px;margin-top:-1px;background:currentColor}
+.fout::after{content:"";position:absolute;right:100%;top:50%;margin-top:-6px;border-left:9px solid currentColor;border-block:6px solid transparent}
+.fout p{color:var(--ink);font-size:15.5px}
+.fout.nul{background:var(--nuls);color:var(--nul)} .fout.exe{background:var(--exes);color:var(--exe)} .fout.blue{background:var(--s2s);color:var(--s2)}
+.fchip{font-family:var(--mono);font-weight:500;font-size:12px;border:1.5px solid currentColor;border-radius:6px;padding:1px 6px;white-space:nowrap;background:var(--surface)}
+.fnext>div{display:flex;flex-direction:column;align-items:center;padding-top:14px;color:var(--h);background:linear-gradient(currentColor,currentColor) center top/2px calc(100% - 8px) no-repeat}
+.fnext>div::after{content:"";margin-top:6px;border-top:9px solid currentColor;border-inline:6px solid transparent}
+.fnote{margin-top:16px;background:var(--wash);border-radius:10px;padding:10px 12px;font-size:15px}
+@media (max-width:640px){
+  .frow,.fnext{grid-template-columns:1fr}
+  .fouts{margin-top:20px}
+  .fout::before,.fout::after{display:none}
+  .fout:first-child::before{display:block;right:auto;left:31px;top:auto;bottom:100%;width:2px;height:20px;margin:0 0 1px}
+  .fout:first-child::after{display:block;right:auto;left:26px;top:auto;bottom:100%;margin:0;border:0;border-top:9px solid currentColor;border-inline:6px solid transparent}
+}
+@media print{.flow{break-inside:avoid}}
+</style>
+<style>
+.box .bbody{padding:4px 18px 16px;display:flex;flex-direction:column;gap:8px}
+.box .blist{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:4px}
+.box .blist li::marker{color:var(--h)}
+.zbody ul:not(.check){list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:4px;margin-top:4px}
+.zbody ul:not(.check) li::marker{color:var(--h)}
+.tile ul{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:3px;font-size:15px}
+.tile ul li::marker{color:var(--h)}
+.tile ul+p{margin-top:8px}
+@media (max-width:760px){.tw table:not(:has(tr>:nth-child(3))){min-width:0}}
+</style>
+<style>
+.compare{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.compare figcaption{font-family:var(--display);font-weight:600;font-size:19px;margin-bottom:14px}
+.cgrid{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr) minmax(0,1fr);gap:10px}
+.ctop{font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--h);padding:0 4px;align-self:end}
+.crow{font-family:var(--display);font-weight:600;font-size:16px;line-height:1.3;color:var(--h);padding:12px 12px;border-left:4px solid var(--h);background:var(--hs);border-radius:0 10px 10px 0}
+.ccell{border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.ccol{display:none}
+.chead{font-weight:700;font-size:16.5px}
+.cchecks{display:flex;flex-direction:column;gap:4px;font-size:15px}
+.cchecks li{padding-left:24px;position:relative}
+.cchecks li::before{content:"";position:absolute;left:2px;top:.35em;width:13px;height:13px;border:1.5px solid var(--h);border-radius:3px}
+.cchecks li::after{content:"";position:absolute;left:6px;top:calc(.35em + 2px);width:4px;height:7px;border:solid var(--h);border-width:0 2px 2px 0;transform:rotate(45deg)}
+@media (max-width:640px){
+  .cgrid{grid-template-columns:1fr}
+  .ccorner,.ctop{display:none}
+  .crow{margin-top:8px}
+  .ccol{display:block;font-family:var(--mono);font-weight:500;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+}
+@media print{.compare{break-inside:avoid}}
+</style>
+<div class="wrap">
+
+<header class="top">
+  <p class="eyebrow">DSCG · UE 4 · IFRS et consolidation · Chapitre 3</p>
+  <h1>Périmètre, pourcentages de contrôle et d'intérêts</h1>
+  <p class="lede">Quelles sociétés entrent dans les comptes consolidés, et selon quelle méthode. Deux chiffres à ne jamais confondre : le pourcentage de contrôle (droits de vote, chaîne de contrôle exclusif) décide du périmètre et de la méthode ; le pourcentage d'intérêts (capital, produit des chaînes) répartit ensuite les capitaux propres. Chaque fois, la règle française (ANC 2020-01) puis la règle IFRS (IFRS 10, IFRS 11, IAS 28).</p>
+</header>
+
+<section class="stage t2" id="controle-fr">
+  <h2><span class="n">1</span>Le contrôle en normes françaises</h2>
+  <article class="card box">
+    <header><h3>Les trois étapes du chapitre</h3><span class="core">Par cœur</span></header>
+    <p class="q">Que faut-il faire, dans l'ordre, pour chaque société de l'organigramme ?</p>
+    <div class="bbody"><p>1. Calculer le <b>pourcentage de contrôle</b> (droits de vote) et en déduire la <b>nature du contrôle</b>.</p><p>2. En déduire la <b>méthode de consolidation</b> (ou l'exclusion du périmètre).</p><p>3. Calculer le <b>pourcentage d'intérêts</b> (capital) : il répartit les capitaux propres entre le groupe et les minoritaires, et donne la fraction à intégrer en intégration proportionnelle.</p><p>Le <b>périmètre</b> = la société mère + les sociétés sous <b>contrôle exclusif</b>, sous <b>contrôle conjoint</b> et sous <b>influence notable</b> (hors cas d'exclusion).</p></div>
+    <div class="foot"><p class="memo"><span class="tag">À ne pas confondre</span><b>% de contrôle</b> = droits de <b>vote</b> → <b>qui</b> entre et <b>comment</b>. <b>% d'intérêts</b> = droits <b>financiers</b> (dividendes) → <b>combien</b> revient au groupe.</p></div>
+  </article>
+
+  <div class="tw"><table>
+    <caption>Les trois degrés de contrôle (ANC 2020-01)</caption>
+    <thead><tr><th>Contrôle</th><th>Définition</th><th>Méthode</th></tr></thead>
+    <tbody>
+      <tr><th><b>Exclusif</b></th><td>Pouvoir de <b>diriger</b> les politiques financières et opérationnelles pour tirer avantage des activités.</td><td>Intégration <b>globale</b></td></tr>
+      <tr><th><b>Conjoint</b></th><td><b>Partage</b> du contrôle entre un <b>nombre limité</b> d'associés, les décisions résultant de leur <b>accord</b>.</td><td>Intégration <b>proportionnelle</b></td></tr>
+      <tr><th><b>Influence notable</b></th><td>Pouvoir de <b>participer</b> aux politiques financières et opérationnelles, <b>sans</b> les contrôler.</td><td>Mise en <b>équivalence</b></td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="tw"><table>
+    <caption>Les trois sources du contrôle exclusif (art. L. 233-3 C. com.)</caption>
+    <thead><tr><th>Contrôle exclusif</th><th>Comment il naît</th></tr></thead>
+    <tbody>
+      <tr><th><b>De droit</b></th><td>Détention, directe ou indirecte, de la <b>majorité des droits de vote</b>. Réfutable par un pacte d'actionnaires ou un autre contrat.</td></tr>
+      <tr><th><b>De fait</b></th><td>Désignation, pendant <b>deux exercices successifs</b>, de la majorité des membres des organes de direction. <b>Présumée</b> si la société a détenu <b>plus de 40 %</b> des droits de vote et qu'<b>aucun autre</b> associé ne détenait une fraction <b>supérieure</b>.</td></tr>
+      <tr><th><b>Contractuel ou statutaire</b></th><td>Droit d'exercer une <b>influence dominante</b> grâce à un contrat ou aux statuts, sans majorité du capital ni des droits de vote : la consolidante peut utiliser les actifs comme les siens.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Mémo</span>« <b>D</b>ominer <b>F</b>orce le <b>C</b>ontrôle » : <b>D</b>roit, <b>F</b>ait, <b>C</b>ontrat.</p><p class="trap"><span class="tag">Piège</span>Le contrôle de fait exige <b>plus de 40 %</b> (40 % pile ne suffit pas) <b>et</b> personne au-dessus. Un autre actionnaire à 45 % fait tomber la présomption.</p></div></div>
+
+  <article class="card box">
+    <header><h3>Contrôle conjoint : les trois conditions</h3></header>
+    <p class="q">À quoi reconnaît-on un contrôle conjoint ?</p>
+    <div class="bbody"><p>1. Un <b>contrôle</b> existe.</p><p>2. Il est <b>partagé</b> par un <b>nombre limité</b> d'associés : <b>aucun</b> ne peut imposer seul ses décisions, chacun a en pratique un <b>droit de veto</b>.</p><p>3. Les décisions se prennent <b>en commun</b>, selon un <b>accord contractuel</b> qui prévoit le contrôle conjoint et liste les décisions essentielles exigeant le consentement de tous.</p><p>Des associés <b>minoritaires</b> peuvent exister à côté, sans participer au contrôle.</p></div>
+    <div class="foot"><p class="ex"><span class="tag">Exemple</span>4 actionnaires : trois à <b>30 %</b>, un à <b>10 %</b>, et un accord régit les décisions stratégiques. Personne ne décide seul : contrôle conjoint des trois à 30 %. Autre cas typique : <b>deux associés à 50 %</b> (ou à 40 %) liés par un contrat.</p><p class="trap"><span class="tag">Piège</span>Sans <b>contrat</b> organisant les décisions communes, pas de contrôle conjoint : on revient à l'influence notable.</p></div>
+  </article>
+
+  <article class="card box">
+    <header><h3>Influence notable</h3></header>
+    <p class="q">Quand y a-t-il influence notable ?</p>
+    <div class="bbody"><p><b>Présumée</b> à partir de <b>20 %</b> des droits de vote, détenus directement ou indirectement (art. L. 233-17-2 C. com.). La présomption tombe si la société prouve qu'elle n'a, en pratique, aucune influence.</p><p>Indices habituels :</p><ul class="blist"><li><b>T</b>ransactions significatives entre l'investisseur et la société détenue ;</li><li><b>R</b>eprésentation au conseil d'administration ou à l'organe de direction ;</li><li>fourniture d'<b>I</b>nformations techniques essentielles ;</li><li><b>P</b>articipation à l'élaboration des politiques, notamment des dividendes ;</li><li><b>É</b>change de dirigeants.</li></ul></div>
+    <div class="foot"><p class="memo"><span class="tag">Mémo</span>« L'influence notable, tu la sens aux <b>TRIPÉ</b>s » : <b>T</b>ransactions, <b>R</b>eprésentation, <b>I</b>nformations techniques, <b>P</b>olitiques, <b>É</b>change de dirigeants.</p></div>
+  </article>
+
+  <figure class="flow">
+    <figcaption>Normes françaises : quel contrôle, quelle méthode ?</figcaption>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 1</p><p class="fq">Le pourcentage de contrôle dépasse-t-il 50 % ?</p><p class="fsrc">Contrôle de droit</p></div>
+      <div class="fouts"><div class="fout exe"><span class="fchip">Si oui</span><p><b>Contrôle exclusif</b> → intégration <b>globale</b>.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si non</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 2</p><p class="fq">Le contrôle est-il partagé entre quelques associés, par contrat ?</p><p class="fsrc">Contrôle conjoint</p></div>
+      <div class="fouts"><div class="fout blue"><span class="fchip">Si oui</span><p><b>Contrôle conjoint</b> → intégration <b>proportionnelle</b>.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si non</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 3</p><p class="fq">Plus de 40 %, sans personne au-dessus, ou contrat / statuts donnant une influence dominante ?</p><p class="fsrc">Contrôle de fait, contractuel</p></div>
+      <div class="fouts"><div class="fout exe"><span class="fchip">Si oui</span><p><b>Contrôle exclusif</b> → intégration <b>globale</b>.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si non</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 4</p><p class="fq">Au moins 20 % des droits de vote ?</p><p class="fsrc">Influence notable présumée</p></div>
+      <div class="fouts"><div class="fout blue"><span class="fchip">Si oui</span><p><b>Influence notable</b> → mise en <b>équivalence</b>.</p></div><div class="fout nul"><span class="fchip">Si non</span><p>Moins de 20 % : <b>hors périmètre</b> (sauf influence notable prouvée).</p></div></div>
+    </div>
+    
+  </figure>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Sur la copie</span>Pour chaque société : <b>% de contrôle</b> (avec le calcul), <b>nature</b> du contrôle (avec le seuil ou la condition), <b>méthode</b>. Un tableau à 4 colonnes suffit : société, % de contrôle, nature, méthode.</p></div></div>
+
+  <article class="card box">
+    <header><h3>Les entités ad hoc</h3></header>
+    <p class="q">Une structure créée pour loger des actifs ou des dettes hors du groupe échappe-t-elle à la consolidation ?</p>
+    <div class="bbody"><p><b>Entité ad hoc</b> (ANC 2020-01) : structure juridique distincte, créée <b>spécifiquement</b> pour gérer une opération ou un groupe d'opérations similaires <b>pour le compte</b> d'une autre entité.</p><p>Certains groupes s'en servent pour <b>sortir</b> des actifs ou des dettes de leurs comptes consolidés.</p><p><b>Règle</b> : elle entre dans le périmètre dès que le groupe la <b>contrôle</b> en vertu de contrats, d'accords ou de clauses statutaires, même sans détenir ses titres. En IFRS : dès qu'elle remplit les critères de contrôle d'<b>IFRS 10</b>.</p></div>
+    
+  </article>
+</section>
+
+<section class="stage t3" id="controle-ifrs">
+  <h2><span class="n">2</span>Le contrôle en IFRS</h2>
+  <article class="card box">
+    <header><h3>Le contrôle selon IFRS 10 : trois critères cumulatifs</h3><span class="core">Par cœur</span></header>
+    <p class="q">Quand un investisseur contrôle-t-il une entité en IFRS ?</p>
+    <div class="bbody"><p>1. Le <b>pouvoir</b> : des droits effectifs qui donnent la capacité <b>actuelle</b> de diriger les <b>activités pertinentes</b> (celles qui pèsent sur les rendements : achats, ventes, financement, investissement, R&amp;D).</p><p>2. L'<b>exposition à des rendements variables</b> : dividendes, intérêts, commissions, mais aussi économies d'échelle ou baisses de coûts.</p><p>3. Le <b>lien</b> entre pouvoir et rendements : l'investisseur utilise son pouvoir <b>pour son propre compte</b>. S'il agit pour le compte d'un mandant, c'est un simple <b>mandataire</b> : pas de contrôle.</p><p>Sources du pouvoir : droits de vote, y compris <b>potentiels</b> s'ils sont exerçables à tout moment (obligations convertibles) ; droit de nommer ou révoquer les dirigeants ; contrat de gestion ; etc.</p></div>
+    <div class="foot"><p class="memo"><span class="tag">Mémo</span>« <b>P</b>rends <b>R</b>apidement le <b>L</b>oot » : <b>P</b>ouvoir, <b>R</b>endements, <b>L</b>ien. Les trois, sinon pas de contrôle.</p><p class="trap"><span class="tag">Piège</span>En IFRS, on peut avoir le pouvoir <b>sans</b> majorité des droits de vote, ou la majorité <b>sans</b> pouvoir (activités dirigées par un liquidateur, un État, un tribunal).</p></div>
+  </article>
+
+  <article class="card box">
+    <header><h3>Partenariats (IFRS 11) : activité conjointe ou coentreprise</h3></header>
+    <p class="q">Contrôle conjoint en IFRS : comment choisir la méthode ?</p>
+    <div class="bbody"><p><b>Partenariat</b> : accord <b>contractuel</b> donnant à deux parties ou plus le <b>contrôle conjoint</b> d'une opération. Les décisions sur les activités pertinentes exigent l'<b>unanimité</b>.</p><ul class="blist"><li><b>Activité conjointe</b> : les partenaires ont des droits sur les <b>actifs</b> et des obligations au titre des <b>passifs</b> → <b>consolidation partielle</b> (hors programme UE 4).</li><li><b>Coentreprise</b> : les partenaires ont des droits sur l'<b>actif net</b> seulement → <b>mise en équivalence</b>.</li></ul></div>
+    <div class="foot"><p class="ex"><span class="tag">Exemple</span>Alpha et Bêta apportent 100 000 € chacune à une SARL <b>Gamma</b> et se partageront l'actif net à la dissolution : <b>coentreprise</b>. Elles créent aussi une société en participation <b>Delta</b>, sans personnalité morale, et reprendront leurs apports à la dissolution : <b>activité conjointe</b>.</p><p class="trap"><span class="tag">Piège</span>Le contrôle conjoint <b>ne donne pas</b> l'intégration proportionnelle en IFRS pour une coentreprise : c'est la <b>mise en équivalence</b>.</p></div>
+  </article>
+
+  <article class="card box">
+    <header><h3>Entreprise associée (IAS 28)</h3></header>
+    <p class="q">Comment IAS 28 traite-t-elle l'influence notable ?</p>
+    <div class="bbody"><p><b>Entreprise associée</b> : entité sur laquelle l'investisseur a une <b>influence notable</b> (participer aux décisions sans les contrôler).</p><p>Seuil de <b>20 %</b> des droits de vote : simple <b>présomption</b>, dans les deux sens (20 % sans influence réelle, ou moins de 20 % avec influence prouvée).</p><p>Une autre entité majoritaire n'empêche pas l'influence notable. Les droits de vote <b>potentiels</b> comptent.</p></div>
+    
+  </article>
+
+  <figure class="compare">
+    <figcaption>Normes françaises ou IFRS : ce qui diffère</figcaption>
+    <div class="cgrid">
+      <div class="ccorner"></div><div class="ctop">ANC 2020-01</div><div class="ctop">IFRS 10, 11, IAS 28</div>
+      <div class="crow">Vocabulaire</div><div class="ccell"><p class="ccol">ANC 2020-01</p><p class="chead">Contrôle <b>exclusif</b> (de droit, de fait, contractuel)</p></div><div class="ccell"><p class="ccol">IFRS 10, 11, IAS 28</p><p class="chead"><b>Contrôle</b> (pouvoir, rendements, lien)</p></div>
+      <div class="crow">Droits de vote <b>potentiels</b></div><div class="ccell"><p class="ccol">ANC 2020-01</p><p class="chead"><b>Ignorés</b></p></div><div class="ccell"><p class="ccol">IFRS 10, 11, IAS 28</p><p class="chead"><b>Pris en compte</b> s'ils sont exerçables à tout moment</p></div>
+      <div class="crow">Contrôle conjoint</div><div class="ccell"><p class="ccol">ANC 2020-01</p><p class="chead">Intégration <b>proportionnelle</b></p></div><div class="ccell"><p class="ccol">IFRS 10, 11, IAS 28</p><p class="chead"><b>Coentreprise</b> : mise en équivalence</p><ul class="cchecks"><li>activité conjointe : consolidation partielle</li></ul></div>
+      <div class="crow">Influence notable</div><div class="ccell"><p class="ccol">ANC 2020-01</p><p class="chead">Mise en équivalence</p></div><div class="ccell"><p class="ccol">IFRS 10, 11, IAS 28</p><p class="chead">Mise en équivalence</p></div>
+    </div>
+  </figure>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Différence clé</span>Deux écarts tombent à l'examen : les <b>droits de vote potentiels</b> (comptés seulement en IFRS) et la <b>coentreprise</b> (proportionnelle en France, équivalence en IFRS).</p></div></div>
+</section>
+
+<section class="stage t1" id="pct-controle">
+  <h2><span class="n">3</span>Le pourcentage de contrôle</h2>
+  <article class="card box">
+    <header><h3>La règle de la chaîne</h3><span class="core">Par cœur</span></header>
+    <p class="q">Comment calculer le pourcentage de contrôle d'une sous-filiale ?</p>
+    <div class="bbody"><p>Le pourcentage de contrôle se mesure en <b>droits de vote</b>, détenus directement ou indirectement.</p><p>Les droits de vote d'une filiale sur une sous-filiale ne comptent que si la mère <b>contrôle exclusivement</b> cette filiale. On reprend alors <b>tel quel</b> le pourcentage de la filiale (on ne <b>multiplie pas</b>).</p><p>Dès qu'une société de la chaîne n'est plus sous contrôle exclusif, la chaîne est <b>rompue</b> : ses participations ne comptent plus.</p><p>Plusieurs chaînes : on <b>additionne</b> les détentions directes de la mère et les détentions des sociétés qu'elle contrôle exclusivement.</p></div>
+    <div class="foot"><p class="memo"><span class="tag">Mémo</span>Contrôle : on <b>additionne</b>, on ne <b>multiplie jamais</b>. Intérêts : on <b>multiplie</b> le long de la chaîne, puis on additionne les chaînes.</p></div>
+  </article>
+
+  <div class="tiles two">
+    <div class="tile"><h3>Exemple 1 : la chaîne se rompt</h3><p>M contrôle A (70 %). B est à 40 % via A : influence notable, pas de contrôle exclusif. Les 60 % de B sur C <b>ne comptent pas</b>.</p><svg class="graph" viewBox="0 0 370.40000000000003 68" width="370.40000000000003" height="68" role="img" aria-label="M détient A à 70 %, A détient B à 40 %, B détient C à 60 %"><path d="M55.0 34.0 Q84.4 34.0 111.8 34.0"/><polygon points="113.8,34.0 104.8,38.5 104.8,29.5"/><text class="lb" x="83.9" y="27.0">70 %</text><path d="M155.8 34.0 Q185.2 34.0 212.6 34.0"/><polygon points="214.6,34.0 205.6,38.5 205.6,29.5"/><text class="lb" x="184.7" y="27.0">40 %</text><path d="M256.6 34.0 Q286.0 34.0 313.4 34.0"/><polygon points="315.4,34.0 306.4,38.5 306.4,29.5"/><text class="lb" x="285.5" y="27.0">60 %</text><circle class="mother" cx="34" cy="34" r="21"/><text x="34" y="39">M</text><circle class="" cx="134.8" cy="34" r="21"/><text x="134.8" y="39">A</text><circle class="" cx="235.6" cy="34" r="21"/><text x="235.6" y="39">B</text><circle class="" cx="336.40000000000003" cy="34" r="21"/><text x="336.40000000000003" y="39">C</text></svg><p class="eg"><b>Ex.</b> Périmètre : A en intégration globale (70 %), B mise en équivalence (40 %), C hors périmètre.</p></div>
+    <div class="tile"><h3>Exemple 2 : la chaîne tient</h3><p>Avec 15 % en direct sur B : 15 % + 40 % (via A, contrôlée) = <b>55 %</b> sur B, contrôle exclusif. Les 60 % de B sur C comptent donc.</p><svg class="graph" viewBox="0 0 370.40000000000003 143.60000000000002" width="370.40000000000003" height="143.60000000000002" role="img" aria-label="M détient A à 70 %, A détient B à 40 %, M détient B à 15 %, B détient C à 60 %"><path d="M50.8 46.6 Q84.4 71.8 116.4 95.8"/><polygon points="118.0,97.0 108.1,95.2 113.5,88.0"/><text class="lb" x="95.6" y="60.0">70 %</text><path d="M151.6 97.0 Q185.2 71.8 217.2 47.8"/><polygon points="218.8,46.6 214.3,55.6 208.9,48.4"/><text class="lb" x="173.2" y="60.6">40 %</text><path d="M55.0 34.0 Q134.8 34.0 212.6 34.0"/><polygon points="214.6,34.0 205.6,38.5 205.6,29.5"/><text class="lb" x="134.3" y="27.0">15 %</text><path d="M256.6 34.0 Q286.0 34.0 313.4 34.0"/><polygon points="315.4,34.0 306.4,38.5 306.4,29.5"/><text class="lb" x="285.5" y="27.0">60 %</text><circle class="mother" cx="34" cy="34" r="21"/><text x="34" y="39">M</text><circle class="" cx="134.8" cy="109.60000000000001" r="21"/><text x="134.8" y="114.60000000000001">A</text><circle class="" cx="235.6" cy="34" r="21"/><text x="235.6" y="39">B</text><circle class="" cx="336.40000000000003" cy="34" r="21"/><text x="336.40000000000003" y="39">C</text></svg><p class="eg"><b>Ex.</b> Périmètre : A 70 %, B 55 %, C 60 %, toutes en intégration globale.</p></div>
+  </div>
+  <div class="card"><div class="foot"><p class="trap"><span class="tag">Piège</span>Le pourcentage de contrôle de M sur C n'est <b>pas</b> 70 % × 40 % × 60 %. On reprend les 60 % de B, si B est contrôlée exclusivement.</p></div></div>
+
+  <div class="tw"><table>
+    <caption>Quels titres compter dans les droits de vote ?</caption>
+    <thead><tr><th>Titre</th><th>Contrôle</th><th>Intérêts</th><th>Pourquoi</th></tr></thead>
+    <tbody>
+      <tr><th>Actions ordinaires</th><td><b>Oui</b></td><td><b>Oui</b></td><td>Une voix, un droit financier</td></tr>
+      <tr><th>Actions à <b>droit de vote double</b></th><td><b>Oui, ×2</b></td><td>Oui, ×1</td><td>Actions nominatives depuis au moins 2 ans (art. L. 225-123 C. com.)</td></tr>
+      <tr><th><b>Certificats de droit de vote</b></th><td><b>Oui</b></td><td>Non</td><td>Vote seul, sans dividende</td></tr>
+      <tr><th><b>Certificats d'investissement</b></th><td>Non</td><td><b>Oui</b></td><td>Dividende seul, sans vote</td></tr>
+      <tr><th><b>ADP sans droit de vote</b></th><td>Non</td><td><b>Oui</b></td><td>Dividende prioritaire, pas de vote</td></tr>
+      <tr><th>Actions <b>propres</b></th><td><b>Exclues</b> (numérateur et dénominateur)</td><td></td><td>Droits de vote supprimés (art. L. 233-31 C. com.) ; 10 % du capital au plus</td></tr>
+      <tr><th>Droits de vote <b>potentiels</b> (obligations convertibles)</th><td><b>IFRS seulement</b></td><td></td><td>Si exerçables à tout moment</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Mémo</span>Titres retirés des droits de vote : « Pas de vote en <b>PACA</b> » : actions <b>P</b>ropres, <b>A</b>DP sans droit de vote, <b>C</b>ertificats d'investissement, <b>A</b>utocontrôle.</p><p class="trap"><span class="tag">Piège</span>Les droits de vote <b>doubles</b> comptent aussi en IFRS. Seuls les droits de vote <b>potentiels</b> séparent les deux référentiels.</p></div></div>
+
+  <div class="tw"><table>
+    <caption>Les calculs du cours</caption>
+    <thead><tr><th>Situation</th><th>Calcul</th><th>% de contrôle</th></tr></thead>
+    <tbody>
+      <tr><th>Vote double : M a 100 000 ordinaires + 10 000 à vote double ; F1 compte 200 000 ordinaires + 12 000 à vote double</th><td>(100 000 + 10 000 × 2) / (200 000 + 12 000 × 2)</td><td><b>53,57 %</b> (FR = IFRS)</td></tr>
+      <tr><th>Vote double + 10 000 obligations convertibles à tout moment, détenues par M ; F1 : 200 000 + 20 000 à vote double</th><td>FR : (100 000 + 20 000) / (200 000 + 40 000) ;; IFRS : (120 000 + 10 000) / (240 000 + 10 000)</td><td>FR <b>50 %</b> ;; IFRS <b>52 %</b></td></tr>
+      <tr><th>Actions propres : M a 20 000 actions de F1 (100 000 actions, dont 5 000 détenues par F1)</th><td>20 000 / (100 000 − 5 000)</td><td><b>21,05 %</b> (FR = IFRS)</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="trap"><span class="tag">Convertibles</span>En IFRS, les actions potentielles s'ajoutent <b>au numérateur et au dénominateur</b>. Ici, 50 % (FR) ne donne pas le contrôle exclusif de droit ; 52 % (IFRS) donne le contrôle.</p></div></div>
+
+  <article class="card box">
+    <header><h3>Autocontrôle (hors programme 2027)</h3></header>
+    <p class="q">Que sont les actions d'autocontrôle ?</p>
+    <div class="bbody"><p>Titres de la consolidante détenus par une société qu'elle contrôle (exclusivement ou conjointement en ANC ; aussi sous influence notable en IFRS). Leurs droits de vote sont <b>supprimés</b>.</p></div>
+    <div class="foot"><p class="ex"><span class="tag">Exemple</span>M détient 1 600 des 2 000 actions de P ; P contrôle R, qui détient 160 actions de P. Contrôle de M sur P : 1 600 / (2 000 − 160) = <b>86,96 %</b>.</p><p class="memo"><span class="tag">Programme 2027</span>L'autocontrôle et les calculs d'intérêts en participations <b>réciproques ou circulaires</b> sont <b>hors programme</b>. Il suffit de savoir les reconnaître.</p></div>
+  </article>
+</section>
+
+<section class="stage t5" id="perimetre">
+  <h2><span class="n">4</span>Exclusions et dates</h2>
+  <figure class="compare">
+    <figcaption>Les exclusions du périmètre</figcaption>
+    <div class="cgrid">
+      <div class="ccorner"></div><div class="ctop">Normes françaises (ANC 2020-01)</div><div class="ctop">IFRS 10</div>
+      <div class="crow">Obligatoire</div><div class="ccell"><p class="ccol">Normes françaises (ANC 2020-01)</p><p class="chead"><b>Restrictions sévères et durables</b> qui remettent en cause le <b>contrôle</b> (ou l'influence) <b>ou</b> les <b>transferts de trésorerie</b> vers le groupe (décisions administratives, judiciaires, politiques)</p></div><div class="ccell"><p class="ccol">IFRS 10</p><p class="chead">Pas de notion de restrictions sévères</p><ul class="cchecks"><li>critère : le <b>contrôle effectif</b>. Activités dirigées par un <b>État</b>, un <b>tribunal</b>, un administrateur judiciaire, un liquidateur, un régulateur : pas de pouvoir, donc <b>exclusion</b></li></ul></div>
+      <div class="crow">Facultative (art. L. 233-19 C. com.)</div><div class="ccell"><p class="ccol">Normes françaises (ANC 2020-01)</p><p class="chead">Titres détenus <b>en vue de leur cession</b></p><ul class="cchecks"><li><b>intérêt négligeable</b> (seule ou avec d'autres) pour l'image fidèle</li><li>informations impossibles à obtenir <b>sans frais excessifs</b> ou dans les <b>délais</b></li></ul></div><div class="ccell"><p class="ccol">IFRS 10</p><p class="chead">Pas d'exclusion facultative</p><ul class="cchecks"><li>la matérialité joue seule</li></ul></div>
+    </div>
+  </figure>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Mémo</span>Exclusions facultatives : « <b>C</b>'est <b>N</b>on <b>C</b>onsolidé » : <b>C</b>ession, <b>N</b>égligeable, <b>C</b>oûts ou délais excessifs.</p><p class="trap"><span class="tag">Piège</span>L'exclusion n'est <b>pas un choix de gestion</b> : elle s'impose quand ses conditions sont réunies, et elle se <b>justifie dans l'annexe</b>. Cession d'une <b>partie</b> seulement des titres : le contrôle s'apprécie sur la fraction <b>gardée durablement</b> (art. 212-1 ANC 2020-01).</p><p class="trap"><span class="tag">Exemption ou exclusion</span>L'<b>exemption</b> (chapitre 2) dispense la mère de consolider ; l'<b>exclusion</b> sort <b>une</b> société d'un périmètre qui existe.</p></div></div>
+
+  <div class="tw"><table>
+    <caption>Entrée et sortie du périmètre</caption>
+    <thead><tr><th>Moment</th><th>Date retenue</th></tr></thead>
+    <tbody>
+      <tr><th>Entrée, achat en une fois</th><td>Date d'<b>acquisition</b> des titres</td></tr>
+      <tr><th>Entrée, achats en plusieurs fois</th><td>Date de <b>prise de contrôle</b> ou d'influence notable</td></tr>
+      <tr><th>Contrat qui fixe une autre date de transfert du contrôle</th><td>Date prévue <b>au contrat</b></td></tr>
+      <tr><th>Sortie</th><td>Date de <b>perte du contrôle</b> ou de l'influence notable</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="stage t4" id="methodes">
+  <h2><span class="n">5</span>Les méthodes de consolidation</h2>
+  <article class="card box">
+    <header><h3>Consolider, c'est substituer</h3><span class="core">Par cœur</span></header>
+    <p class="q">Que fait-on des titres de participation dans les comptes consolidés ?</p>
+    <div class="bbody"><p>On <b>remplace</b> les titres de participation au bilan de la consolidante par la <b>part des capitaux propres</b> de la société détenue qui leur correspond (résultat de l'exercice compris).</p><p>Deux façons de faire :</p><ul class="blist"><li><b>intégrer</b> les actifs, passifs, charges et produits de la société consolidée (intégration <b>globale</b> ou <b>proportionnelle</b>) ;</li><li><b>réévaluer</b> les titres à la quote-part des capitaux propres (mise en <b>équivalence</b>).</li></ul></div>
+    
+  </article>
+
+  <div class="tw"><table>
+    <caption>Quelle méthode selon le contrôle ?</caption>
+    <thead><tr><th>Contrôle</th><th>ANC 2020-01</th><th>IFRS</th></tr></thead>
+    <tbody>
+      <tr><th>Exclusif / contrôle</th><td>Intégration <b>globale</b></td><td>Intégration <b>globale</b></td></tr>
+      <tr><th>Conjoint</th><td>Intégration <b>proportionnelle</b></td><td>Coentreprise : mise en <b>équivalence</b> ;; activité conjointe : consolidation partielle (hors programme)</td></tr>
+      <tr><th>Influence notable</th><td>Mise en <b>équivalence</b></td><td>Mise en <b>équivalence</b></td></tr>
+      <tr><th>Moins de 20 %, chaîne rompue</th><td>Hors périmètre : titres au coût</td><td>Hors périmètre</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="tw"><table>
+    <caption>Ce que fait chaque méthode</caption>
+    <thead><tr><th>Méthode</th><th>Comptes de la filiale</th><th>Opérations réciproques</th><th>Minoritaires</th></tr></thead>
+    <tbody>
+      <tr><th>Intégration <b>globale</b></th><td>Repris à <b>100 %</b>, après retraitements</td><td><b>Éliminées</b> (titres contre capital, créances et dettes internes)</td><td>Capitaux propres et résultat partagés : groupe / <b>intérêts minoritaires</b> (FR) ou <b>participations ne donnant pas le contrôle</b> (IFRS)</td></tr>
+      <tr><th>Intégration <b>proportionnelle</b></th><td>Repris à hauteur du <b>% d'intérêts</b></td><td><b>Éliminées</b></td><td><b>Aucun</b> intérêt minoritaire</td></tr>
+      <tr><th>Mise en <b>équivalence</b></th><td><b>Pas intégrés</b> : les titres sont réévalués à la quote-part des capitaux propres</td><td>Créances et dettes <b>gardées</b> (traitées comme avec un tiers) ; seuls les <b>résultats internes</b> sont neutralisés, sur les titres mis en équivalence</td><td>Aucun</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Mémo</span>Mise en équivalence : la <b>différence</b> entre la valeur d'équivalence et le coût des titres va en <b>réserves consolidées</b> (richesse créée les années passées) et en <b>résultat consolidé</b> (richesse de l'exercice). Aucun actif ni passif n'est repris.</p><p class="trap"><span class="tag">Piège</span>En intégration <b>proportionnelle</b>, on prend le <b>% d'intérêts</b>, pas le % de contrôle.</p></div></div>
+</section>
+
+<section class="stage t0" id="interets">
+  <h2><span class="n">6</span>Le pourcentage d'intérêts</h2>
+  <article class="card box">
+    <header><h3>Ce que mesure le pourcentage d'intérêts</h3><span class="core">Par cœur</span></header>
+    <p class="q">À quoi sert le pourcentage d'intérêts, et comment se calcule-t-il ?</p>
+    <div class="bbody"><p>Part du <b>capital</b> (droits <b>financiers</b>) détenue directement ou indirectement par la mère : la part des <b>dividendes</b> qui lui revient.</p><p>Il sert à <b>répartir</b> les capitaux propres et le résultat entre <b>groupe</b> et <b>minoritaires</b> (intégration globale) et à fixer la <b>fraction intégrée</b> (intégration proportionnelle).</p><p><b>Direct</b>, avec des actions ordinaires : % d'intérêts = % de contrôle.</p><p><b>Indirect</b> : on <b>multiplie</b> les pourcentages le long de chaque chaîne, puis on <b>additionne</b> les chaînes, <b>à l'intérieur du périmètre</b>.</p></div>
+    <div class="foot"><p class="ex"><span class="tag">Exemple</span>A détient 80 % de B, qui détient 60 % de C. Intérêts de A dans C : 80 % × 60 % = <b>48 %</b>. Si C distribue 100 €, B reçoit 60 € et en reverse 80 % à A : 48 €.</p></div>
+  </article>
+
+  <figure class="compare">
+    <figcaption>Quelles chaînes retenir pour les intérêts ?</figcaption>
+    <div class="cgrid">
+      <div class="ccorner"></div><div class="ctop">ANC 2020-01</div><div class="ctop">IFRS</div>
+      <div class="crow">Via une société sous <b>contrôle exclusif</b></div><div class="ccell"><p class="ccol">ANC 2020-01</p><p class="chead"><b>Retenue</b>, obligatoirement</p></div><div class="ccell"><p class="ccol">IFRS</p><p class="chead"><b>Retenue</b>, obligatoirement</p></div>
+      <div class="crow">Via une société sous <b>contrôle conjoint</b></div><div class="ccell"><p class="ccol">ANC 2020-01</p><p class="chead"><b>Retenue</b>, obligatoirement</p></div><div class="ccell"><p class="ccol">IFRS</p><p class="chead"><b>Non retenue</b></p></div>
+      <div class="crow">Via une société sous <b>influence notable</b></div><div class="ccell"><p class="ccol">ANC 2020-01</p><p class="chead"><b>Sur option</b> : retenue ou non</p></div><div class="ccell"><p class="ccol">IFRS</p><p class="chead"><b>Non retenue</b></p></div>
+    </div>
+  </figure>
+  <div class="card"><div class="foot"><p class="memo"><span class="tag">Différence clé</span>En IFRS, on ne suit <b>que les chaînes de contrôle</b>. En France, on suit aussi le contrôle conjoint, et l'influence notable sur option.</p></div></div>
+
+  <div class="tiles two">
+    <div class="tile"><h3>Exemple du cours : F3</h3><p>M détient F1 à 90 % (contrôle) et F2 à 20 % (influence notable). F1 détient 70 % de F3, F2 en détient 30 %.</p><svg class="graph" viewBox="0 0 292 236" width="292" height="236" role="img" aria-label="M détient F1 à 90 %, M détient F2 à 20 %, F1 détient F3 à 70 %, F2 détient F3 à 30 %"><path d="M129.2 46.6 Q90.0 76.0 52.4 104.2"/><polygon points="50.8,105.4 55.3,96.4 60.7,103.6"/><text class="lb" x="102.0" y="95.2">90 %</text><path d="M162.8 46.6 Q202.0 76.0 239.6 104.2"/><polygon points="241.2,105.4 231.3,103.6 236.7,96.4"/><text class="lb" x="213.2" y="64.2">20 %</text><path d="M50.8 130.6 Q90.0 160.0 127.6 188.2"/><polygon points="129.2,189.4 119.3,187.6 124.7,180.4"/><text class="lb" x="101.2" y="148.2">70 %</text><path d="M241.2 130.6 Q202.0 160.0 164.4 188.2"/><polygon points="162.8,189.4 167.3,180.4 172.7,187.6"/><text class="lb" x="214.0" y="179.2">30 %</text><circle class="mother" cx="146" cy="34" r="21"/><text x="146" y="39">M</text><circle class="" cx="34" cy="118" r="21"/><text x="34" y="123">F1</text><circle class="" cx="258" cy="118" r="21"/><text x="258" y="123">F2</text><circle class="" cx="146" cy="202" r="21"/><text x="146" y="207">F3</text></svg></div>
+    <div class="tile"><h3>Le calcul</h3><p class="eg"><b>Ex.</b> FR, option « toutes les chaînes » : 90 % × 70 % + 20 % × 30 % = <b>69 %</b>.</p><p class="eg"><b>Ex.</b> FR sans les chaînes d'influence notable : 90 % × 70 % = <b>63 %</b>.</p><p class="eg"><b>Ex.</b> IFRS : seule la chaîne de contrôle, <b>63 %</b> obligatoirement.</p></div>
+  </div>
+  <div class="card"><div class="foot"><p class="trap"><span class="tag">Piège</span>Le contrôle de M sur F3 est de <b>70 %</b> (via F1, contrôlée), pas 63 %. Les 30 % de F2 ne comptent pas pour le contrôle : F2 n'est que sous influence notable.</p></div></div>
+</section>
+
+<section class="stage t1" id="entrainement">
+  <h2><span class="n">7</span>Entraînement : les exercices de la prof</h2>
+  <article class="card box">
+    <header><h3>Exercice 1 : groupe Alice</h3></header>
+    <p class="q">Contrôle, nature et méthode (normes françaises) pour chaque société ?</p>
+    <div class="bbody"><p>Alice détient 42 % du capital de <b>Béa</b> (dont 20 % du capital en ADP sans droit de vote, aucune chez Alice), 50 % de <b>Cléa</b> (X a les 50 % restants, contrat de contrôle commun), 30 % de <b>Diana</b>, 10 % d'<b>Éléa</b>. Béa détient 70 % de <b>Fiona</b> ; Diana détient 90 % de <b>Garance</b>.</p><ul class="blist"><li><b>Béa</b> : 42 / 80 = <b>52,5 %</b> de droits de vote → contrôle exclusif → intégration globale (intérêts : 42 %).</li><li><b>Cléa</b> : 50 %, partagé avec X par contrat → contrôle conjoint → intégration proportionnelle.</li><li><b>Diana</b> : 30 % → influence notable → mise en équivalence.</li><li><b>Éléa</b> : 10 % → hors périmètre.</li><li><b>Fiona</b> : 70 % via Béa, contrôlée → contrôle exclusif → intégration globale (intérêts : 42 % × 70 % = 29,4 %).</li><li><b>Garance</b> : chaîne rompue (Diana n'est pas contrôlée) → <b>hors périmètre</b>.</li></ul><p>IFRS : mêmes pourcentages (pas de droits de vote potentiels). Seule différence : Cléa, si c'est une <b>coentreprise</b>, est mise en équivalence.</p></div>
+    <div class="foot"><p class="trap"><span class="tag">Piège</span>Sur Béa, 42 % du capital donne <b>52,5 %</b> des votes : les ADP sans droit de vote sortent du dénominateur.</p></div>
+  </article>
+
+  <article class="card box">
+    <header><h3>Exercice 2 : groupe MISTRAL</h3></header>
+    <p class="q">Contrôle, nature et méthode (normes françaises) pour chaque société ?</p>
+    <div class="bbody"><ul class="blist"><li><b>Tramontane</b> : 70 % → exclusif → globale. <b>Cers</b> : 60 % via Tramontane → exclusif → globale.</li><li><b>Bise</b> : 20 % via Cers (contrôlée) → influence notable → équivalence. Ses 10 % sur Tramontane ne comptent pas (Bise n'est pas contrôlée).</li><li><b>Ponan</b> : 6 000 votes sur 10 000 = <b>60 %</b> → exclusif → globale. Intérêts : 7 000 / 20 000 = <b>35 %</b>.</li><li><b>Autan</b> : 60 % → exclusif → globale. <b>Galerne</b> : 10 % direct + 20 % via Autan = <b>30 %</b> → influence notable → équivalence.</li><li><b>Sirocco</b> : 10 % → hors périmètre.</li></ul></div>
+    <div class="foot"><p class="trap"><span class="tag">Piège</span>Ponan : 60 % de contrôle mais 35 % d'intérêts. Le contrôle compte les <b>votes</b>, les intérêts le <b>capital</b> (ADP comprises).</p></div>
+  </article>
+
+  <article class="card box">
+    <header><h3>Exercice 3 : groupe LIRAN</h3></header>
+    <p class="q">Contrôle, nature et méthode (normes françaises) pour chaque société ?</p>
+    <div class="bbody"><ul class="blist"><li><b>Pivert</b> : 10 000 actions, dont 2 500 à vote double (aucune chez Liran) → 12 500 voix. Liran : 6 500 / 12 500 = <b>52 %</b> → exclusif → globale.</li><li><b>Promelle</b> 55 % et <b>Bernard</b> 60 % → exclusif → globale.</li><li><b>Urbin</b> : 30 % via Bernard, contrôle partagé avec deux autres groupes → conjoint → proportionnelle.</li><li><b>Moreau</b> : 57 % direct + 25 % via Pivert = <b>82 %</b> → exclusif → globale. Les 5 % d'Urbin ne comptent pas (Urbin n'est pas sous contrôle exclusif).</li><li><b>Rivoire</b> : 30 % via Promelle → influence notable → équivalence.</li><li><b>Saulzoir</b> : 25 % via Promelle + 35 % via Moreau = <b>60 %</b> → exclusif → globale.</li></ul></div>
+    <div class="foot"><p class="trap"><span class="tag">Piège</span>Pivert : 65 % du capital ne donne que 52 % des voix, car les autres actionnaires ont des actions à vote double.</p></div>
+  </article>
+</section>
+
+<section class="stage t2" id="reciter">
+  <h2><span class="n">8</span>À réciter</h2>
+  <div class="tw"><table>
+    
+    <thead><tr><th>Question</th><th>Réponse</th></tr></thead>
+    <tbody>
+      <tr><th>% de contrôle / % d'intérêts</th><td>Votes → périmètre et méthode. Capital → partage groupe / minoritaires.</td></tr>
+      <tr><th>Contrôle exclusif : sources</th><td>De droit (&gt; 50 %), de fait (&gt; 40 % deux exercices, personne au-dessus), contractuel ou statutaire.</td></tr>
+      <tr><th>Contrôle conjoint : conditions</th><td>Contrôle, partagé entre un nombre limité d'associés, décisions communes par contrat.</td></tr>
+      <tr><th>Influence notable</th><td>Présumée à 20 % des droits de vote.</td></tr>
+      <tr><th>Synthèse des seuils (FR)</th><td>&gt; 50 % exclusif ; &gt; 40 % présomption d'exclusif ; ≥ 20 % influence notable ; &lt; 20 % hors périmètre.</td></tr>
+      <tr><th>IFRS 10 : contrôle</th><td>Pouvoir + rendements variables + lien entre les deux.</td></tr>
+      <tr><th>IFRS 11</th><td>Activité conjointe : consolidation partielle. Coentreprise : mise en équivalence.</td></tr>
+      <tr><th>Chaîne de contrôle</th><td>On reprend le % de la filiale si elle est contrôlée exclusivement ; sinon chaîne rompue. On additionne.</td></tr>
+      <tr><th>Titres exclus du contrôle</th><td>Actions propres, ADP sans droit de vote, certificats d'investissement, autocontrôle.</td></tr>
+      <tr><th>Seule différence de calcul FR / IFRS</th><td>Droits de vote potentiels, comptés en IFRS.</td></tr>
+      <tr><th>Exclusion obligatoire (FR)</th><td>Restrictions sévères et durables (contrôle ou trésorerie).</td></tr>
+      <tr><th>Exclusions facultatives (FR)</th><td>Cession, intérêt négligeable, coûts ou délais excessifs.</td></tr>
+      <tr><th>Méthodes (FR)</th><td>Exclusif : globale. Conjoint : proportionnelle. Influence notable : équivalence.</td></tr>
+      <tr><th>Intérêts indirects</th><td>Produit le long de chaque chaîne, somme des chaînes. IFRS : chaînes de contrôle seulement.</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="tw"><table>
+    <caption>Ce qui change par rapport au cours</caption>
+    <thead><tr><th>Point du cours</th><th>Correction</th></tr></thead>
+    <tbody>
+      <tr><th>ADP sans droit de vote : « au plus 25 % du capital » (art. L. 228-35-3)</th><td>Article abrogé depuis 2004. Aujourd'hui (art. L. 228-11 C. com.) : au plus <b>la moitié</b> du capital, <b>le quart</b> dans les sociétés cotées. L'exercice 2 (Ponan, 50 % d'ADP) suit d'ailleurs la règle actuelle.</td></tr>
+      <tr><th>Introduction : contrôle conjoint = « consolidation partielle en IFRS »</th><td>Seulement pour une <b>activité conjointe</b>. Une <b>coentreprise</b> est <b>mise en équivalence</b> en IFRS (section 2 du cours).</td></tr>
+      <tr><th>Autocontrôle « hors programme à partir de 2026 »</th><td>Le reste du cours dit « à partir de la session 2027 » : c'est le programme 2027 qui l'exclut.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<footer>
+  <p>Fiche bâtie sur le cours de la prof (chapitre 3, version mise à jour) et ses exercices 1 à 3 du chapitre 3. Les solutions des exercices sont proposées par Claude : la prof n'a pas encore donné de corrigé. L'exercice 4 (groupe VLV) n'est pas repris : son organigramme n'a pas pu être lu.</p>
+</footer>
+
+</div>
+
+<button id="toggle" type="button" aria-pressed="false">Me tester</button>
+<p class="teststate" aria-live="polite">Récite la règle et la sanction, puis touche la zone pour vérifier.</p>
+
+<script>
+(function(){
+  var btn=document.getElementById('toggle');
+  function reveal(el){ el.classList.add('shown'); }
+  btn.addEventListener('click',function(){
+    var on=!document.body.classList.contains('test');
+    document.body.classList.toggle('test',on);
+    btn.setAttribute('aria-pressed',on?'true':'false');
+    btn.textContent=on?'Tout afficher':'Me tester';
+    document.querySelectorAll('.shown').forEach(function(e){e.classList.remove('shown')});
+    document.querySelectorAll('.hideable, tbody tr, .fout, .ng-outs li, .chain-case, .tl-row').forEach(function(e){
+      if(on){e.setAttribute('tabindex','0')}else{e.removeAttribute('tabindex')}
+    });
+  });
+  document.addEventListener('click',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    var t=ev.target.closest('.hideable, tbody tr, .fout, .ng-outs li, .chain-case, .tl-row');
+    if(t)reveal(t);
+  });
+  document.addEventListener('keydown',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    if(ev.key!=='Enter'&&ev.key!==' ')return;
+    var t=ev.target.closest&&ev.target.closest('.hideable, tbody tr, .fout, .ng-outs li, .chain-case, .tl-row');
+    if(t&&t===ev.target){ev.preventDefault();reveal(t)}
+  });
+})();
+</script>
