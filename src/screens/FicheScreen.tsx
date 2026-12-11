@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { themeStyle } from '../components/themeStyle.ts';
 import { useAppData } from '../data/AppData.tsx';
-import { ficheUrl, flashUrl } from '../fiches/fiches.ts';
+import { exosUrl, ficheUrl, flashUrl } from '../fiches/fiches.ts';
 import { prepareFiche, shareTheme } from '../fiches/frame.ts';
 import { ficheSections } from '../fiches/library.ts';
 import { NotFound } from './NotFound.tsx';
@@ -28,12 +28,18 @@ function saveScroll(deckId: string, y: number): void {
   }
 }
 
-/** A fiche read for itself, full screen, with its table of contents. `flash`: the one-page version. */
-export function FicheScreen({ flash = false }: { flash?: boolean }) {
+/** What the reader shows: the course fiche, its one-page flash version, or the teacher's exercises. */
+export type FicheMode = 'fiche' | 'flash' | 'exos';
+const URLS: Record<FicheMode, (deckId: string) => string | undefined> = { fiche: ficheUrl, flash: flashUrl, exos: exosUrl };
+const SUFFIX: Record<FicheMode, string> = { fiche: '', flash: ' · Flash', exos: ' · Exercices' };
+
+/** A fiche read for itself, full screen, with its table of contents. */
+export function FicheScreen({ mode = 'fiche' }: { mode?: FicheMode }) {
   const { deckId = '' } = useParams();
   const { catalog } = useAppData();
-  const url = flash ? flashUrl(deckId) : ficheUrl(deckId);
-  const scrollId = flash ? `${deckId}-flash` : deckId;
+  const url = URLS[mode](deckId);
+  const scrollId = mode === 'fiche' ? deckId : `${deckId}-${mode}`;
+  const back = mode === 'exos' ? { to: '/fiches?vue=exercices', label: '‹ Exercices' } : { to: '/fiches', label: '‹ Fiches' };
   const deck = useMemo(() => catalog.tree.flatMap((ue) => ue.chapters).find((ch) => ch.deck.id === deckId)?.deck, [catalog, deckId]);
   const frame = useRef<HTMLIFrameElement>(null);
   const [raw, setRaw] = useState<string | null>(null);
@@ -88,9 +94,9 @@ export function FicheScreen({ flash = false }: { flash?: boolean }) {
   return (
     <div className="reader">
       <header className="reader-top">
-        <Link className="back" to="/fiches">‹ Fiches</Link>
+        <Link className="back" to={back.to}>{back.label}</Link>
         <div className="reader-title">
-          {deck && <span className="label">{deck.ue} · {chapterLabel(deck.chapitre)}{flash ? ' · Flash' : ''}</span>}
+          {deck && <span className="label">{deck.ue} · {chapterLabel(deck.chapitre)}{SUFFIX[mode]}</span>}
           <span className="ellipsis">{title}</span>
         </div>
         {sections.length > 0 && (

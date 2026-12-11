@@ -39,7 +39,8 @@ const router = createHashRouter([
   { path: '/test/:deckId/:themeId', element: <TestRoute /> },
   // A fiche is read full screen too.
   { path: '/fiches/:deckId', element: <FicheScreen /> },
-  { path: '/fiches/:deckId/flash', element: <FicheScreen flash /> },
+  { path: '/fiches/:deckId/flash', element: <FicheScreen mode="flash" /> },
+  { path: '/fiches/:deckId/exos', element: <FicheScreen mode="exos" /> },
   { path: '/quiz/:deckId', element: <QuizRoute /> },
   { path: '/cas/:scope', element: <CasQuizRoute /> },
   {

@@ -1,19 +1,48 @@
 import { chapterLabel } from '../cards/catalog.ts';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { useAppData } from '../data/AppData.tsx';
 import { PageHeader } from '../components/PageHeader.tsx';
 import { ueLabel, ueStyle } from '../components/ueColor.ts';
-import { flashUrl, hasFiche } from '../fiches/fiches.ts';
+import { exosUrl, flashUrl, hasFiche } from '../fiches/fiches.ts';
 import { ficheShelves } from '../fiches/library.ts';
 
+type View = 'cours' | 'exercices';
+const VIEWS: { value: View; label: string }[] = [
+  { value: 'cours', label: 'Cours' },
+  { value: 'exercices', label: 'Exercices' },
+];
+const hasExos = (deckId: string) => exosUrl(deckId) !== undefined;
+
+/** The course fiches and, in a second view, the teacher's exercises with their corrigés: never mixed. */
 export function FichesScreen() {
   const { catalog } = useAppData();
-  const shelves = ficheShelves(catalog.tree, hasFiche);
+  const [params, setParams] = useSearchParams();
+  const view: View = params.get('vue') === 'exercices' ? 'exercices' : 'cours';
+  const exos = view === 'exercices';
+  const shelves = ficheShelves(catalog.tree, exos ? hasExos : hasFiche);
 
   return (
     <main className="screen">
       <PageHeader eyebrow="À relire" title="Fiches" />
-      {shelves.length === 0 && <p className="muted">Les fiches de révision apparaîtront ici avec leurs chapitres.</p>}
+      <div className="segmented fiches-view" role="radiogroup" aria-label="Fiches de cours ou exercices">
+        {VIEWS.map((v) => (
+          <button
+            key={v.value}
+            type="button"
+            role="radio"
+            aria-checked={view === v.value}
+            className={view === v.value ? 'on' : undefined}
+            onClick={() => setParams(v.value === 'cours' ? {} : { vue: v.value }, { replace: true })}
+          >
+            {v.label}
+          </button>
+        ))}
+      </div>
+      {shelves.length === 0 && (
+        <p className="muted">
+          {exos ? 'Les exercices corrigés apparaîtront ici, chapitre par chapitre.' : 'Les fiches de révision apparaîtront ici avec leurs chapitres.'}
+        </p>
+      )}
       {shelves.map((shelf) => (
         <section key={shelf.ue} className="ue" style={ueStyle(catalog.tree, shelf.ue)}>
           <div className="ue-head plain">
@@ -26,15 +55,15 @@ export function FichesScreen() {
               <ul className="panel rows fiche-list">
                 {group.fiches.map((f) => (
                   <li key={f.deckId} className="row-split">
-                    <Link className="row" to={`/fiches/${f.deckId}`}>
+                    <Link className="row" to={exos ? `/fiches/${f.deckId}/exos` : `/fiches/${f.deckId}`}>
                       <span className="fiche-badge" aria-hidden="true">{f.chapitre < 0 ? '★' : f.chapitre}</span>
                       <span className="row-main">
-                        <span className="label">{chapterLabel(f.chapitre)}</span>
+                        <span className="label">{chapterLabel(f.chapitre)}{exos ? ' · Exercices' : ''}</span>
                         <span className="row-title">{f.titre}</span>
                       </span>
                       <span className="chevron" aria-hidden="true">›</span>
                     </Link>
-                    {flashUrl(f.deckId) && (
+                    {!exos && flashUrl(f.deckId) && (
                       <Link className="flash-btn" to={`/fiches/${f.deckId}/flash`} aria-label={`Fiche flash : ${f.titre}`}>
                         <span aria-hidden="true">⚡</span>Flash
                       </Link>

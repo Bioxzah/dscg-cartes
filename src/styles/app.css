@@ -1001,3 +1001,7 @@ label.kv { cursor: pointer; }
 /* Fiches tab: one subheading per part of a UE (Audit, Fusions…). */
 .fiche-group + .fiche-group { margin-top: 18px; }
 .fiche-group-title { margin: 0 0 8px; }
+
+/* Fiches tab: course fiches or exercises. */
+.fiches-view { margin: 0 0 18px; }
+.fiches-view button { flex: 1; }
