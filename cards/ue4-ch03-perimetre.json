@@ -523,6 +523,77 @@
       "question": "Ponan : 10 000 actions ordinaires et 10 000 ADP sans droit de vote. Mistral détient 6 000 ordinaires et 1 000 ADP. Contrôle et intérêts ?",
       "reponse": "Contrôle : 6 000 / 10 000 = **60 %** (exclusif).\nIntérêts : 7 000 / 20 000 = **35 %**.",
       "source": ""
+    },
+    {
+      "id": "ue4-ch03-059",
+      "theme": "controle-ifrs",
+      "type": "regle",
+      "question": "Pourquoi IFRS 10 compte-t-elle les obligations convertibles en actions dans le % de contrôle ?",
+      "reponse": "Si le porteur peut convertir **à tout moment**, il peut obtenir les droits de vote **dès aujourd'hui** : il a déjà le **pouvoir**. Les normes françaises ne comptent que les votes **existants**.",
+      "source": "IFRS 10"
+    },
+    {
+      "id": "ue4-ch03-060",
+      "theme": "pct-controle",
+      "type": "regle",
+      "question": "IFRS : comment intégrer des OCA convertibles à tout moment dans le % de contrôle ?",
+      "reponse": "Ajouter les actions que donneraient les OCA de la mère **au numérateur et au dénominateur**.",
+      "source": "IFRS 10"
+    },
+    {
+      "id": "ue4-ch03-061",
+      "theme": "pct-controle",
+      "type": "regle",
+      "question": "Les OCA modifient-elles le pourcentage d'intérêts ?",
+      "reponse": "**Non**, dans les deux référentiels : le % d'intérêts se calcule sur les actions **détenues aujourd'hui**. Les OCA ne jouent que sur le % de contrôle (en IFRS).",
+      "source": "IFRS 10"
+    },
+    {
+      "id": "ue4-ch03-062",
+      "theme": "pct-controle",
+      "type": "cas",
+      "question": "OCA convertibles seulement dans trois ans : comptent-elles dans le % de contrôle IFRS ?",
+      "reponse": "**Non** : le cours exige qu'elles soient convertibles **à tout moment**.",
+      "source": "IFRS 10"
+    },
+    {
+      "id": "ue4-ch03-063",
+      "theme": "pct-controle",
+      "type": "calcul",
+      "question": "M détient 45 000 des 100 000 actions de F (actions ordinaires) et des OCA de F convertibles à tout moment en 20 000 actions. % de contrôle FR et IFRS, conséquence ?",
+      "reponse": "FR : 45 000 / 100 000 = **45 %** → pas de contrôle de droit.\nIFRS : (45 000 + 20 000) / (100 000 + 20 000) = **54,17 %** → **contrôle** → intégration globale.",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-064",
+      "theme": "pct-controle",
+      "type": "qcm",
+      "question": "M : 120 000 voix sur 240 000 dans F1, plus des OCA convertibles à tout moment en 10 000 actions. % de contrôle IFRS ?",
+      "reponse": "(120 000 + 10 000) / (240 000 + 10 000) = **52 %**. Les actions potentielles vont au numérateur **et** au dénominateur.",
+      "source": "IFRS 10",
+      "choix": [
+        "50 %",
+        "52 %",
+        "54,17 %",
+        "130 000 / 240 000 = 54,2 %"
+      ],
+      "bonne": 1
+    },
+    {
+      "id": "ue4-ch03-065",
+      "theme": "controle-ifrs",
+      "type": "memo",
+      "question": "Les six différences FR / IFRS du chapitre 3 ?",
+      "reponse": "① Définition du contrôle (3 formes / 3 critères)\n② Obligations convertibles (ignorées / comptées)\n③ Contrôle conjoint (proportionnelle / partenariat : coentreprise en équivalence)\n④ Exclusion obligatoire (restrictions sévères / absence de pouvoir)\n⑤ Exclusions facultatives (trois / aucune)\n⑥ Chaînes du % d'intérêts (contrôle conjoint et option / contrôle seulement)",
+      "source": ""
+    },
+    {
+      "id": "ue4-ch03-066",
+      "theme": "controle-ifrs",
+      "type": "regle",
+      "question": "Qu'est-ce qui ne change pas entre normes françaises et IFRS dans le chapitre 3 ?",
+      "reponse": "Seuil de **20 %**, droits de vote **doubles**, certificats, actions **propres**, ADP sans droit de vote, règle de la **chaîne** de contrôle, intégration globale du contrôle, mise en équivalence de l'influence notable.",
+      "source": ""
     }
   ]
 }

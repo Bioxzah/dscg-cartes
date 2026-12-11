@@ -28,7 +28,7 @@ row: Diriger à plusieurs, par contrat | **Contrôle conjoint** ;; méthode : **
 row: Participer sans diriger | **Influence notable** ;; méthode : **mise en équivalence** | **Influence notable** sur une **entreprise associée** (IAS 28) ;; méthode : **mise en équivalence**
 row: Structure créée pour une opération | **Entité ad hoc** | **Entité structurée** (IFRS 12), consolidée si IFRS 10 conclut au contrôle
 row: Part des autres actionnaires | **Intérêts minoritaires** | **Participations ne donnant pas le contrôle**
-row: Droits de vote potentiels | **Ignorés** | **Pris en compte** s'ils sont exerçables à tout moment
+row: Obligations convertibles en actions (droits de vote potentiels) | **Ignorées** : seuls les votes existants comptent | **Comptées** si convertibles **à tout moment** ;; actions potentielles ajoutées au **numérateur et au dénominateur** du % de contrôle ;; jamais dans le % d'intérêts
 row: Exclusion obligatoire | **Restrictions sévères et durables** (contrôle ou trésorerie) | **Absence de pouvoir** (État, tribunal, liquidateur) : pas de contrôle
 row: Exclusions facultatives | Cession prévue, intérêt négligeable, coûts ou délais excessifs | **Aucune** : seule la matérialité joue
 row: Chaînes retenues pour le % d'intérêts | Contrôle exclusif et conjoint ;; influence notable **sur option** | **Chaînes de contrôle seulement**
