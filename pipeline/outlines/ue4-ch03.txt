@@ -36,6 +36,7 @@ txt: - fourniture d'**I**nformations techniques essentielles ;
 txt: - **P**articipation à l'élaboration des politiques, notamment des dividendes ;
 txt: - **É**change de dirigeants.
 memo: « L'influence notable, tu la sens aux **TRIPÉ**s » : **T**ransactions, **R**eprésentation, **I**nformations techniques, **P**olitiques, **É**change de dirigeants.
+trap[FR ≠ IFRS]: En IFRS, la société sous influence notable s'appelle une **entreprise associée** (IAS 28). Même seuil de 20 %, même méthode : mise en équivalence.
 -- flow | Normes françaises : quel contrôle, quelle méthode ?
 step: Étape 1 | Le pourcentage de contrôle dépasse-t-il 50 % ? | Contrôle de droit
 out: exe | Si oui | **Contrôle exclusif** → intégration **globale**.
@@ -70,8 +71,8 @@ txt: - **Coentreprise** : les partenaires ont des droits sur l'**actif net** seu
 ex: Alpha et Bêta apportent 100 000 € chacune à une SARL **Gamma** et se partageront l'actif net à la dissolution : **coentreprise**. Elles créent aussi une société en participation **Delta**, sans personnalité morale, et reprendront leurs apports à la dissolution : **activité conjointe**.
 memo[Tombe à l'examen]: Les associés ont un droit sur l'**actif net** de l'entreprise → **coentreprise**. Ils ont des **droits sur les actifs** et des **obligations sur les passifs** → **activité conjointe**.
 trap[FR ≠ IFRS]: Le contrôle conjoint **ne donne pas** l'intégration proportionnelle en IFRS pour une coentreprise : c'est la **mise en équivalence**.
--- box | Entreprise associée (IAS 28) | Comment IAS 28 traite-t-elle l'influence notable ?
-txt: **Entreprise associée** : entité sur laquelle l'investisseur a une **influence notable** (participer aux décisions sans les contrôler).
+-- box | Influence notable en IFRS : l'entreprise associée (IAS 28) | Comment s'appelle, en IFRS, une société sous influence notable ? | *
+txt: Influence notable en normes françaises → **entreprise associée** (ou entité associée) en IFRS : entité sur laquelle l'investisseur a une **influence notable** (participer aux décisions sans les contrôler). Méthode : **mise en équivalence**, comme en France.
 txt: Seuil de **20 %** des droits de vote : simple **présomption**, dans les deux sens (20 % sans influence réelle, ou moins de 20 % avec influence prouvée).
 txt: Une autre entité majoritaire n'empêche pas l'influence notable. Les droits de vote **potentiels** comptent.
 -- compare | Normes françaises ou IFRS : ce qui diffère | ANC 2020-01 | IFRS 10, 11, IAS 28
