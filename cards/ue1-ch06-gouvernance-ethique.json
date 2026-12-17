@@ -1,0 +1,569 @@
+{
+ "schema": 1,
+ "deck": {
+  "id": "ue1-ch06",
+  "ue": "UE1",
+  "ueTitre": "Gestion juridique, fiscale et sociale",
+  "chapitre": 6,
+  "titre": "Gouvernance et éthique",
+  "themes": [
+   {
+    "id": "codes",
+    "titre": "Codes de gouvernance",
+    "couleur": "sarcelle",
+    "ordre": 1
+   },
+   {
+    "id": "conseils",
+    "titre": "Mandats et conseils de la SA",
+    "couleur": "bleu",
+    "ordre": 2
+   },
+   {
+    "id": "associes",
+    "titre": "Contrôle des associés et responsabilité",
+    "couleur": "violet",
+    "ordre": 3
+   },
+   {
+    "id": "conventions",
+    "titre": "Conventions avec les dirigeants",
+    "couleur": "rouge",
+    "ordre": 4
+   },
+   {
+    "id": "remuneration",
+    "titre": "Rémunération des mandataires",
+    "couleur": "vert",
+    "ordre": 5
+   },
+   {
+    "id": "methode",
+    "titre": "Méthode",
+    "couleur": "ardoise",
+    "ordre": 6
+   }
+  ]
+ },
+ "cards": [
+  {
+   "id": "ue1-ch06-001",
+   "theme": "codes",
+   "type": "regle",
+   "question": "Un code de gouvernance comme le code AFEP-MEDEF a-t-il force de loi ?",
+   "reponse": "**Non** : c'est de la **soft law**, des recommandations privées de bonnes pratiques. AFEP-MEDEF vise les sociétés cotées, Middlenext les valeurs moyennes et les non cotées.",
+   "source": "Code AFEP-MEDEF ; code Middlenext"
+  },
+  {
+   "id": "ue1-ch06-002",
+   "theme": "codes",
+   "type": "regle",
+   "question": "Que signifie le principe « comply or explain » pour une société cotée ?",
+   "reponse": "« Appliquer ou expliquer » : dans son **rapport sur le gouvernement d'entreprise**, elle indique son code de référence, les recommandations qu'elle **écarte** et les **raisons précises** de chaque écart. Sans code, elle explique ce choix.",
+   "source": "Art. L. 22-10-10 C. com."
+  },
+  {
+   "id": "ue1-ch06-003",
+   "theme": "codes",
+   "type": "regle",
+   "question": "Une société cotée s'écarte d'une recommandation du code AFEP-MEDEF : quelle conséquence ?",
+   "reponse": "L'écart est **permis** et la décision reste valable. Seule l'**explication** est obligatoire. Pression : CAC, **AMF**, **HCGE** (observations) et investisseurs.",
+   "source": "Art. L. 22-10-10 C. com."
+  },
+  {
+   "id": "ue1-ch06-004",
+   "theme": "conseils",
+   "type": "regle",
+   "question": "Combien de mandats d'administrateur ou de membre du conseil de surveillance une personne physique peut-elle cumuler ?",
+   "reponse": "**5** au plus, dans des **SA** ayant leur siège en France. Les mandats dans des SAS ou des SARL ne comptent pas.",
+   "source": "Art. L. 225-21, L. 225-77 et L. 225-94 C. com."
+  },
+  {
+   "id": "ue1-ch06-005",
+   "theme": "conseils",
+   "type": "regle",
+   "question": "Cumul des mandats d'administrateur : comment comptent les mandats dans un groupe ?",
+   "reponse": "Les mandats dans les sociétés **contrôlées** par la société où il siège déjà **ne comptent pas**.\nJusqu'à 5 mandats dans des sociétés **non cotées** contrôlées par une même société comptent pour **un seul**.",
+   "source": "Art. L. 225-21 C. com."
+  },
+  {
+   "id": "ue1-ch06-006",
+   "theme": "conseils",
+   "type": "regle",
+   "question": "Combien de mandats de direction (DG, membre du directoire, DG unique) une personne peut-elle exercer dans des SA ?",
+   "reponse": "**Un**, en principe. Exceptions : un 2e dans une société **contrôlée** par la première, et un autre dans une société **non cotée**.",
+   "source": "Art. L. 225-54-1 et L. 225-67 C. com."
+  },
+  {
+   "id": "ue1-ch06-007",
+   "theme": "conseils",
+   "type": "regle",
+   "question": "Quel est le plafond global de mandats sociaux dans les SA, et quand est-il réduit ?",
+   "reponse": "**5** mandats au total (DG, directoire, administrateur, conseil de surveillance).\nRéduit à **3** pour les mandats dans des sociétés **cotées**, si la personne dirige une cotée d'au moins **5 000** salariés en France ou **10 000** dans le monde (filiales comprises).",
+   "source": "Art. L. 225-94-1 C. com."
+  },
+  {
+   "id": "ue1-ch06-008",
+   "theme": "conseils",
+   "type": "regle",
+   "question": "Que se passe-t-il quand une nomination fait dépasser le plafond de mandats ?",
+   "reponse": "L'intéressé a **3 mois** pour quitter le mandat de son choix. Sinon, il est **réputé démis du nouveau mandat** et **restitue** les rémunérations perçues. Les décisions auxquelles il a pris part restent **valables**.",
+   "source": "Art. L. 225-21 et L. 225-94-1 C. com."
+  },
+  {
+   "id": "ue1-ch06-009",
+   "theme": "conseils",
+   "type": "regle",
+   "question": "Le mandat de directeur général délégué compte-t-il dans le cumul des mandats ?",
+   "reponse": "**Non**. Les plafonds visent les mandats d'administrateur, de membre du conseil de surveillance, de DG, de membre du directoire et de DG unique.",
+   "source": "Art. L. 225-94-1 C. com."
+  },
+  {
+   "id": "ue1-ch06-010",
+   "theme": "conseils",
+   "type": "memo",
+   "question": "Quel mémo pour le plafond de mandats et sa sanction ?",
+   "reponse": "« **Cinq slots** dans l'inventaire, **trois en mode hardcore** » : 5 mandats au total, 3 dans les cotées pour le boss d'une très grande cotée.\nUn objet en trop : **3 mois** pour le jeter, sinon le jeu supprime le **dernier ramassé**.",
+   "source": "Art. L. 225-94-1 C. com."
+  },
+  {
+   "id": "ue1-ch06-011",
+   "theme": "conseils",
+   "type": "cas",
+   "question": "M. Darras est DG de la SA Ferlane, non cotée, de 400 salariés, et administrateur de trois SA indépendantes non cotées : Alto (depuis 2021), Brio (2023) et Cassis (2024). Le 10 février N, l'assemblée de la SA Delta, sans lien avec les autres, le nomme administrateur. Le 2 juin N, il siège toujours partout.\n\n**M. Darras est-il en situation régulière, et quelle est la conséquence ?**",
+   "reponse": "**Problème** : le cumul de ces mandats dépasse-t-il le plafond légal, et quelle sanction en l'absence de régularisation ?\n**Règle** : 5 mandats d'administrateur au plus (art. L. 225-21 C. com.) et 5 mandats au total, DG compris (art. L. 225-94-1 C. com.) ; sinon, 3 mois pour se démettre, à défaut démission réputée du nouveau mandat et restitution des rémunérations.\n**Application** : 4 mandats d'administrateur, sous le plafond de 5. Mais au total : DG de Ferlane + 4 mandats = 5, ce qui reste permis. Aucune société n'est cotée : le plafond de 3 ne joue pas.\n**Conclusion** : situation régulière, M. Darras peut garder ses 5 mandats. Conseil : il ne peut plus accepter aucun mandat dans une SA sans en quitter un dans les 3 mois."
+  },
+  {
+   "id": "ue1-ch06-012",
+   "theme": "conseils",
+   "type": "regle",
+   "question": "Quelles SA doivent avoir au moins 40 % de chaque sexe dans leur conseil ?",
+   "reponse": "Les SA **cotées**, et celles qui ont, pour le **3e exercice consécutif**, au moins **250 salariés** et **50 M€** de chiffre d'affaires ou de total de bilan.",
+   "source": "Art. L. 225-18-1 et L. 22-10-3 C. com."
+  },
+  {
+   "id": "ue1-ch06-013",
+   "theme": "conseils",
+   "type": "regle",
+   "question": "Mixité : quelle règle pour un conseil de 8 membres ou moins ?",
+   "reponse": "L'écart entre le nombre d'hommes et de femmes ne peut pas dépasser **2**.",
+   "source": "Art. L. 225-18-1 C. com."
+  },
+  {
+   "id": "ue1-ch06-014",
+   "theme": "conseils",
+   "type": "regle",
+   "question": "Quelle sanction en cas de non-respect de la mixité du conseil ?",
+   "reponse": "**Nullité** de la nomination qui ne corrige pas le déséquilibre, sans annuler les décisions du conseil. **Suspension** du versement de la rémunération des administrateurs jusqu'à la régularisation.",
+   "source": "Art. L. 225-18-1 et L. 225-45 C. com."
+  },
+  {
+   "id": "ue1-ch06-015",
+   "theme": "conseils",
+   "type": "regle",
+   "question": "Quand une SA doit-elle avoir des administrateurs représentant les salariés, et combien ?",
+   "reponse": "Après **2 exercices** de suite avec au moins **1 000** salariés en France ou **5 000** en France et à l'étranger (avec les filiales).\nConseil de 8 membres ou moins : **1** ; plus de 8 : **2**.",
+   "source": "Art. L. 225-27-1 C. com."
+  },
+  {
+   "id": "ue1-ch06-016",
+   "theme": "conseils",
+   "type": "regle",
+   "question": "Quand faut-il nommer des administrateurs représentant les salariés actionnaires ?",
+   "reponse": "Quand les salariés détiennent plus de **3 %** du capital : dans toute SA **cotée**, et dans une SA non cotée qui a au moins **1 000** salariés en France ou **5 000** avec l'étranger (2 exercices de suite). Un ou plusieurs, élus par l'assemblée.",
+   "source": "Art. L. 225-23 et L. 22-10-5 C. com."
+  },
+  {
+   "id": "ue1-ch06-017",
+   "theme": "conseils",
+   "type": "regle",
+   "question": "Représentant du CSE au conseil et administrateur représentant les salariés : quelle différence ?",
+   "reponse": "L'**administrateur salarié** est un mandataire social à part entière : il **vote**.\nLes **représentants du CSE** (en principe 2) n'ont qu'une **voix consultative** : ils ne sont pas administrateurs.",
+   "source": "Art. L. 225-27-1 C. com. ; art. L. 2312-72 C. trav."
+  },
+  {
+   "id": "ue1-ch06-018",
+   "theme": "conseils",
+   "type": "cas",
+   "question": "La SA Orbis, 1 400 salariés en France depuis trois ans, a un conseil de 10 administrateurs élus par l'assemblée et un administrateur élu par les salariés. Deux élus du CSE assistent aussi aux séances. Le 15 mars N, le conseil adopte un projet de fermeture d'usine par 6 voix contre 5 : les deux élus du CSE ont voté contre et leurs voix ont été comptées.\n\n**La délibération est-elle régulière ?**",
+   "reponse": "**Problème** : les représentants du CSE et les administrateurs salariés ont-ils le même droit de vote au conseil ?\n**Règle** : les représentants du CSE assistent au conseil avec **voix consultative** (art. L. 2312-72 C. trav.) ; les administrateurs représentant les salariés sont obligatoires au-delà de 1 000 salariés en France pendant 2 exercices, au nombre de 2 si le conseil compte plus de 8 membres (art. L. 225-27-1 C. com.).\n**Application** : les deux élus du CSE ne pouvaient pas voter ; sans leurs voix, le projet obtient 6 voix contre 3. Par ailleurs, Orbis dépasse 1 000 salariés et son conseil compte 10 membres : il lui faut **deux** administrateurs salariés, elle n'en a qu'un.\n**Conclusion** : les voix du CSE doivent être retirées, le projet reste adopté. Conseil : régulariser la composition en faisant désigner un second administrateur salarié."
+  },
+  {
+   "id": "ue1-ch06-019",
+   "theme": "associes",
+   "type": "regle",
+   "question": "Information permanente et information préalable à l'assemblée : quelle différence ?",
+   "reponse": "**Permanente** : à tout moment, l'associé consulte les documents des derniers exercices (comptes, rapports, procès-verbaux).\n**Préalable** : avant chaque assemblée, il reçoit les documents utiles au vote (comptes, rapports, résolutions).",
+   "source": "Art. L. 223-26 et L. 225-115 s. C. com."
+  },
+  {
+   "id": "ue1-ch06-020",
+   "theme": "associes",
+   "type": "regle",
+   "question": "Qui peut poser des questions écrites sur les faits menaçant la continuité de l'exploitation, en SARL et en SA ?",
+   "reponse": "**SARL** : tout associé **non gérant**, 2 fois par exercice.\n**SA** : les actionnaires détenant **5 %** du capital (ou une association d'actionnaires), 2 fois par exercice.",
+   "source": "Art. L. 223-36 et L. 225-232 C. com."
+  },
+  {
+   "id": "ue1-ch06-021",
+   "theme": "associes",
+   "type": "regle",
+   "question": "Qu'est-ce que l'expertise de gestion ?",
+   "reponse": "Une demande en justice pour qu'un **expert** fasse un rapport sur **une ou plusieurs opérations de gestion déterminées**. Ce n'est pas un audit général de la société.",
+   "source": "Art. L. 223-37 et L. 225-231 C. com."
+  },
+  {
+   "id": "ue1-ch06-022",
+   "theme": "associes",
+   "type": "regle",
+   "question": "Expertise de gestion en SA ou en SAS : quelles conditions ?",
+   "reponse": "Actionnaires détenant **5 %** du capital, seuls ou groupés. **Question écrite** préalable aux dirigeants, puis absence de réponse ou réponse insatisfaisante dans le **mois** : saisine du juge des référés.",
+   "source": "Art. L. 225-231 C. com."
+  },
+  {
+   "id": "ue1-ch06-023",
+   "theme": "associes",
+   "type": "regle",
+   "question": "Expertise de gestion en SARL : quelles conditions ?",
+   "reponse": "Associés détenant **10 %** du capital, seuls ou groupés. Ils saisissent **directement** le juge, sans question écrite préalable.",
+   "source": "Art. L. 223-37 C. com."
+  },
+  {
+   "id": "ue1-ch06-024",
+   "theme": "associes",
+   "type": "regle",
+   "question": "Cass. com., 14 février 2006 : quelle exigence pour l'expertise de gestion ?",
+   "reponse": "Les questions écrites préalables doivent porter sur des **opérations de gestion précises**. Une interrogation générale sur la politique de gestion ne suffit pas : la demande d'expertise est irrecevable.",
+   "source": "Cass. com., 14 févr. 2006, n° 05-11.822"
+  },
+  {
+   "id": "ue1-ch06-025",
+   "theme": "associes",
+   "type": "cas",
+   "question": "Mme Lebrun détient 7 % du capital de la SA Calvane. Le 5 avril N, elle apprend que Calvane a acheté 2,4 M€ un terrain revendu 900 000 € deux ans plus tôt. Le 20 avril, sans avoir contacté la direction, elle demande au juge des référés un expert chargé « d'auditer la gestion de Calvane depuis trois ans ».\n\n**Sa demande peut-elle aboutir ?**",
+   "reponse": "**Problème** : une actionnaire de SA peut-elle obtenir une expertise de gestion sans question préalable et sur toute la gestion ?\n**Règle** : les actionnaires détenant 5 % du capital peuvent poser des questions écrites sur une ou plusieurs opérations de gestion ; à défaut de réponse satisfaisante dans le mois, ils demandent un expert en référé (art. L. 225-231 C. com. ; Cass. com., 14 févr. 2006).\n**Application** : 7 % suffit. Mais elle n'a posé aucune question écrite, et sa demande vise toute la gestion, pas une opération précise.\n**Conclusion** : demande irrecevable en l'état. Conseil : écrire au président du conseil sur l'achat du terrain, puis saisir le juge si la réponse manque ou reste insuffisante après un mois."
+  },
+  {
+   "id": "ue1-ch06-026",
+   "theme": "associes",
+   "type": "regle",
+   "question": "Action sociale ou action individuelle : quel est le critère ?",
+   "reponse": "**Qui subit le préjudice**. La société : action **sociale**. L'associé ou le tiers, de façon **personnelle et distincte** : action **individuelle**.",
+   "source": "Art. L. 225-252 et L. 223-22 C. com."
+  },
+  {
+   "id": "ue1-ch06-027",
+   "theme": "associes",
+   "type": "regle",
+   "question": "Action sociale ut universi et ut singuli : quelle différence ?",
+   "reponse": "**Ut universi** : exercée par les **dirigeants** au nom de la société.\n**Ut singuli** : exercée par un ou plusieurs **associés** au nom et pour le compte de la société. Les dommages-intérêts vont à la **société**.",
+   "source": "Art. L. 225-252 et L. 223-22 C. com."
+  },
+  {
+   "id": "ue1-ch06-028",
+   "theme": "associes",
+   "type": "regle",
+   "question": "Dans quel délai agir en responsabilité contre un dirigeant de SA ou de SARL ?",
+   "reponse": "**3 ans** depuis le fait dommageable ou, s'il a été dissimulé, depuis sa **révélation**. 10 ans si le fait est un crime.",
+   "source": "Art. L. 225-254 et L. 223-23 C. com."
+  },
+  {
+   "id": "ue1-ch06-029",
+   "theme": "associes",
+   "type": "regle",
+   "question": "Cass. com., 4 novembre 2021 : quelle condition pour l'action individuelle d'un associé ?",
+   "reponse": "Un préjudice **personnel et distinct** de celui de la société, que la réparation du préjudice social n'effacerait pas. La seule qualité d'associé ne suffit pas.",
+   "source": "Cass. com., 4 nov. 2021, n° 19-12.342"
+  },
+  {
+   "id": "ue1-ch06-030",
+   "theme": "associes",
+   "type": "regle",
+   "question": "Cass. com., 9 mars 2010 : l'actionnaire qui agit contre un dirigeant doit-il prouver une faute séparable de ses fonctions ?",
+   "reponse": "**Non** : il lui suffit de prouver un préjudice personnel. La faute séparable (intentionnelle, d'une particulière gravité) n'est exigée que du **tiers**.",
+   "source": "Cass. com., 9 mars 2010, n° 08-21.547"
+  },
+  {
+   "id": "ue1-ch06-031",
+   "theme": "associes",
+   "type": "regle",
+   "question": "La baisse de valeur de ses parts est-elle un préjudice personnel de l'associé ?",
+   "reponse": "**Non** : c'est le reflet du préjudice de la société. La réparation passe par l'**action sociale**.",
+   "source": "Cass. com., 4 nov. 2021, n° 19-12.342"
+  },
+  {
+   "id": "ue1-ch06-032",
+   "theme": "associes",
+   "type": "cas",
+   "question": "M. Ruiz, gérant de la SARL Optiflow, détourne en N vers sa propre entreprise un marché de 300 000 € destiné à la société. Mme Klein, associée à 20 %, constate la chute de valeur de ses parts. Elle découvre aussi que M. Ruiz lui a montré en janvier N de faux comptes pour lui racheter 10 % de ses parts à moitié prix.\n\n**Quelles actions Mme Klein peut-elle exercer, et à qui profiteront les dommages-intérêts ?**",
+   "reponse": "**Problème** : quelle action pour chaque préjudice causé par la faute du gérant ?\n**Règle** : le gérant répond de ses fautes (art. L. 223-22 C. com.) ; un associé peut exercer l'action sociale ut singuli pour le préjudice de la société ; l'action individuelle suppose un préjudice personnel et distinct (Cass. com., 4 nov. 2021).\n**Application** : le marché détourné et la baisse de valeur des parts sont le préjudice de la société. Le rachat à moitié prix grâce à de faux comptes ne touche que Mme Klein.\n**Conclusion** : pour le marché, action sociale ut singuli, dommages-intérêts versés à Optiflow. Pour le rachat, action individuelle, dommages-intérêts versés à Mme Klein. Agir dans les 3 ans du fait dommageable, ou de sa révélation s'il a été dissimulé (art. L. 223-23 C. com.)."
+  },
+  {
+   "id": "ue1-ch06-033",
+   "theme": "associes",
+   "type": "regle",
+   "question": "Cass. com., 18 avril 1961 : quand y a-t-il abus de majorité ?",
+   "reponse": "Quand la décision est **contraire à l'intérêt social** et prise dans l'**unique dessein** de favoriser les majoritaires au détriment des minoritaires.",
+   "source": "Cass. com., 18 avr. 1961"
+  },
+  {
+   "id": "ue1-ch06-034",
+   "theme": "associes",
+   "type": "regle",
+   "question": "Quelle sanction pour un abus de majorité ?",
+   "reponse": "**Nullité** de la décision et **dommages-intérêts** dus par les majoritaires qui l'ont votée.",
+   "source": "Art. 1844-10 et 1240 C. civ."
+  },
+  {
+   "id": "ue1-ch06-035",
+   "theme": "associes",
+   "type": "regle",
+   "question": "Une rémunération très élevée du dirigeant suffit-elle à caractériser un abus de majorité ?",
+   "reponse": "**Non** : ce n'est qu'un **indice**. Il faut prouver l'atteinte à l'intérêt social et le dessein de favoriser les majoritaires.",
+   "source": "Cass. com., 18 avr. 1961"
+  },
+  {
+   "id": "ue1-ch06-036",
+   "theme": "associes",
+   "type": "cas",
+   "question": "La SARL Brenne a deux associés : M. Vidal, gérant, 75 % des parts, et Mme Hart, 25 %. Depuis cinq ans, tous les bénéfices sont mis en réserve. Le 30 juin N, M. Vidal fait voter le triplement de sa rémunération, portée à 240 000 €, alors que le chiffre d'affaires baisse et que la société emprunte pour payer ses fournisseurs.\n\n**Mme Hart peut-elle faire annuler cette décision ?**",
+   "reponse": "**Problème** : la décision fixant la rémunération du gérant majoritaire constitue-t-elle un abus de majorité ?\n**Règle** : l'abus suppose une décision contraire à l'intérêt social, prise dans l'unique dessein de favoriser les majoritaires au détriment des minoritaires (Cass. com., 18 avr. 1961) ; sanction : nullité et dommages-intérêts.\n**Application** : la hausse pèse sur une société en difficulté qui emprunte : elle est contraire à son intérêt. Elle profite au seul majoritaire, qui prive en même temps Mme Hart de tout dividende : rupture d'égalité. Le montant élevé n'est qu'un indice, mais il est ici corroboré.\n**Conclusion** : oui, Mme Hart peut demander l'annulation de la décision et des dommages-intérêts à M. Vidal. M. Vidal pouvait voter (la rémunération du gérant n'est pas une convention réglementée), mais pas abuser de sa majorité."
+  },
+  {
+   "id": "ue1-ch06-037",
+   "theme": "conventions",
+   "type": "regle",
+   "question": "Quelles sont les trois catégories de conventions entre une société et ses dirigeants ?",
+   "reponse": "**Libres** : opérations courantes à conditions normales.\n**Interdites** : prêts, découverts, cautions ou avals au profit d'un dirigeant personne physique.\n**Réglementées** : toutes les autres conventions avec une personne visée.",
+   "source": "Art. L. 225-38 à L. 225-43 C. com."
+  },
+  {
+   "id": "ue1-ch06-038",
+   "theme": "conventions",
+   "type": "memo",
+   "question": "Quel mémo pour qualifier une convention avec un dirigeant ?",
+   "reponse": "Le **feu tricolore** : **vert**, la convention libre (on passe) ; **orange**, la réglementée (on passe en suivant la procédure) ; **rouge**, l'interdite (on ne passe jamais).",
+   "source": "Art. L. 225-38 à L. 225-43 C. com."
+  },
+  {
+   "id": "ue1-ch06-039",
+   "theme": "conventions",
+   "type": "regle",
+   "question": "Qu'est-ce qu'une convention libre ?",
+   "reponse": "Une **opération courante** (habituelle pour la société) conclue à des **conditions normales** (celles du marché). Elle échappe à la procédure.",
+   "source": "Art. L. 225-39, L. 223-20 et L. 227-11 C. com."
+  },
+  {
+   "id": "ue1-ch06-040",
+   "theme": "conventions",
+   "type": "regle",
+   "question": "Dans une SA, quelles personnes sont visées par les conventions réglementées ?",
+   "reponse": "DG, DGD, administrateurs (ou membres du directoire et du conseil de surveillance), actionnaire de plus de **10 %** des droits de vote ou la société qui le contrôle, directement ou par **personne interposée**, et les entreprises qu'ils dirigent.",
+   "source": "Art. L. 225-38 et L. 225-86 C. com."
+  },
+  {
+   "id": "ue1-ch06-041",
+   "theme": "conventions",
+   "type": "regle",
+   "question": "Quelle procédure pour une convention réglementée dans une SA ?",
+   "reponse": "1. **Autorisation préalable** motivée du conseil, sans vote de l'intéressé.\n2. **Rapport spécial** du CAC.\n3. **Approbation de l'assemblée**, sans vote de l'intéressé.",
+   "source": "Art. L. 225-38 et L. 225-40 C. com."
+  },
+  {
+   "id": "ue1-ch06-042",
+   "theme": "conventions",
+   "type": "regle",
+   "question": "SA : quelle sanction pour une convention réglementée conclue sans autorisation préalable du conseil ?",
+   "reponse": "**Nullité possible** si elle a eu des **conséquences dommageables** pour la société. Délai : **3 ans** depuis la convention ou sa révélation. L'assemblée peut couvrir la nullité par un vote sur rapport spécial.",
+   "source": "Art. L. 225-42 C. com."
+  },
+  {
+   "id": "ue1-ch06-043",
+   "theme": "conventions",
+   "type": "regle",
+   "question": "SA : l'assemblée refuse d'approuver une convention autorisée par le conseil. Quelle conséquence ?",
+   "reponse": "La convention **produit ses effets**. Ses conséquences dommageables pour la société peuvent être mises à la charge de l'**intéressé** et des autres administrateurs.",
+   "source": "Art. L. 225-41 C. com."
+  },
+  {
+   "id": "ue1-ch06-044",
+   "theme": "conventions",
+   "type": "regle",
+   "question": "SA : une convention entre une société et sa filiale détenue à 100 % est-elle réglementée ?",
+   "reponse": "**Non** : la loi exclut les conventions avec une société dont elle détient, directement ou indirectement, la **totalité du capital**.",
+   "source": "Art. L. 225-39 C. com."
+  },
+  {
+   "id": "ue1-ch06-045",
+   "theme": "conventions",
+   "type": "regle",
+   "question": "Conventions réglementées en SARL : qui est visé, et quelle procédure ?",
+   "reponse": "Le **gérant** et les **associés** (ou une société qu'ils dirigent). Rapport du gérant ou du CAC à l'assemblée, qui vote **sans l'intéressé**.\nGérant **non associé** et pas de CAC : approbation **avant** la conclusion.",
+   "source": "Art. L. 223-19 C. com."
+  },
+  {
+   "id": "ue1-ch06-046",
+   "theme": "conventions",
+   "type": "regle",
+   "question": "SARL ou SAS : une convention réglementée non approuvée est-elle nulle ?",
+   "reponse": "**Non** : elle **produit ses effets**. Ses conséquences dommageables restent à la charge du gérant ou de l'associé contractant (SARL), de la personne intéressée et, le cas échéant, du président et des autres dirigeants (SAS).",
+   "source": "Art. L. 223-19 et L. 227-10 C. com."
+  },
+  {
+   "id": "ue1-ch06-047",
+   "theme": "conventions",
+   "type": "regle",
+   "question": "Conventions réglementées en SAS : qui est visé, et quelle procédure ?",
+   "reponse": "Président, dirigeants, actionnaire de plus de **10 %** des droits de vote ou la société qui le contrôle. Le **CAC** (ou le président sans CAC) fait un rapport, les **associés** statuent dessus.",
+   "source": "Art. L. 227-10 C. com."
+  },
+  {
+   "id": "ue1-ch06-048",
+   "theme": "conventions",
+   "type": "regle",
+   "question": "Conventions interdites : qui est visé, et quelle sanction ?",
+   "reponse": "Les dirigeants **personnes physiques** (administrateurs, DG, gérant, président…), leurs proches et prête-noms. En **SARL**, aussi les **associés** personnes physiques. Jamais une personne morale. En SA et en SAS, pas les simples actionnaires.\nSanction : **nullité** de la convention.",
+   "source": "Art. L. 225-43, L. 223-21 et L. 227-12 C. com."
+  },
+  {
+   "id": "ue1-ch06-049",
+   "theme": "conventions",
+   "type": "regle",
+   "question": "Cass. com., 4 mai 2010 : la décision qui fixe la rémunération du gérant de SARL est-elle une convention réglementée ?",
+   "reponse": "**Non** : elle ne procède pas d'une convention. Le gérant associé peut donc **voter** sur sa propre rémunération.",
+   "source": "Cass. com., 4 mai 2010, n° 09-13.205"
+  },
+  {
+   "id": "ue1-ch06-050",
+   "theme": "conventions",
+   "type": "cas",
+   "question": "Mme Garnier est directrice générale de la SA Tessier. Le 3 février N, elle fait signer à Tessier un bail de 9 ans sur un entrepôt appartenant à la SCI dont elle est gérante, pour un loyer de 30 % supérieur au marché. Le conseil d'administration n'a jamais été consulté. En novembre N, un administrateur découvre l'opération.\n\n**La société peut-elle obtenir l'annulation du bail ?**",
+   "reponse": "**Problème** : un bail conclu entre une SA et une SCI dirigée par sa DG, sans autorisation du conseil, peut-il être annulé ?\n**Règle** : la convention conclue entre la SA et une entreprise dont le DG est gérant est réglementée et exige l'autorisation préalable du conseil (art. L. 225-38 C. com.) ; à défaut, elle peut être annulée si elle a eu des conséquences dommageables, dans les 3 ans de la convention ou, si elle a été dissimulée, de sa révélation ; l'assemblée peut couvrir la nullité (art. L. 225-42 C. com.).\n**Application** : Mme Garnier est gérante de la SCI : convention réglementée par intérêt indirect, ni courante ni à conditions normales (loyer +30 %). Le conseil n'a pas autorisé. Le surcoût est un préjudice pour Tessier.\n**Conclusion** : oui, la société peut demander la nullité du bail au moins jusqu'au 3 février N+3 (jusqu'en novembre N+3 si l'on prouve que le bail a été dissimulé), sauf si l'assemblée couvre la nullité. Elle peut aussi engager la responsabilité de Mme Garnier pour le surcoût payé."
+  },
+  {
+   "id": "ue1-ch06-051",
+   "theme": "conventions",
+   "type": "cas",
+   "question": "La SAS Novatek, dotée d'un CAC, achète le 12 mars N pour 180 000 € un logiciel à la société de M. Perrin, son président. Le rapport du CAC est présenté en juin et les associés refusent d'approuver la convention. Un associé estime que le contrat est nul et que Novatek peut cesser de payer.\n\n**A-t-il raison ?**",
+   "reponse": "**Problème** : en SAS, une convention réglementée non approuvée par les associés est-elle nulle ?\n**Règle** : les conventions entre la SAS et son président font l'objet d'un rapport du CAC sur lequel les associés statuent ; les conventions non approuvées produisent néanmoins leurs effets, les conséquences dommageables étant à la charge du président et des dirigeants (art. L. 227-10 C. com.).\n**Application** : M. Perrin est président et sa société contracte avec Novatek : convention réglementée, rapport présenté, approbation refusée. Le texte ne prévoit pas de nullité.\n**Conclusion** : non. Le contrat produit ses effets et Novatek doit payer. Elle peut demander à M. Perrin de réparer le préjudice si le prix était excessif."
+  },
+  {
+   "id": "ue1-ch06-052",
+   "theme": "remuneration",
+   "type": "regle",
+   "question": "Que se passe-t-il quand la rémunération d'un dirigeant est fixée par un organe incompétent ?",
+   "reponse": "Elle est **irrégulière** : le dirigeant doit **restituer** les sommes perçues. Exemple : salaire du DG fixé par le président seul au lieu du conseil.",
+   "source": "Art. L. 225-53 C. com."
+  },
+  {
+   "id": "ue1-ch06-053",
+   "theme": "remuneration",
+   "type": "regle",
+   "question": "Qui fixe la rémunération des administrateurs d'une SA ?",
+   "reponse": "L'**assemblée** vote une **somme globale annuelle**, puis le **conseil** la répartit. (Le terme « jetons de présence » a disparu en 2019.)",
+   "source": "Art. L. 225-45 C. com."
+  },
+  {
+   "id": "ue1-ch06-054",
+   "theme": "remuneration",
+   "type": "regle",
+   "question": "Qui fixe la rémunération du président du conseil, du DG et des DGD d'une SA ?",
+   "reponse": "Le **conseil d'administration**.",
+   "source": "Art. L. 225-47 et L. 225-53 C. com."
+  },
+  {
+   "id": "ue1-ch06-055",
+   "theme": "remuneration",
+   "type": "regle",
+   "question": "SA à directoire : qui fixe la rémunération des membres du directoire et du conseil de surveillance ?",
+   "reponse": "**Directoire** et président du conseil de surveillance : le **conseil de surveillance**.\n**Membres du conseil de surveillance** : l'**assemblée** vote une somme globale, le conseil la répartit.",
+   "source": "Art. L. 225-63, L. 225-81 et L. 225-83 C. com."
+  },
+  {
+   "id": "ue1-ch06-056",
+   "theme": "remuneration",
+   "type": "regle",
+   "question": "Un administrateur de SA peut-il devenir salarié de la société ?",
+   "reponse": "**Non**, pas une fois nommé. Un salarié peut devenir administrateur si son emploi est effectif, dans la limite d'**un tiers** du conseil.",
+   "source": "Art. L. 225-22 et L. 225-44 C. com."
+  },
+  {
+   "id": "ue1-ch06-057",
+   "theme": "remuneration",
+   "type": "regle",
+   "question": "À quelles conditions un dirigeant peut-il cumuler son mandat avec un contrat de travail ?",
+   "reponse": "Un **emploi effectif** : des **fonctions techniques distinctes** du mandat, une **rémunération distincte** et un **lien de subordination** réel.",
+   "source": "Jurisprudence constante ; art. L. 225-22 C. com."
+  },
+  {
+   "id": "ue1-ch06-058",
+   "theme": "remuneration",
+   "type": "regle",
+   "question": "Un associé majoritaire ou un gérant majoritaire peut-il avoir un contrat de travail avec la société ?",
+   "reponse": "**Non** : il ne peut pas être subordonné à une société qu'il contrôle. Le lien de subordination manque.",
+   "source": "Jurisprudence constante"
+  },
+  {
+   "id": "ue1-ch06-059",
+   "theme": "remuneration",
+   "type": "cas",
+   "question": "M. Faure est salarié depuis 2019 de la SAS Alvéa comme directeur technique, payé 5 500 € par mois. Le 1er septembre N, il devient directeur général, avec 2 000 € de plus par mois au titre du mandat. Il continue à gérer l'équipe technique sous l'autorité de la présidente, qui fixe ses objectifs. Il détient 5 % du capital.\n\n**Peut-il conserver son contrat de travail ?**",
+   "reponse": "**Problème** : un salarié devenu dirigeant d'une SAS peut-il cumuler son contrat de travail et son mandat ?\n**Règle** : le cumul suppose un emploi effectif : fonctions techniques distinctes du mandat, rémunération distincte et lien de subordination (jurisprudence constante).\n**Application** : la direction de l'équipe technique est distincte de la direction générale ; il garde un salaire propre, distinct des 2 000 € du mandat ; il reçoit ses objectifs de la présidente. Avec 5 % du capital, il n'est pas majoritaire.\n**Conclusion** : oui, le cumul est possible. Conseil : formaliser par écrit les deux fonctions et les deux rémunérations pour conserver la protection du droit du travail."
+  },
+  {
+   "id": "ue1-ch06-060",
+   "theme": "remuneration",
+   "type": "regle",
+   "question": "Say on pay : qu'impose la loi aux sociétés cotées ?",
+   "reponse": "Le conseil établit une **politique de rémunération** conforme à l'intérêt social, à la pérennité et à la stratégie (fixe, variable, processus de décision). L'**assemblée** l'approuve **chaque année** et à chaque modification importante.",
+   "source": "Art. L. 22-10-8 C. com."
+  },
+  {
+   "id": "ue1-ch06-061",
+   "theme": "remuneration",
+   "type": "regle",
+   "question": "Say on pay : que se passe-t-il si l'assemblée rejette la politique, ou si une rémunération ne la respecte pas ?",
+   "reponse": "Rejet : l'**ancienne politique** approuvée continue, à défaut les pratiques existantes.\nRémunération non conforme à la politique : **nulle**. La part **variable ou exceptionnelle** n'est versée qu'après le vote de l'assemblée.",
+   "source": "Art. L. 22-10-8 et L. 22-10-34 C. com."
+  },
+  {
+   "id": "ue1-ch06-062",
+   "theme": "remuneration",
+   "type": "regle",
+   "question": "Quel régime social pour le gérant de SARL ?",
+   "reponse": "**Majoritaire** (plus de 50 % des parts, en additionnant celles de **tous les gérants**, de leur conjoint ou partenaire de Pacs et de leurs enfants mineurs) : **travailleur indépendant**.\n**Égalitaire, minoritaire ou non associé** : **assimilé salarié**.",
+   "source": "Art. L. 311-3, 11° CSS"
+  },
+  {
+   "id": "ue1-ch06-063",
+   "theme": "remuneration",
+   "type": "regle",
+   "question": "Quel régime social pour les dirigeants de SA, les administrateurs et le président de SAS ?",
+   "reponse": "**PDG, DG, DGD, membres du directoire, président et dirigeants de SAS** : assimilés salariés (régime général, sans assurance chômage).\n**Administrateurs, membres du conseil de surveillance** : pas d'affiliation pour ce seul mandat.",
+   "source": "Art. L. 311-3, 12° et 23° CSS"
+  },
+  {
+   "id": "ue1-ch06-064",
+   "theme": "remuneration",
+   "type": "regle",
+   "question": "SAS : qui fixe la rémunération du président ?",
+   "reponse": "L'organe désigné par les **statuts** ; sinon, les **associés**. Les règles de la SA ne s'appliquent pas automatiquement.",
+   "source": "Art. L. 227-5 C. com."
+  },
+  {
+   "id": "ue1-ch06-065",
+   "theme": "remuneration",
+   "type": "cas",
+   "question": "Le 10 janvier N, M. Lenoir, président du conseil d'administration de la SA Méridia, accorde seul au directeur général, M. Abel, une prime annuelle de 80 000 €. Le conseil n'en est jamais saisi. Méridia n'est pas cotée. En décembre N, deux administrateurs découvrent les versements.\n\n**La société peut-elle récupérer la prime ?**",
+   "reponse": "**Problème** : une rémunération du DG fixée par le seul président du conseil est-elle régulière ?\n**Règle** : la rémunération du directeur général est fixée par le conseil d'administration (art. L. 225-53 C. com.) ; fixée par un organe incompétent, elle est irrégulière et doit être restituée.\n**Application** : la prime a été décidée par M. Lenoir seul ; le conseil, seul compétent, n'a pas délibéré. Méridia n'étant pas cotée, le say on pay ne joue pas, mais la règle de compétence suffit.\n**Conclusion** : oui, Méridia peut exiger la restitution des 80 000 € par M. Abel. La responsabilité de M. Lenoir peut aussi être engagée pour violation de la loi."
+  },
+  {
+   "id": "ue1-ch06-066",
+   "theme": "methode",
+   "type": "memo",
+   "question": "Quel mémo pour résoudre un cas de gouvernance ?",
+   "reponse": "**F A C P S** : « **F**ais **A**ttention, **C**haque **P**rocédure **S**anctionne. »\n**F**orme sociale, **A**cteur, **C**ompétence (quel organe), **P**rocédure, **S**anction.",
+   "source": "Méthode du cours"
+  }
+ ]
+}

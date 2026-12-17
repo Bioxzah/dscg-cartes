@@ -1,0 +1,581 @@
+<title>Fiche UE1 Ch6 Gouvernance et éthique</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout : chaque notion est une bande à trois colonnes fixes, Majeure | Mineure | Conclusion.
+   La position ne change jamais, pour que la mémoire spatiale aide. Une teinte par étape de la vie du contrat. */
+:root{
+  --bg:#f4f6fa; --surface:#ffffff; --ink:#172033; --muted:#566178; --line:#dce1ea; --wash:#eef1f6;
+  --s0:#44506a; --s0s:#e9ecf2;
+  --s1:#0b7a75; --s1s:#dff3f1;
+  --s2:#2a5bd7; --s2s:#e3ebfd;
+  --s3:#7440c4; --s3s:#efe6fb;
+  --s4:#33793a; --s4s:#e3f2e4;
+  --s5:#bf3350; --s5s:#fbe5ea;
+  --nul:#b3261e; --nuls:#fde7e5; --di:#8a5a00; --dis:#fdf0d0; --exe:#1f6f43; --exes:#def3e6; --cl:#5b3fb5; --cls:#ebe6fb;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#10141c; --surface:#181d28; --ink:#e9edf5; --muted:#9ba6bb; --line:#2b3344; --wash:#1f2532;
+  --s0:#aab4c8; --s0s:#232a38;
+  --s1:#4fd0c8; --s1s:#12302f;
+  --s2:#86a8ff; --s2s:#1a2747;
+  --s3:#c19bff; --s3s:#2a1f45;
+  --s4:#7fd088; --s4s:#182f1c;
+  --s5:#ff8fa5; --s5s:#3d1a24;
+  --nul:#ff9a92; --nuls:#3f1b19; --di:#f2c261; --dis:#3a2c0c; --exe:#7fd9a4; --exes:#143021; --cl:#bfaaff; --cls:#2a2148;
+  color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+.wrap{max-width:1060px;margin:0 auto;padding-block:28px 96px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:36px}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--s2);outline-offset:2px;border-radius:4px}
+
+/* En-tête */
+.top{display:flex;flex-direction:column;gap:14px}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(34px,6vw,54px);line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+.lede{max-width:62ch;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;color:var(--muted)}
+
+/* Pastilles de sanction : la couleur dit la famille */
+.chip{display:inline-block;font-weight:700;font-size:13.5px;line-height:1.25;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.chip.nul{background:var(--nuls);color:var(--nul)}
+.chip.di{background:var(--dis);color:var(--di)}
+.chip.exe{background:var(--exes);color:var(--exe)}
+.chip.cl{background:var(--cls);color:var(--cl)}
+.art{font-family:var(--mono);font-size:12.5px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:1px 6px;white-space:nowrap}
+.stage:not(#arrets) .art{display:none}
+.core{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--h);border:1.5px solid var(--h);border-radius:4px;padding:1px 6px;white-space:nowrap}
+
+/* Parcours : les 4 questions */
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.path a{display:flex;flex-direction:column;gap:6px;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;border-top:5px solid var(--h)}
+.path b{font-family:var(--display);font-weight:600;font-size:17px;line-height:1.2}
+.path span{font-size:13.5px;color:var(--muted)}
+.path .no{color:var(--h);font-weight:700}
+
+/* Méthode */
+.method{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+.method li{padding:12px 14px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:4px;min-width:0}
+.method li:first-child{border-left:0}
+.method b{font-family:var(--display);font-weight:600;font-size:16px}
+.method span{font-size:13.5px;color:var(--muted)}
+.method i{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--muted)}
+
+/* Étapes */
+.stage{display:flex;flex-direction:column;gap:16px;--h:var(--s0);--hs:var(--s0s)}
+.t0{--h:var(--s0);--hs:var(--s0s)} .t1{--h:var(--s1);--hs:var(--s1s)} .t2{--h:var(--s2);--hs:var(--s2s)}
+.t3{--h:var(--s3);--hs:var(--s3s)} .t4{--h:var(--s4);--hs:var(--s4s)} .t5{--h:var(--s5);--hs:var(--s5s)}
+.stage>h2{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:800;font-size:clamp(24px,3.6vw,32px);letter-spacing:-.01em;line-height:1.1}
+.stage>h2 .n{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--h);color:var(--surface);font-size:20px}
+.stage>h2 small{font-family:var(--body);font-weight:400;font-size:14px;color:var(--muted);letter-spacing:0}
+
+/* Carte syllogisme */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.card>header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:14px 18px 0}
+.card h3{font-family:var(--display);font-weight:600;font-size:21px;line-height:1.2;margin-right:auto}
+.q{padding:6px 18px 14px;font-size:17px;color:var(--h);font-weight:700}
+.syl{display:grid;grid-template-columns:1.25fr 1fr 1fr;border-top:1px solid var(--line)}
+.zone{padding:14px 18px 16px;min-width:0;border-left:1px solid var(--line);position:relative}
+.zone:first-child{border-left:0}
+.zone h4{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.zone h4 b{color:var(--h);font-weight:500}
+.maj{background:var(--hs)}
+.zbody{display:flex;flex-direction:column;gap:8px}
+.zbody ul{display:flex;flex-direction:column;gap:6px}
+.check li{padding-left:26px;position:relative}
+.check li::before{content:"";position:absolute;left:0;top:.28em;width:15px;height:15px;border:2px solid var(--h);border-radius:3px}
+.dots li{padding-left:16px;position:relative}
+.dots li::before{content:"";position:absolute;left:2px;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--h)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.never{color:var(--muted);font-size:15px}
+.foot{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.ex,.trap,.memo{padding:10px 18px;font-size:15.5px}
+.ex+.trap,.ex+.memo,.trap+.memo,.memo+.ex,.memo+.trap,.trap+.ex{border-top:1px dashed var(--line)}
+.tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px;padding:1px 6px;border-radius:4px;background:var(--wash);color:var(--muted)}
+.trap .tag{background:var(--nuls);color:var(--nul)}
+.memo .tag{background:var(--hs);color:var(--h)}
+.memo b{font-family:var(--display);font-weight:800;letter-spacing:.04em;color:var(--h)}
+
+/* Tuiles */
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tiles.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tile h3{font-family:var(--display);font-weight:600;font-size:19px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.tile p{font-size:15.5px}
+
+/* Tableaux de comparaison */
+.tw{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+caption{caption-side:top;text-align:left;padding:12px 16px 10px;font-family:var(--display);font-weight:600;font-size:19px}
+th,td{text-align:left;vertical-align:top;padding:9px 14px;border-top:1px solid var(--line)}
+thead th{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);background:var(--hs)}
+tbody th{font-weight:700;min-width:8.5em;color:var(--h)}
+td .chip{margin:1px 0}
+td .art{margin-left:2px}
+
+.eg{font-size:14.5px;color:var(--muted)}
+.eg b{color:var(--h)}
+td.eg{font-size:14.5px;color:var(--muted);min-width:11em}
+.note{font-size:15.5px;color:var(--muted);max-width:75ch}
+.note b{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding-top:18px;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--muted)}
+footer a{text-decoration:underline;text-underline-offset:2px}
+
+/* Mode test : on cache la règle et la sanction, on récite, on touche pour vérifier */
+#toggle{position:fixed;z-index:20;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));font:700 16px var(--body);color:var(--surface);background:var(--ink);border:0;border-radius:999px;padding:12px 20px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#toggle[aria-pressed="true"]{background:var(--s5);color:var(--surface)}
+body.test .hideable{cursor:pointer}
+body.test .hideable:not(.shown)>.zbody{visibility:hidden}
+body.test .zone.hideable:not(.shown)::after{content:"Récite, puis touche pour vérifier";position:absolute;inset:38px 18px auto 18px;font-size:14.5px;color:var(--muted);border:1.5px dashed var(--h);border-radius:8px;padding:10px 12px;background:var(--surface)}
+body.test tbody tr{cursor:pointer}
+body.test tbody tr:not(.shown) td{color:transparent}
+body.test tbody tr:not(.shown) td *{visibility:hidden}
+body.test tbody tr:not(.shown) td{background:repeating-linear-gradient(135deg,transparent 0 7px,var(--wash) 7px 9px)}
+body.test .hid:not(.shown){cursor:pointer}
+body.test .hid:not(.shown) .v{visibility:hidden}
+.teststate{display:none}
+body.test .fout,body.test .ng-outs li,body.test .chain-case{cursor:pointer}body.test .fout:not(.shown) p{visibility:hidden}body.test .fout:not(.shown){background:repeating-linear-gradient(135deg,transparent 0 7px,var(--wash) 7px 9px)}body.test .ng-outs li:not(.shown) .chip,body.test .ng-outs li:not(.shown) .ng-why{visibility:hidden}body.test .ng-outs li:not(.shown){border:1.5px dashed var(--line);border-radius:8px;padding-bottom:6px}body.test .chain-case:not(.shown) .act,body.test .chain-case:not(.shown) .lbl.ok,body.test .chain-case:not(.shown) .lbl.ko{visibility:hidden}
+body.test .tl-row{cursor:pointer}body.test .tl-row:not(.shown) .tl-what{visibility:hidden}
+body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:14px;color:var(--muted)}
+
+@media (max-width:820px){
+  .path{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .method{grid-template-columns:1fr}
+  .method li{border-left:0;border-top:1px solid var(--line);flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+  .method li:first-child{border-top:0}
+  .syl{grid-template-columns:1fr}
+  .zone{border-left:0;border-top:1px solid var(--line)}
+  .zone:first-child{border-top:0}
+  .tiles,.tiles.two{grid-template-columns:1fr}
+  .tw table{min-width:620px}
+}
+@media (max-width:460px){ .path{grid-template-columns:1fr} }
+@media print{
+  #toggle,.teststate{display:none!important}
+  body{background:#fff;font-size:11.5pt}
+  .wrap{gap:18px;padding-block:0}
+  .card,.tile,.tw,.path a,.method{break-inside:avoid}
+  .stage>h2{break-after:avoid}
+  body.test .hideable>.zbody,body.test td *{visibility:visible!important}
+}
+.tile ul{list-style:disc;padding-left:1.2em;display:flex;flex-direction:column;gap:3px;font-size:15.5px}.tile ul li::marker{color:var(--h)}
+.tw td ul{list-style:disc;padding-left:1.1em;margin:4px 0 0;display:flex;flex-direction:column;gap:4px}.tw td ul li::marker{color:var(--h)}
+.flow{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.flow figcaption{font-family:var(--display);font-weight:600;font-size:19px;margin-bottom:14px}
+.frow,.fnext{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:44px}
+.frow{align-items:stretch}
+.fstep{border:2px solid var(--h);border-radius:10px;overflow:hidden;background:var(--surface)}
+.fn{background:var(--h);color:var(--surface);font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px}
+.fq{padding:10px 12px 4px;font-weight:700}
+.ffacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 12px 6px}
+.ffacts li{background:var(--hs);border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.3;text-align:center}
+.ffacts li b{display:block;font-size:19px;color:var(--h);font-family:var(--display)}
+.fsrc{padding:0 12px 10px;font-size:13.5px;color:var(--muted);font-style:italic}
+.fouts{display:flex;flex-direction:column;justify-content:center;gap:10px}
+.fout{position:relative;border-radius:10px;padding:10px 12px;display:flex;gap:10px;align-items:baseline;border:1.5px solid currentColor}
+.fout::before{content:"";position:absolute;right:100%;top:50%;width:44px;height:2px;margin-top:-1px;background:currentColor}
+.fout::after{content:"";position:absolute;right:100%;top:50%;margin-top:-6px;border-left:9px solid currentColor;border-block:6px solid transparent}
+.fout p{color:var(--ink);font-size:15.5px}
+.fout.nul{background:var(--nuls);color:var(--nul)} .fout.exe{background:var(--exes);color:var(--exe)} .fout.blue{background:var(--s2s);color:var(--s2)}
+.fchip{font-family:var(--mono);font-weight:500;font-size:12px;border:1.5px solid currentColor;border-radius:6px;padding:1px 6px;white-space:nowrap;background:var(--surface)}
+.fnext>div{display:flex;flex-direction:column;align-items:center;padding-top:14px;color:var(--h);background:linear-gradient(currentColor,currentColor) center top/2px calc(100% - 8px) no-repeat}
+.fnext>div::after{content:"";margin-top:6px;border-top:9px solid currentColor;border-inline:6px solid transparent}
+.fnote{margin-top:16px;background:var(--wash);border-radius:10px;padding:10px 12px;font-size:15px}
+@media (max-width:640px){
+  .frow,.fnext{grid-template-columns:1fr}
+  .fouts{margin-top:20px}
+  .fout::before,.fout::after{display:none}
+  .fout:first-child::before{display:block;right:auto;left:31px;top:auto;bottom:100%;width:2px;height:20px;margin:0 0 1px}
+  .fout:first-child::after{display:block;right:auto;left:26px;top:auto;bottom:100%;margin:0;border:0;border-top:9px solid currentColor;border-inline:6px solid transparent}
+}
+@media print{.flow{break-inside:avoid}}
+.foot-list{list-style:disc;padding-left:1.2em;margin-top:6px;display:flex;flex-direction:column;gap:4px}.foot-list li::marker{color:var(--h)}
+.tile .use{margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted)}.tile .use b{color:var(--h);font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-right:6px}.core.soft{color:var(--muted);border-color:var(--line)}
+</style>
+
+<div class="wrap">
+
+<header class="top">
+  <p class="eyebrow">DSCG · UE 1 · Chapitre 6</p>
+  <h1>Gouvernance et éthique</h1>
+  <p class="lede">La gouvernance répartit les pouvoirs dans la société : qui décide, qui contrôle, qui est informé, qui rend des comptes. Ce chapitre prolonge le chapitre 5 (acteurs, intérêt social) avec les règles précises : composition des conseils, contrôle des associés, conventions avec les dirigeants, responsabilité et rémunération.</p>
+  <div class="legend">
+    <span>Sanctions :</span>
+    <span class="chip nul">L'acte ou le mandat disparaît</span>
+    <span class="chip di">De l'argent</span>
+    <span class="chip exe">L'acte est maintenu</span>
+    <span class="chip cl">Un vote ou une clause ne compte pas</span>
+    <span class="core" style="--h:var(--s0)">Par cœur</span>
+  </div>
+</header>
+
+<nav class="path" aria-label="Les quatre questions">
+  <a class="t2" href="#conseils"><span class="no">Question 1</span><b>Le conseil est-il bien composé ?</b><span>Cumul, mixité, salariés. Non : démission d'office ou nullité de la nomination.</span></a>
+  <a class="t3" href="#controle"><span class="no">Question 2</span><b>Les associés peuvent-ils contrôler ?</b><span>Information, questions, expertise de gestion, actions en responsabilité.</span></a>
+  <a class="t5" href="#conventions"><span class="no">Question 3</span><b>La convention avec le dirigeant est-elle régulière ?</b><span>Libre, réglementée ou interdite. Nullité ou responsabilité.</span></a>
+  <a class="t4" href="#remuneration"><span class="no">Question 4</span><b>La rémunération est-elle régulière ?</b><span>Bon organe, bonne procédure, pas d'abus.</span></a>
+</nav>
+
+<ol class="method" aria-label="Le réflexe du chapitre">
+  <li><i>1</i><b>Forme</b><span>SNC, SARL, SAS, SA à conseil d'administration, SA à directoire.</span></li>
+  <li><i>2</i><b>Acteur</b><span>Associé, gérant, administrateur, DG, président, salarié ?</span></li>
+  <li><i>3</i><b>Compétence</b><span>Quel organe décide : conseil, assemblée, statuts ?</span></li>
+  <li><i>4</i><b>Procédure</b><span>Autorisation, rapport, vote sans l'intéressé, délai.</span></li>
+  <li><i>5</i><b>Sanction</b><span>Nullité, responsabilité, restitution, démission d'office, ou rien.</span></li>
+</ol>
+<div class="card"><div class="foot">
+  <p class="memo"><span class="tag">Mémo</span><b>F A C P S</b> : « <b>F</b>ais <b>A</b>ttention, <b>C</b>haque <b>P</b>rocédure <b>S</b>anctionne. » Forme, Acteur, Compétence, Procédure, Sanction.</p>
+  <p class="trap"><span class="tag">Piège</span>N'applique jamais les règles de la SA à la SAS sans lire ses statuts : en SAS, les statuts décident presque tout.</p>
+</div></div>
+
+<!-- 1 -->
+<section class="stage t1" id="codes">
+  <h2><span class="n">1</span>Codes de gouvernance</h2>
+  <div class="tiles two">
+    <div class="tile"><h3>Code de gouvernance <span class="core soft">À comprendre</span></h3><p>Des <b>recommandations</b> écrites par des organisations patronales : composition du conseil, indépendance, rémunérations, mixité, RSE. C'est de la <b>soft law</b> (règle sans force obligatoire de loi).</p><ul><li><b>AFEP-MEDEF</b> : la référence des sociétés cotées.</li><li><b>Middlenext</b> : adapté aux valeurs moyennes et aux sociétés non cotées.</li></ul><p class="use"><b>Sert quand</b>l'énoncé cite une recommandation du code : la violer n'est pas violer la loi.</p></div>
+    <div class="tile"><h3>Qui contrôle ? <span class="core soft">À comprendre</span></h3><ul><li>Le <b>commissaire aux comptes</b> vérifie que les informations de gouvernance obligatoires figurent bien dans le rapport.</li><li>L'<b>AMF</b> surveille l'information publiée par les sociétés cotées.</li><li>Le <b>HCGE</b> (Haut Comité de gouvernement d'entreprise, créé par l'AFEP et le MEDEF) suit l'application du code et publie des observations.</li><li>Le <b>marché</b> : une mauvaise explication fait fuir les investisseurs.</li></ul><p class="use"><b>Sert quand</b>on demande quelle pression pèse sur une société qui ne suit pas le code.</p></div>
+  </div>
+
+  <article class="card">
+    <header><h3>Appliquer ou expliquer (« comply or explain »)</h3><span class="core">Par cœur</span></header>
+    <p class="q">Notre société cotée peut-elle ne pas suivre une recommandation du code AFEP-MEDEF ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Majeure</b> la règle</h4><div class="zbody"><p>Une société cotée sur un marché réglementé indique dans son <b>rapport sur le gouvernement d'entreprise</b> le code auquel elle se réfère.</p><p>Elle peut écarter une recommandation, mais doit <b>expliquer précisément</b> lesquelles et <b>pourquoi</b>. Sans code de référence, elle explique ce choix.</p></div></div>
+      <div class="zone"><h4><b>Mineure</b> dans les faits</h4><div class="zbody"><ul class="check"><li>Société cotée sur un marché réglementé ?</li><li>Code de référence désigné ?</li><li>Recommandation écartée nommée dans le rapport ?</li><li>Explication précise et propre à la société, pas une formule toute faite ?</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> la sanction</h4><div class="zbody"><div class="chips"><span class="chip exe">Décision valable</span></div><p>L'écart lui-même est permis. C'est l'<b>explication</b> qui est obligatoire. À défaut : observations du HCGE, de l'AMF, défiance des investisseurs.</p></div></div>
+    </div>
+    <div class="foot">
+      <p class="ex"><span class="tag">Exemple</span>Une société cotée familiale n'a qu'un tiers d'administrateurs indépendants au lieu de la moitié recommandée. Elle peut le faire, si son rapport explique que la famille fondatrice détient 60 % du capital et comment elle prévient les conflits d'intérêts.</p>
+      <p class="trap"><span class="tag">Piège</span>La recommandation n'est pas obligatoire. L'obligation d'<b>expliquer</b> l'écart, elle, est <b>légale</b>.</p>
+    </div>
+  </article>
+</section>
+
+<!-- 2 -->
+<section class="stage t2" id="conseils">
+  <h2><span class="n">2</span>Mandats et conseils de la SA</h2>
+
+  <article class="card">
+    <header><h3>Cumul des mandats</h3><span class="core">Par cœur</span></header>
+    <p class="q">Notre client peut-il accepter un nouveau mandat dans une SA ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Majeure</b> la règle</h4><div class="zbody"><p>Une personne physique ne peut pas cumuler, dans des SA ayant leur siège en France :</p><ul class="dots"><li>plus de <b>5</b> mandats d'administrateur ou de membre du conseil de surveillance ;</li><li>plus de <b>1</b> mandat de direction (DG, membre du directoire, DG unique), sauf exceptions ;</li><li>plus de <b>5</b> mandats au total, tous types confondus (<b>3</b> dans certaines sociétés cotées).</li></ul></div></div>
+      <div class="zone"><h4><b>Mineure</b> dans les faits</h4><div class="zbody"><ul class="check"><li>Nature de chaque mandat (CA, CS, DG, directoire)</li><li>SA ou autre forme ? (SAS, SARL ne comptent pas)</li><li>Sociétés contrôlées ou sœurs non cotées ?</li><li>Sociétés cotées et dirigeant d'une grande cotée ?</li><li>Date de la dernière nomination</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> la sanction</h4><div class="zbody"><p>Il a <b>3 mois</b> depuis sa nomination pour quitter un mandat. À défaut :</p><div class="chips"><span class="chip nul">Démis du nouveau mandat</span><span class="chip di">Restitution des rémunérations</span></div><p class="never">Les décisions du conseil auxquelles il a participé restent valables.</p></div></div>
+    </div>
+    <div class="foot">
+      <p class="ex"><span class="tag">Exemple</span>Mme Roche est administratrice de 5 SA sans lien entre elles. Nommée dans une 6e le 1er mars, elle peut quitter le mandat de son choix jusqu'au 1er juin. Si elle ne fait rien, elle perd le mandat du 1er mars et rend ce qu'elle y a perçu.</p>
+      <p class="trap"><span class="tag">Piège</span>Le mandat de <b>directeur général délégué</b> n'entre pas dans le cumul. Les mandats dans une SAS ou une SARL non plus : les plafonds ne visent que les SA.</p>
+    </div>
+  </article>
+
+  <div class="tw"><table>
+    <caption>Les plafonds et leurs exceptions</caption>
+    <thead><tr><th>Mandat</th><th>Plafond</th><th>Exceptions</th><th>Exemple</th></tr></thead>
+    <tbody>
+      <tr><th>Administrateur ou membre du conseil de surveillance</th><td>5</td><td>Ne comptent pas : les mandats dans les sociétés <b>contrôlées</b> par la société où il siège déjà. Jusqu'à 5 mandats dans des sociétés <b>non cotées</b> contrôlées par une même société comptent pour <b>un</b>.</td><td class="eg">Administrateur de la mère et de ses 3 filiales : un seul mandat compté.</td></tr>
+      <tr><th>DG, membre du directoire, DG unique</th><td>1</td><td>Un 2e mandat de direction dans une société <b>contrôlée</b> par la première. Un autre mandat de direction dans une société <b>non cotée</b>.</td><td class="eg">DG de la mère et président du directoire de sa filiale : permis.</td></tr>
+      <tr><th>Plafond global</th><td>5</td><td>Tous les mandats ci-dessus additionnés. Les mandats d'administrateur dans les sociétés contrôlées ne comptent pas.</td><td class="eg">DG d'une SA + 4 mandats d'administrateur ailleurs : plein.</td></tr>
+      <tr><th>Plafond réduit</th><td>3</td><td>Pour les mandats exercés dans des sociétés <b>cotées</b>, si la personne est DG ou membre du directoire d'une cotée d'au moins <b>5 000</b> salariés en France ou <b>10 000</b> dans le monde (avec ses filiales).</td><td class="eg">DG d'une cotée de 6 000 salariés : au plus 2 autres mandats dans des cotées. Les mandats dans des non cotées restent sous le plafond de 5.</td></tr>
+    </tbody>
+  </table></div>
+
+  <figure class="flow">
+    <figcaption>Un mandat de trop : que se passe-t-il ?</figcaption>
+    <div class="frow">
+      <div class="fstep"><div class="fn">Étape 1</div><p class="fq">Le plafond est-il dépassé, une fois les exceptions appliquées ?</p><ul class="ffacts"><li><b>5</b>conseils</li><li><b>1</b>direction</li><li><b>5 ou 3</b>au total</li></ul></div>
+      <div class="fouts"><div class="fout exe"><span class="fchip">Si non</span><p>Cumul régulier.</p></div></div>
+    </div>
+    <div class="fnext"><div></div><div></div></div>
+    <div class="frow">
+      <div class="fstep"><div class="fn">Étape 2</div><p class="fq">La nomination qui a créé le dépassement date-t-elle de moins de 3 mois ?</p></div>
+      <div class="fouts"><div class="fout blue"><span class="fchip">Si oui</span><p>Il choisit librement le mandat qu'il quitte.</p></div><div class="fout nul"><span class="fchip">Si non</span><p>Démis d'office du nouveau mandat. Il rend les rémunérations. Les décisions restent valables.</p></div></div>
+    </div>
+  </figure>
+  <div class="card"><div class="foot">
+    <p class="memo"><span class="tag">Mémo</span>« <b>Cinq slots</b> dans l'inventaire, <b>trois en mode hardcore</b> » : 5 mandats au total, 3 dans les cotées pour le boss d'une très grande cotée. Un objet en trop ? <b>3 mois</b> pour le jeter, sinon le jeu supprime le dernier ramassé.</p>
+    <p class="memo"><span class="tag">À l'examen</span>Vérifie toujours le cumul : cotée ou non ? mère-filiale ou sœurs ? quel type de mandat ? puis le délai de 3 mois.</p>
+  </div></div>
+
+  <article class="card">
+    <header><h3>Mixité femmes-hommes des conseils</h3></header>
+    <p class="q">La nomination de ce nouvel administrateur est-elle valable ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Majeure</b> la règle</h4><div class="zbody"><p>Dans les SA <b>cotées</b>, et dans celles qui ont, pour le 3e exercice consécutif, au moins <b>250 salariés</b> et <b>50 M€</b> de chiffre d'affaires ou de total de bilan, chaque sexe représente au moins <b>40 %</b> du conseil.</p><p>Conseil de <b>8 membres ou moins</b> : écart de <b>2</b> au plus.</p></div></div>
+      <div class="zone"><h4><b>Mineure</b> dans les faits</h4><div class="zbody"><ul class="check"><li>Société cotée, ou seuils atteints 3 exercices de suite ?</li><li>Nombre de membres du conseil</li><li>Composition avant et après la nomination</li><li>La nomination corrige-t-elle le déséquilibre ?</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> la sanction</h4><div class="zbody"><div class="chips"><span class="chip nul">Nomination nulle</span><span class="chip di">Rémunération suspendue</span></div><p>Est nulle la nomination qui ne corrige pas le déséquilibre. Les décisions prises avec cet administrateur restent valables. Le versement des rémunérations des administrateurs est suspendu jusqu'à la régularisation.</p></div></div>
+    </div>
+    <div class="foot"><p class="ex"><span class="tag">Exemple</span>Conseil de 6 membres : 5 hommes, 1 femme (écart de 4). L'assemblée nomme un 7e homme : nomination nulle. Elle devait nommer une femme.</p></div>
+  </article>
+
+  <div class="tw"><table>
+    <caption>Salariés et CSE au conseil : ne pas confondre</caption>
+    <thead><tr><th>Qui</th><th>Quand</th><th>Combien</th><th>Pouvoirs</th></tr></thead>
+    <tbody>
+      <tr><th>Administrateur représentant les salariés</th><td><b>Facultatif</b> si les statuts le prévoient. <b>Obligatoire</b> si, pendant 2 exercices de suite, le groupe a au moins <b>1 000</b> salariés en France ou <b>5 000</b> en France et à l'étranger.</td><td>Conseil de 8 membres ou moins : <b>1</b>. Plus de 8 : <b>2</b>.</td><td>Administrateur à part entière : il <b>vote</b>. Il reste salarié et protégé.</td></tr>
+      <tr><th>Administrateur représentant les salariés actionnaires</th><td>Les salariés détiennent plus de <b>3 %</b> du capital, dans une SA <b>cotée</b> (quel que soit l'effectif) ou dans une SA non cotée qui atteint les seuils de 1 000 ou 5 000 salariés pendant 2 exercices.</td><td>Un ou plusieurs, élus par l'assemblée.</td><td>Administrateur à part entière : il vote.</td></tr>
+      <tr><th>Représentants du CSE</th><td>Dans les sociétés dotées d'un CSE.</td><td>En principe <b>2</b> : un cadre ou agent de maîtrise, un employé ou ouvrier.</td><td><b>Voix consultative</b> : ils assistent et parlent, ils ne votent pas. Ils ne sont pas administrateurs.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot">
+    <p class="memo"><span class="tag">À l'examen</span>Distinction classique en cas pratique : l'administrateur salarié a les prérogatives d'un mandataire social, le représentant du CSE n'a qu'une voix consultative.</p>
+    <p class="trap"><span class="tag">Piège</span>Les administrateurs représentant les salariés ne comptent ni pour le nombre minimal et maximal d'administrateurs, ni pour la règle des 40 %.</p>
+  </div></div>
+</section>
+
+<!-- 3 -->
+<section class="stage t3" id="controle">
+  <h2><span class="n">3</span>Information et contrôle des associés</h2>
+
+  <div class="tw"><table>
+    <caption>Le droit à l'information selon la forme</caption>
+    <thead><tr><th>Forme</th><th>Information permanente</th><th>Avant l'assemblée</th><th>Questions écrites hors assemblée</th></tr></thead>
+    <tbody>
+      <tr><th>SNC, commandités</th><td>Consulter au siège les livres et documents sociaux.</td><td>Comptes, rapport de gestion, résolutions.</td><td>Selon le régime propre de la société.</td></tr>
+      <tr><th>SARL</th><td>Consulter les comptes, rapports et procès-verbaux des 3 derniers exercices.</td><td>Comptes, rapport de gestion, résolutions, rapport sur les conventions réglementées.</td><td>Tout associé <b>non gérant</b>, <b>2 fois par exercice</b>, sur tout fait qui menace la continuité de l'exploitation.</td></tr>
+      <tr><th>SA</th><td>Documents des 3 derniers exercices, liste des administrateurs, rémunérations les plus élevées.</td><td>Mêmes documents, plus rapport sur les conventions et informations sur les candidats.</td><td>Actionnaires détenant <b>5 %</b> (ou une association d'actionnaires), <b>2 fois par exercice</b>, même objet.</td></tr>
+      <tr><th>SAS</th><td colspan="3">Les <b>statuts</b> organisent l'information, dans le respect des règles impératives (comptes, rapports, conventions).</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot">
+    <p class="trap"><span class="tag">Piège</span>Distingue l'<b>information permanente</b> (à tout moment) de l'<b>information préalable</b> à l'assemblée (avant chaque vote).</p>
+  </div></div>
+
+  <article class="card">
+    <header><h3>Expertise de gestion</h3><span class="core">Par cœur</span></header>
+    <p class="q">Notre client, actionnaire minoritaire, peut-il faire examiner une opération douteuse par un expert ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Majeure</b> la règle</h4><div class="zbody"><p>Un ou plusieurs associés peuvent demander au juge un <b>expert</b> chargé d'un rapport sur <b>une ou plusieurs opérations de gestion déterminées</b>.</p><p><b>SA et SAS</b> : <b>5 %</b> du capital, après une <b>question écrite</b> aux dirigeants restée sans réponse satisfaisante dans le <b>mois</b>. <b>SARL</b> : <b>10 %</b> du capital, demande directe au juge.</p></div></div>
+      <div class="zone"><h4><b>Mineure</b> dans les faits</h4><div class="zbody"><ul class="check"><li>Forme sociale et seuil atteint, seul ou à plusieurs</li><li>Opération précise et identifiée</li><li>SA ou SAS : question écrite préalable ?</li><li>Réponse absente ou insuffisante après un mois ?</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> l'effet</h4><div class="zbody"><p>Le juge désigne l'expert et fixe sa mission. Le rapport est communiqué aux associés et aux organes prévus par la loi.</p><p class="never">Pas d'audit général de la société. Pas de pouvoir de décision pour l'associé.</p></div></div>
+    </div>
+    <div class="foot">
+      <p class="ex"><span class="tag">Exemple</span>Un actionnaire de 6 % d'une SA s'interroge sur l'achat d'un entrepôt à un prix élevé. Il écrit au président du conseil. Sans réponse satisfaisante au bout d'un mois, il saisit le juge des référés.</p>
+      <p class="trap"><span class="tag">Piège</span>Une question générale sur « la politique de gestion » ne suffit pas (Cass. com., 14 février 2006). Et ne confonds pas le seuil de 5 % des sociétés par actions avec les 10 % de la SARL.</p>
+    </div>
+  </article>
+</section>
+
+<!-- 4 -->
+<section class="stage t5" id="conventions">
+  <h2><span class="n">4</span>Conventions avec les dirigeants</h2>
+
+  <article class="card">
+    <header><h3>Qualifier la convention</h3><span class="core">Par cœur</span></header>
+    <p class="q">Le contrat entre la société et son dirigeant doit-il suivre une procédure ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Majeure</b> la règle</h4><div class="zbody"><p>Une convention conclue, directement ou par <b>personne interposée</b>, entre la société et une <b>personne visée</b> (dirigeant, associé ou actionnaire important) est :</p><ul class="dots"><li><b>libre</b> si c'est une opération courante à des conditions normales ;</li><li><b>interdite</b> si c'est un prêt, un découvert, une caution ou un aval au profit d'un dirigeant personne physique (en SARL, aussi d'un associé personne physique) ;</li><li><b>réglementée</b> dans les autres cas.</li></ul></div></div>
+      <div class="zone"><h4><b>Mineure</b> dans les faits</h4><div class="zbody"><ul class="check"><li>Qui contracte avec la société ? Quelle qualité ?</li><li>Intérêt indirect ou société interposée ?</li><li>Opération habituelle pour la société ?</li><li>Prix et conditions du marché ?</li><li>Prêt, découvert, caution au profit d'un dirigeant (ou, en SARL, d'un associé) personne physique ?</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> la suite</h4><div class="zbody"><p>Libre : aucune procédure.</p><p>Réglementée : procédure propre à la forme sociale (tableau ci-dessous).</p><p>Interdite : <span class="chip nul">Nullité</span></p></div></div>
+    </div>
+    <div class="foot">
+      <p class="ex"><span class="tag">Exemple</span>La SA Tavel loue un entrepôt à une SCI dont son DG est gérant : convention réglementée (intérêt indirect). Le même DG achète en magasin un téléphone de la société au prix public : convention libre.</p>
+      <p class="memo"><span class="tag">Mémo</span><b>Feu tricolore</b> : <b>vert</b> la convention libre (on passe), <b>orange</b> la réglementée (on passe, mais en suivant la procédure), <b>rouge</b> l'interdite (on ne passe jamais).</p>
+    </div>
+  </article>
+
+  <div class="tw"><table>
+    <caption>Personnes visées, procédure, sanction</caption>
+    <thead><tr><th>Forme</th><th>Personnes visées</th><th>Procédure</th><th>Sanction</th></tr></thead>
+    <tbody>
+      <tr><th>SA</th><td>DG, DGD, administrateurs ou membres du directoire et du conseil de surveillance, actionnaire de plus de <b>10 %</b> des droits de vote (ou la société qui le contrôle). Entreprise dirigée par l'un d'eux.</td><td>1. <b>Autorisation préalable</b> et motivée du conseil, sans vote de l'intéressé.<br>2. Rapport spécial du CAC.<br>3. <b>Approbation par l'assemblée</b>, sans vote de l'intéressé.</td><td>Sans autorisation préalable : <span class="chip nul">Nullité possible</span> si elle a eu des <b>conséquences dommageables</b> pour la société. Délai de 3 ans depuis la convention, ou sa révélation si elle a été cachée. L'assemblée peut couvrir la nullité.<br>Refus de l'assemblée : <span class="chip exe">Convention maintenue</span> <span class="chip di">Responsabilité</span> de l'intéressé et des administrateurs.</td></tr>
+      <tr><th>SARL</th><td>Gérant, associé (ou société qu'ils dirigent).</td><td>Rapport du gérant ou du CAC, puis vote des associés, sans l'intéressé. Gérant <b>non associé</b> et pas de CAC : approbation <b>avant</b> la conclusion.</td><td><span class="chip exe">Convention maintenue</span> même non approuvée. <span class="chip di">Responsabilité</span> du gérant ou de l'associé contractant.</td></tr>
+      <tr><th>SAS</th><td>Président, dirigeants statutaires, actionnaire de plus de <b>10 %</b> des droits de vote (ou la société qui le contrôle).</td><td>Rapport du CAC, ou du président sans CAC. Les associés statuent sur ce rapport.</td><td><span class="chip exe">Convention maintenue</span> même non approuvée. <span class="chip di">Responsabilité</span> de la personne intéressée et, le cas échéant, du président et des autres dirigeants.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot">
+    <p class="memo"><span class="tag">À l'examen</span>Évite le raisonnement automatique « convention non approuvée = nullité ». Seule la convention de SA conclue <b>sans autorisation du conseil</b> peut être annulée, et seulement si elle a nui à la société.</p>
+    <p class="ex"><span class="tag">À côté</span>En SA, ne sont pas réglementées les conventions avec une filiale détenue à <b>100 %</b>. En société à associé unique, la convention est seulement mentionnée au registre des décisions.</p>
+    <p class="trap"><span class="tag">Piège</span>L'interdiction des prêts et cautions ne vise que les dirigeants <b>personnes physiques</b> (et leurs proches ou prête-noms), jamais un administrateur personne morale. En <b>SARL</b>, elle vise aussi les <b>associés</b> personnes physiques. En SA et en SAS, elle ne vise pas les simples actionnaires.</p>
+  </div></div>
+</section>
+
+<!-- 5 -->
+<section class="stage t3" id="responsabilite">
+  <h2><span class="n">5</span>Responsabilité et abus de majorité</h2>
+
+  <article class="card">
+    <header><h3>Action sociale ou action individuelle ?</h3><span class="core">Par cœur</span></header>
+    <p class="q">Notre client, associé, peut-il agir contre le dirigeant, et pour le compte de qui ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Majeure</b> la règle</h4><div class="zbody"><p>Le dirigeant répond de la violation de la loi, des statuts et de ses <b>fautes de gestion</b>, s'il y a un préjudice et un lien de causalité.</p><p>Le critère : <b>qui subit le préjudice</b> ? La société : <b>action sociale</b>. L'associé ou le tiers, de façon <b>personnelle et distincte</b> : <b>action individuelle</b>.</p></div></div>
+      <div class="zone"><h4><b>Mineure</b> dans les faits</h4><div class="zbody"><ul class="check"><li>Faute du dirigeant</li><li>Qui a perdu de l'argent ?</li><li>La réparation versée à la société effacerait-elle le préjudice de l'associé ?</li><li>Date du fait, ou de sa révélation s'il a été caché</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> la sanction</h4><div class="zbody"><div class="chips"><span class="chip di">Dommages-intérêts</span></div><p>Action sociale : versés à la <b>société</b>. Action individuelle : versés à la <b>victime</b>.</p><p>Délai : <b>3 ans</b> depuis le fait ou sa révélation.</p></div></div>
+    </div>
+    <div class="foot">
+      <p class="ex"><span class="tag">Exemple</span>Un gérant détourne un marché de la société vers sa propre entreprise : la société perd ce marché, action sociale. Le même gérant ment à un associé pour lui racheter ses parts à vil prix : préjudice propre à cet associé, action individuelle.</p>
+      <p class="trap"><span class="tag">Piège</span>La baisse de valeur des parts n'est pas un préjudice personnel : elle n'est que le reflet du préjudice de la société.</p>
+    </div>
+  </article>
+
+  <div class="tw"><table>
+    <caption>Les trois actions</caption>
+    <thead><tr><th>Action</th><th>Qui agit</th><th>Pour quel préjudice</th><th>Exemple</th></tr></thead>
+    <tbody>
+      <tr><th>Sociale ut universi</th><td>Les dirigeants en place, au nom de la société.</td><td>Celui de la société.</td><td class="eg">Le nouveau DG poursuit l'ancien pour une acquisition ruineuse.</td></tr>
+      <tr><th>Sociale ut singuli</th><td>Un ou plusieurs associés, au nom et pour le compte de la société, quand les dirigeants n'agissent pas.</td><td>Celui de la société. Les dommages-intérêts vont à la société.</td><td class="eg">Un minoritaire agit contre le gérant qui a vendu un stock à perte à un ami.</td></tr>
+      <tr><th>Individuelle</th><td>L'associé ou le tiers victime, pour lui-même.</td><td>Un préjudice <b>personnel et distinct</b> de celui de la société.</td><td class="eg">L'associé trompé par de faux comptes pour souscrire une augmentation de capital.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot">
+    <p class="trap"><span class="tag">Piège</span>Contre le dirigeant, l'<b>associé</b> n'a pas à prouver une faute séparable de ses fonctions (Cass. com., 9 mars 2010). Le <b>tiers</b>, lui, doit prouver une faute <b>séparable</b> : intentionnelle, d'une particulière gravité, incompatible avec les fonctions.</p>
+    <p class="memo"><span class="tag">À l'examen</span>Le critère déterminant est la personne qui subit le préjudice. Écris-le clairement dans la copie.</p>
+  </div></div>
+
+  <article class="card">
+    <header><h3>Abus de majorité</h3><span class="core">Par cœur</span></header>
+    <p class="q">Le minoritaire peut-il contester la décision des majoritaires ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Majeure</b> la règle</h4><div class="zbody"><p>Il y a abus quand une décision est à la fois :</p><ul class="dots"><li><b>contraire à l'intérêt social</b> ;</li><li>prise dans l'<b>unique dessein</b> de favoriser les majoritaires au détriment des minoritaires.</li></ul><p>(Cass. com., 18 avril 1961)</p></div></div>
+      <div class="zone"><h4><b>Mineure</b> dans les faits</h4><div class="zbody"><ul class="check"><li>Qui a voté, qui en profite ?</li><li>La décision nuit-elle à la société ?</li><li>Rupture d'égalité au profit des majoritaires ?</li><li>Rémunération sans rapport avec le travail fourni ou les résultats ?</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> la sanction</h4><div class="zbody"><div class="chips"><span class="chip nul">Nullité de la décision</span><span class="chip di">Dommages-intérêts</span></div><p>Dommages-intérêts dus par les majoritaires qui ont voté la décision.</p></div></div>
+    </div>
+    <div class="foot">
+      <p class="ex"><span class="tag">Exemple</span>Le gérant associé à 70 % fait voter une rémunération triplée alors que la société perd de l'argent, et met tous les bénéfices en réserve depuis 5 ans : abus probable.</p>
+      <p class="trap"><span class="tag">Piège</span>Une rémunération élevée n'est qu'un <b>indice</b>. Il faut prouver les deux conditions.</p>
+    </div>
+  </article>
+</section>
+
+<!-- 6 -->
+<section class="stage t4" id="remuneration">
+  <h2><span class="n">6</span>Rémunération des mandataires sociaux</h2>
+  <div class="tiles two">
+    <div class="tile"><h3>Principes <span class="core">Par cœur</span></h3><ul><li>Le mandat n'est pas forcément rémunéré.</li><li>Seul l'<b>organe compétent</b> fixe la rémunération. Fixée par un autre organe, elle est irrégulière : le dirigeant doit la <b>restituer</b>.</li><li>Rémunération du <b>mandat</b> et salaire d'un <b>contrat de travail</b> sont deux choses distinctes.</li></ul><p class="use"><b>Sert quand</b>le DG s'accorde lui-même une prime, ou que l'assemblée décide à la place du conseil.</p></div>
+    <div class="tile"><h3>Fil rouge : SA Varenne <span class="core soft">À comprendre</span></h3><p>La SA Varenne a un conseil d'administration. L'assemblée fixe 120 000 € par an pour les administrateurs ; le conseil les répartit. Le conseil fixe le salaire du DG, sans que le DG vote s'il est administrateur. Varenne est cotée : la politique de rémunération passe chaque année devant l'assemblée.</p><p class="use"><b>Sert quand</b>il faut trouver qui décide, organe par organe.</p></div>
+  </div>
+
+  <div class="tw"><table>
+    <caption>Qui fixe la rémunération, et quel régime social ?</caption>
+    <thead><tr><th>Mandataire</th><th>Organe compétent</th><th>Régime social</th></tr></thead>
+    <tbody>
+      <tr><th>Administrateur, membre du conseil de surveillance</th><td>L'<b>assemblée</b> vote une somme globale annuelle, le <b>conseil</b> la répartit.</td><td>Pas affilié au régime général pour ce seul mandat. Imposé comme des revenus de capitaux mobiliers.</td></tr>
+      <tr><th>Président du conseil d'administration, DG, DGD</th><td>Le <b>conseil d'administration</b>.</td><td>Assimilé salarié : régime général.</td></tr>
+      <tr><th>Membre du directoire</th><td>Le <b>conseil de surveillance</b>.</td><td>Assimilé salarié : régime général.</td></tr>
+      <tr><th>Président du conseil de surveillance</th><td>Le <b>conseil de surveillance</b>.</td><td>Pas de régime général pour ce seul mandat, sauf s'il dirige en fait.</td></tr>
+      <tr><th>Gérant de SARL</th><td>Les <b>statuts</b> ou une décision des <b>associés</b>. Le gérant associé peut voter.</td><td><b>Majoritaire</b> (plus de 50 % des parts, en additionnant celles de tous les gérants, de leur conjoint ou partenaire de Pacs et de leurs enfants mineurs) : travailleur indépendant. <b>Égalitaire, minoritaire, non associé</b> : assimilé salarié.</td></tr>
+      <tr><th>Gérant de SNC</th><td>Les statuts ou une décision collective des associés.</td><td>Associé : travailleur indépendant. Non associé : assimilé salarié.</td></tr>
+      <tr><th>Président et dirigeants de SAS</th><td>L'organe désigné par les <b>statuts</b>, à défaut les associés.</td><td>Assimilé salarié : régime général, sans assurance chômage ni contrat de travail.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card"><div class="foot">
+    <p class="memo"><span class="tag">Mémo</span>Gérant de SARL : « <b>plus de la moitié, je suis mon propre patron</b> » (travailleur indépendant). 50 % pile ou moins : assimilé salarié. Avec plusieurs gérants, additionne leurs parts.</p>
+    <p class="trap"><span class="tag">Piège</span>Le terme « jetons de présence » a disparu en 2019. On parle de la <b>rémunération des administrateurs</b>.</p>
+  </div></div>
+
+  <article class="card">
+    <header><h3>Cumul mandat social et contrat de travail</h3><span class="core">Par cœur</span></header>
+    <p class="q">Notre dirigeant peut-il être aussi salarié de la société ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Majeure</b> la règle</h4><div class="zbody"><p>Le cumul est possible si le contrat de travail correspond à un <b>emploi effectif</b> :</p><ul class="dots"><li>des <b>fonctions techniques distinctes</b> du mandat ;</li><li>une <b>rémunération distincte</b> ;</li><li>un <b>lien de subordination</b> réel.</li></ul><p>En SA, un administrateur en fonction ne peut pas devenir salarié. Un tiers au plus des administrateurs peut être salarié.</p></div></div>
+      <div class="zone"><h4><b>Mineure</b> dans les faits</h4><div class="zbody"><ul class="check"><li>Quelles tâches au titre du contrat, au-delà de la direction ?</li><li>Salaire propre, en plus de la rémunération du mandat ?</li><li>Reçoit-il des ordres de quelqu'un ?</li><li>Associé majoritaire ?</li><li>SA : contrat conclu avant la nomination comme administrateur ?</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> la sanction</h4><div class="zbody"><p>Conditions réunies : deux statuts, deux rémunérations.</p><p>Sinon : <span class="chip nul">Contrat de travail écarté</span> Pas de protection du droit du travail (indemnités de licenciement, chômage).</p></div></div>
+    </div>
+    <div class="foot">
+      <p class="ex"><span class="tag">Exemple</span>L'ingénieur salarié d'une SAS depuis 10 ans devient directeur général. Il garde son poste de responsable R&amp;D, sous l'autorité du président, avec son salaire : cumul possible.</p>
+      <p class="trap"><span class="tag">Piège</span>Un associé majoritaire ou un gérant majoritaire n'a pas de lien de subordination : pas de contrat de travail. Et en SARL, le contrat de travail du gérant est une <b>convention réglementée</b>, alors que la fixation de sa rémunération de gérant n'en est pas une (Cass. com., 4 mai 2010).</p>
+      <p class="memo"><span class="tag">À l'examen</span>Vérifie toujours les conditions du contrat de travail avant d'envisager un cumul avec un mandat social.</p>
+    </div>
+  </article>
+
+  <article class="card">
+    <header><h3>Le « say on pay » des sociétés cotées</h3></header>
+    <p class="q">La société cotée peut-elle verser ce bonus à son DG ?</p>
+    <div class="syl">
+      <div class="zone maj hideable"><h4><b>Majeure</b> la règle</h4><div class="zbody"><p>Le conseil établit une <b>politique de rémunération</b> conforme à l'intérêt social, qui contribue à la pérennité de la société et s'inscrit dans sa stratégie. Elle décrit la part fixe, la part variable et le processus de décision.</p><p>L'<b>assemblée l'approuve chaque année</b> et à chaque modification importante. L'intéressé ne participe pas aux décisions du conseil sur sa rémunération.</p></div></div>
+      <div class="zone"><h4><b>Mineure</b> dans les faits</h4><div class="zbody"><ul class="check"><li>Actions cotées sur un marché réglementé ?</li><li>Politique approuvée par l'assemblée ?</li><li>Élément versé prévu par cette politique ?</li><li>Part variable approuvée après l'exercice ?</li></ul></div></div>
+      <div class="zone hideable"><h4><b>Conclusion</b> la sanction</h4><div class="zbody"><div class="chips"><span class="chip nul">Rémunération non conforme nulle</span></div><p>Refus de l'assemblée : l'ancienne politique approuvée continue, à défaut les pratiques existantes. La part <b>variable ou exceptionnelle</b> n'est versée qu'après le vote de l'assemblée.</p></div></div>
+    </div>
+    <div class="foot">
+      <p class="ex"><span class="tag">Exemple</span>Le conseil accorde au DG une prime de départ que la politique approuvée ne prévoit pas : elle est nulle.</p>
+      <p class="trap"><span class="tag">À côté</span>Une dérogation temporaire est possible en circonstances exceptionnelles, si la politique la prévoit. En SA à directoire, c'est le conseil de surveillance qui établit la politique.</p>
+    </div>
+  </article>
+</section>
+
+<!-- 7 -->
+<section class="stage t0" id="arrets">
+  <h2><span class="n">7</span>Arrêts à connaître</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Arrêt</th><th>Règle</th></tr></thead>
+    <tbody>
+      <tr><th>Cass. com. <span class="art">18 avril 1961</span></th><td>Abus de majorité : décision contraire à l'intérêt social, prise dans l'unique dessein de favoriser les majoritaires au détriment des minoritaires.</td></tr>
+      <tr><th>Cass. com. <span class="art">14 février 2006</span></th><td>Expertise de gestion : questions écrites préalables portant sur des opérations précises. Une interrogation générale ne suffit pas.</td></tr>
+      <tr><th>Cass. com. <span class="art">9 mars 2010</span></th><td>Action individuelle de l'actionnaire contre le dirigeant : pas besoin d'une faute séparable des fonctions.</td></tr>
+      <tr><th>Cass. com. <span class="art">4 mai 2010</span></th><td>La fixation de la rémunération du gérant de SARL n'est pas une convention réglementée : le gérant associé peut voter.</td></tr>
+      <tr><th>Cass. com. <span class="art">4 novembre 2021</span></th><td>Action individuelle : il faut un préjudice personnel et distinct, que la réparation du préjudice social n'effacerait pas.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Cite l'arrêt à l'appui de la majeure, sans le raconter.</p>
+</section>
+
+<!-- 8 -->
+<section class="stage t0" id="corrections">
+  <h2><span class="n">8</span>Ce qui change par rapport au cours</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Le cours disait</th><th>Ce qui est juste</th><th>Source</th></tr></thead>
+    <tbody>
+      <tr><td>5 mandats dans des sociétés sœurs ne comptent que pour un.</td><td>Seulement si ces sociétés sœurs sont <b>non cotées</b> et contrôlées par une même société.</td><td>Code de commerce, cumul des mandats d'administrateur</td></tr>
+      <tr><td>Un 3e mandat de direction est possible « dans une SA mère et deux SA filles » non cotées.</td><td>Le DG peut exercer, en plus, un mandat de direction dans une société <b>non cotée</b>, qui n'a pas à être une filiale.</td><td>Code de commerce, cumul des mandats de DG</td></tr>
+      <tr><td>Rémunération des administrateurs : « ce sont des jetons de présence ».</td><td>Le terme a été supprimé par la loi PACTE (2019) : on parle de rémunération des administrateurs.</td><td>Loi n° 2019-486 du 22 mai 2019</td></tr>
+      <tr><td>Président du conseil de surveillance : régime général.</td><td>Il n'est pas affilié au régime général pour ce seul mandat, sauf s'il exerce en fait des fonctions de direction.</td><td>Code de la sécurité sociale ; jurisprudence et réponses ministérielles</td></tr>
+      <tr><td>Expertise de gestion : question écrite préalable aux dirigeants « en principe » dans toutes les formes (fiche articles).</td><td>La question préalable est exigée en SA et en SAS. En SARL, les associés à 10 % saisissent directement le juge.</td><td>Code de commerce, expertise de gestion en SARL</td></tr>
+      <tr><td>Les administrateurs salariés ne comptent pas pour le nombre d'administrateurs « en matière de cooptation ».</td><td>Ils ne comptent ni pour le nombre minimal et maximal d'administrateurs, ni pour la règle des 40 %.</td><td>Code de commerce, administrateurs représentant les salariés</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<footer>
+  <p>Fiche à jour au 17 décembre 2026. Les numéros d'articles sont volontairement absents. Pour vérifier une règle, consulte <a href="https://www.legifrance.gouv.fr/">Légifrance</a>. Les codes de gouvernance (AFEP-MEDEF, Middlenext) évoluent souvent : retiens le mécanisme plutôt que le détail des recommandations.</p>
+  <p>Sources : <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031012976">cumul global des mandats</a> · <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006223614">cumul des mandats d'administrateur</a> · <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042339622">mixité des conseils</a> · <a href="https://www.dalloz-actualite.fr/document/com-4-nov-2021-fb-n-19-12342">Com., 4 nov. 2021</a> · <a href="https://www.dictionnaire-juridique.com/jurisprudence/2010-05-04-Cass-com-4-mai-2010-09-13205.php">Com., 4 mai 2010</a> · <a href="https://dictionnaire-juridique.com/jurisprudence/2006-02-14-Cass-com-14-fevrier-2006-05-11822.php">Com., 14 févr. 2006</a> · <a href="https://open.lefebvre-dalloz.fr/actualites/droit-affaires/membres-conseil-surveillance-sas-requalifies-dirigeants-urssaf_f0ce678c3-8610-443c-92b7-13879584ee8d">régime social du conseil de surveillance</a></p>
+</footer>
+
+</div>
+
+<button id="toggle" type="button" aria-pressed="false">Me tester</button>
+<p class="teststate" aria-live="polite">Récite la règle et la sanction, puis touche la zone pour vérifier.</p>
+
+<script>
+(function(){
+  var btn=document.getElementById('toggle');
+  function reveal(el){ el.classList.add('shown'); }
+  btn.addEventListener('click',function(){
+    var on=!document.body.classList.contains('test');
+    document.body.classList.toggle('test',on);
+    btn.setAttribute('aria-pressed',on?'true':'false');
+    btn.textContent=on?'Tout afficher':'Me tester';
+    document.querySelectorAll('.shown').forEach(function(e){e.classList.remove('shown')});
+    document.querySelectorAll('.hideable, tbody tr, .fout, .ng-outs li, .chain-case, .tl-row').forEach(function(e){
+      if(on){e.setAttribute('tabindex','0')}else{e.removeAttribute('tabindex')}
+    });
+  });
+  document.addEventListener('click',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    var t=ev.target.closest('.hideable, tbody tr, .fout, .ng-outs li, .chain-case, .tl-row');
+    if(t)reveal(t);
+  });
+  document.addEventListener('keydown',function(ev){
+    if(!document.body.classList.contains('test'))return;
+    if(ev.key!=='Enter'&&ev.key!==' ')return;
+    var t=ev.target.closest&&ev.target.closest('.hideable, tbody tr, .fout, .ng-outs li, .chain-case, .tl-row');
+    if(t&&t===ev.target){ev.preventDefault();reveal(t)}
+  });
+})();
+</script>
