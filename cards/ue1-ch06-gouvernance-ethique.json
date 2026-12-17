@@ -42,6 +42,12 @@
     "titre": "Méthode",
     "couleur": "ardoise",
     "ordre": 6
+   },
+   {
+    "id": "rappels",
+    "titre": "Rappels DCG",
+    "couleur": "ardoise",
+    "ordre": 0
    }
   ]
  },
@@ -564,6 +570,163 @@
    "question": "Quel mémo pour résoudre un cas de gouvernance ?",
    "reponse": "**F A C P S** : « **F**ais **A**ttention, **C**haque **P**rocédure **S**anctionne. »\n**F**orme sociale, **A**cteur, **C**ompétence (quel organe), **P**rocédure, **S**anction.",
    "source": "Méthode du cours"
+  },
+  {
+   "id": "ue1-ch06-067",
+   "theme": "rappels",
+   "type": "regle",
+   "question": "Quel organe dirige la société dans une SARL, une SA à conseil d'administration, une SA à directoire et une SAS ?",
+   "reponse": "SARL : un ou plusieurs **gérants** (personnes physiques). SA à conseil : le **directeur général**. SA à directoire : le **directoire**. SAS : le **président**, seul organe obligatoire.",
+   "source": "Art. L. 223-18, L. 225-51-1, L. 225-58 et L. 227-6 C. com."
+  },
+  {
+   "id": "ue1-ch06-068",
+   "theme": "rappels",
+   "type": "regle",
+   "question": "SA à conseil d'administration : quel rôle pour le conseil, son président et le DG ?",
+   "reponse": "Le **conseil** fixe les orientations et contrôle la gestion. Son **président** organise ses travaux. Le **DG** dirige et représente la société. Le président du conseil peut aussi être DG (PDG).",
+   "source": "Art. L. 225-35, L. 225-51 et L. 225-51-1 C. com."
+  },
+  {
+   "id": "ue1-ch06-069",
+   "theme": "rappels",
+   "type": "regle",
+   "question": "SA à directoire : quel rôle pour le directoire et le conseil de surveillance ?",
+   "reponse": "Le **directoire** dirige, son président représente la société. Le **conseil de surveillance** contrôle en permanence, **sans aucun pouvoir de gestion**. On ne peut pas être membre des deux.",
+   "source": "Art. L. 225-64, L. 225-66, L. 225-68 et L. 225-74 C. com."
+  },
+  {
+   "id": "ue1-ch06-070",
+   "theme": "rappels",
+   "type": "regle",
+   "question": "Combien d'associés et quel capital minimum dans une SARL, une SA et une SAS ?",
+   "reponse": "SARL : **1 à 100** associés, capital libre. SA : **2** actionnaires (**7** si cotée), **37 000 €** minimum. SAS : **1** associé ou plus, capital libre.",
+   "source": "Art. L. 223-3, L. 224-2, L. 225-1 et L. 227-1 C. com."
+  },
+  {
+   "id": "ue1-ch06-071",
+   "theme": "rappels",
+   "type": "regle",
+   "question": "Les associés répondent-ils des dettes de la société ?",
+   "reponse": "SARL, SA, SAS : **non**, ils ne perdent au pire que leur **apport**. SNC : **oui**, chaque associé répond des dettes **indéfiniment et solidairement**, sur ses biens personnels.",
+   "source": "Art. L. 221-1, L. 223-1, L. 225-1 et L. 227-1 C. com."
+  },
+  {
+   "id": "ue1-ch06-072",
+   "theme": "rappels",
+   "type": "regle",
+   "question": "Qui nomme et révoque le gérant de SARL, et que lui doit-on s'il est révoqué sans juste motif ?",
+   "reponse": "Les associés représentant **plus de la moitié des parts** le nomment et le révoquent. Le **juge** peut aussi le révoquer pour cause légitime, à la demande de tout associé. Sans juste motif : **dommages-intérêts**.",
+   "source": "Art. L. 223-18 et L. 223-25 C. com."
+  },
+  {
+   "id": "ue1-ch06-073",
+   "theme": "rappels",
+   "type": "regle",
+   "question": "Quels dirigeants de SA sont révocables ad nutum, sans aucune indemnité ?",
+   "reponse": "Les **administrateurs** et les membres du **conseil de surveillance** (par l'assemblée, à tout moment, même hors ordre du jour) et le **président du conseil d'administration** (par le conseil).",
+   "source": "Art. L. 225-18, L. 225-47, L. 225-75 et L. 225-105 C. com."
+  },
+  {
+   "id": "ue1-ch06-074",
+   "theme": "rappels",
+   "type": "regle",
+   "question": "Quels dirigeants de SA ont droit à des dommages-intérêts s'ils sont révoqués sans juste motif ?",
+   "reponse": "Le **DG** (sauf s'il est aussi président du conseil), les **DGD** et les membres du **directoire**.",
+   "source": "Art. L. 225-55 et L. 225-61 C. com."
+  },
+  {
+   "id": "ue1-ch06-075",
+   "theme": "rappels",
+   "type": "memo",
+   "question": "Quel mémo pour savoir quels dirigeants sont indemnisés après une révocation sans juste motif ?",
+   "reponse": "« **Ceux qui dirigent ont un parachute, ceux qui siègent sautent sans.** » Gérant, DG, DGD, directoire : indemnisés. Administrateurs, président du conseil, conseil de surveillance : ad nutum."
+  },
+  {
+   "id": "ue1-ch06-076",
+   "theme": "rappels",
+   "type": "regle",
+   "question": "Une révocation ad nutum peut-elle quand même donner droit à des dommages-intérêts ?",
+   "reponse": "**Oui**, si elle est **brutale ou vexatoire**, ou si le dirigeant n'a pas pu **présenter ses observations** avant la décision. On répare alors la façon de révoquer, pas la révocation elle-même.",
+   "source": "Jurisprudence constante (Cass. com.)"
+  },
+  {
+   "id": "ue1-ch06-077",
+   "theme": "rappels",
+   "type": "regle",
+   "question": "Qui nomme et révoque le président de SAS ?",
+   "reponse": "Ce que prévoient les **statuts** : l'organe qui le nomme, la durée de son mandat, les conditions de sa révocation et une éventuelle indemnité.",
+   "source": "Art. L. 227-5 C. com."
+  },
+  {
+   "id": "ue1-ch06-078",
+   "theme": "rappels",
+   "type": "regle",
+   "question": "SARL, SA, SAS : la société est-elle engagée par un acte du dirigeant hors de l'objet social ?",
+   "reponse": "**Oui**, sauf si elle prouve que le tiers **savait** que l'acte dépassait l'objet. La seule publication des statuts ne suffit pas. En SNC et en société civile, au contraire, la société n'est pas engagée.",
+   "source": "Art. L. 223-18, L. 225-56 et L. 227-6 C. com. ; art. 1849 C. civ."
+  },
+  {
+   "id": "ue1-ch06-079",
+   "theme": "rappels",
+   "type": "regle",
+   "question": "Une clause des statuts qui limite les pouvoirs du dirigeant est-elle opposable aux tiers ?",
+   "reponse": "**Non**, dans la SARL, la SA et la SAS. La société reste engagée envers le tiers. En interne, le dirigeant qui a passé outre peut être **révoqué** et devoir réparer le préjudice.",
+   "source": "Art. L. 223-18, L. 225-56 et L. 227-6 C. com."
+  },
+  {
+   "id": "ue1-ch06-080",
+   "theme": "rappels",
+   "type": "regle",
+   "question": "SA : le DG donne une caution au nom de la société sans autorisation du conseil. La société est-elle engagée ?",
+   "reponse": "**Non** : les cautions, avals et garanties doivent être autorisés par le **conseil**. Sans autorisation, l'engagement est **inopposable** à la société.",
+   "source": "Art. L. 225-35 C. com."
+  },
+  {
+   "id": "ue1-ch06-081",
+   "theme": "rappels",
+   "type": "regle",
+   "question": "SARL : quelle majorité pour une décision ordinaire ?",
+   "reponse": "Pas de quorum. **Plus de la moitié des parts** au premier tour, puis **majorité des votes émis** au second tour, sauf clause contraire des statuts.",
+   "source": "Art. L. 223-29 C. com."
+  },
+  {
+   "id": "ue1-ch06-082",
+   "theme": "rappels",
+   "type": "regle",
+   "question": "SARL : quels quorum et majorité pour modifier les statuts ?",
+   "reponse": "Quorum : **1/4** des parts, puis **1/5** sur deuxième convocation. Majorité : **2/3** des parts des associés présents ou représentés. SARL créée avant le 3 août 2005 : **3/4** des parts.",
+   "source": "Art. L. 223-30 C. com."
+  },
+  {
+   "id": "ue1-ch06-083",
+   "theme": "rappels",
+   "type": "regle",
+   "question": "SA : quels quorum et majorité en assemblée ordinaire et en assemblée extraordinaire ?",
+   "reponse": "**Ordinaire** : quorum 1/5 des actions, puis aucun ; majorité des voix exprimées. **Extraordinaire** : quorum 1/4, puis 1/5 ; majorité des **2/3** des voix exprimées. Abstentions et votes blancs ne comptent pas.",
+   "source": "Art. L. 225-96 et L. 225-98 C. com."
+  },
+  {
+   "id": "ue1-ch06-084",
+   "theme": "rappels",
+   "type": "memo",
+   "question": "Quel mémo pour le quorum et la majorité d'une modification des statuts en SARL ou en SA ?",
+   "reponse": "« **Un quart pour entrer, un cinquième au rattrapage, deux tiers pour gagner.** » Quorum 1/4, puis 1/5 sur deuxième convocation, majorité des 2/3."
+  },
+  {
+   "id": "ue1-ch06-085",
+   "theme": "rappels",
+   "type": "regle",
+   "question": "SAS : quelles décisions la loi réserve-t-elle à la collectivité des associés ?",
+   "reponse": "Capital, fusion, scission, dissolution, transformation, nomination des CAC, comptes annuels et bénéfices. **Unanimité** pour adopter ou modifier une clause d'inaliénabilité ou d'agrément. Le reste : selon les statuts.",
+   "source": "Art. L. 227-9 et L. 227-19 C. com."
+  },
+  {
+   "id": "ue1-ch06-086",
+   "theme": "rappels",
+   "type": "cas",
+   "question": "La SA Lumen, non cotée, a un conseil d'administration présidé par M. Bertin. Mme Cayol est directrice générale depuis trois ans. Le 4 mars N, lors d'une séance convoquée régulièrement, le conseil révoque Mme Cayol après l'avoir entendue, sans lui reprocher aucune faute : il veut « changer de style de direction ». Le même jour, l'assemblée révoque aussi un administrateur, M. Dumas, alors que ce point n'était pas à l'ordre du jour.\n\n**Mme Cayol et M. Dumas peuvent-ils obtenir des dommages-intérêts ?**",
+   "reponse": "**Problème** : une révocation sans juste motif ouvre-t-elle droit à indemnité pour un DG et pour un administrateur de SA ?\n**Règle** : le DG non président du conseil, révocable à tout moment, a droit à des dommages-intérêts si la révocation est décidée sans juste motif (art. L. 225-55 C. com.) ; l'administrateur est révocable ad nutum par l'assemblée, même hors ordre du jour (art. L. 225-105 C. com.), sauf révocation brutale ou vexatoire.\n**Application** : Mme Cayol n'est pas présidente du conseil et aucune faute ne lui est reprochée : pas de juste motif. Elle a été entendue, la procédure est régulière. M. Dumas, administrateur, est révocable sans motif ; rien n'indique des circonstances vexatoires.\n**Conclusion** : Mme Cayol peut obtenir des dommages-intérêts, sans retrouver son poste ; M. Dumas n'a droit à rien."
   }
  ]
 }
