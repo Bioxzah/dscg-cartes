@@ -193,7 +193,7 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
 .fout::before{content:"";position:absolute;right:100%;top:50%;width:44px;height:2px;margin-top:-1px;background:currentColor}
 .fout::after{content:"";position:absolute;right:100%;top:50%;margin-top:-6px;border-left:9px solid currentColor;border-block:6px solid transparent}
 .fout p{color:var(--ink);font-size:15.5px}
-.fout.nul{background:var(--nuls);color:var(--nul)} .fout.exe{background:var(--exes);color:var(--exe)} .fout.blue{background:var(--s2s);color:var(--s2)}
+.fout.di{background:var(--dis);color:var(--di)} .fout.nul{background:var(--nuls);color:var(--nul)} .fout.exe{background:var(--exes);color:var(--exe)} .fout.blue{background:var(--s2s);color:var(--s2)}
 .fchip{font-family:var(--mono);font-weight:500;font-size:12px;border:1.5px solid currentColor;border-radius:6px;padding:1px 6px;white-space:nowrap;background:var(--surface)}
 .fnext>div{display:flex;flex-direction:column;align-items:center;padding-top:14px;color:var(--h);background:linear-gradient(currentColor,currentColor) center top/2px calc(100% - 8px) no-repeat}
 .fnext>div::after{content:"";margin-top:6px;border-top:9px solid currentColor;border-inline:6px solid transparent}
@@ -254,6 +254,29 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
     <p class="memo"><span class="tag">Mémo</span><b>O C M D S</b> : « <b>O</b>n <b>C</b>ompile, <b>M</b>ais on <b>D</b>ébugue avant de <b>S</b>hipper ». Obligation, Champ, Manquement, Dommage, Sanction.</p>
     <p class="memo"><span class="tag">À l'examen</span>Identifie toujours la <b>nature de l'obligation</b> et son <b>champ d'application</b> avant de parler de sanction. Une société sous les seuils n'a pas de plan de vigilance à établir : le cas s'arrête là.</p>
   </div></div>
+  <figure class="flow">
+    <figcaption>Quelles obligations RSE pèsent sur ma société ?</figcaption>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 1</p><p class="fq">Société par actions qui, avec ses filiales, emploie au moins 5 000 salariés en France ou 10 000 dans le monde, à la clôture de deux exercices consécutifs ?</p></div>
+      <div class="fouts"><div class="fout di"><span class="fchip">Si oui</span><p><b>Plan de vigilance</b> à établir, mettre en œuvre et publier (section 2).</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Dans tous les cas</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 2</p><p class="fq">Entre-t-elle dans le champ du rapport de durabilité ?</p></div>
+      <div class="fouts"><div class="fout di"><span class="fchip">Si oui</span><p><b>Rapport de durabilité</b> dans le rapport de gestion, certifié (section 3). Critères du Code de commerce, en attendant la transposition d'Omnibus I.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Dans tous les cas</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 3</p><p class="fq">Les associés veulent-ils engager la société dans ses statuts ?</p></div>
+      <div class="fouts"><div class="fout blue"><span class="fchip">Si oui</span><p><b>Raison d'être</b>, et éventuellement <b>société à mission</b> (section 4). C'est un choix, jamais une obligation.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Et toujours</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Pour toutes</p><p class="fq">Quelles règles s'appliquent quelle que soit la taille ?</p></div>
+      <div class="fouts"><div class="fout exe"><span class="fchip">Toutes les sociétés</span><p>Être gérée dans son <b>intérêt social</b>, en prenant en considération les enjeux sociaux et environnementaux. Réparer le <b>préjudice écologique</b> qu'elle cause (section 5).</p></div></div>
+    </div>
+  </figure>
+
 </section>
 
 <!-- 2 -->
@@ -406,6 +429,29 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
     </div>
   </article>
 
+  <figure class="flow">
+    <figcaption>Devenir et rester société à mission</figcaption>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 1</p><p class="fq">Les statuts contiennent-ils une raison d'être et des objectifs sociaux et environnementaux ?</p></div>
+      <div class="fouts"><div class="fout nul"><span class="fchip">Si non</span><p>Pas de société à mission. Une raison d'être seule reste possible.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si oui</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 2</p><p class="fq">Un comité de mission, avec au moins un salarié, suit-il l'exécution ? (Moins de 50 salariés : un référent de mission suffit.)</p></div>
+      <div class="fouts"><div class="fout nul"><span class="fchip">Si non</span><p>Condition manquante.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si oui</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 3</p><p class="fq">La qualité est-elle déclarée au greffe et publiée au registre du commerce ?</p></div>
+      <div class="fouts"><div class="fout exe"><span class="fchip">Si oui</span><p><b>Société à mission</b> : elle peut s'en prévaloir.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Ensuite, régulièrement</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 4</p><p class="fq">L'organisme tiers indépendant constate-t-il que les objectifs sont respectés ?</p></div>
+      <div class="fouts"><div class="fout exe"><span class="fchip">Si oui</span><p>La qualité est maintenue.</p></div><div class="fout nul"><span class="fchip">Si non</span><p>Ministère public ou tout intéressé : <b>référé</b>, retrait de la mention, au besoin sous astreinte. Même issue si une condition manque.</p></div></div>
+    </div>
+  </figure>
+
   <div class="tw"><table>
     <caption>À ne pas confondre</caption>
     <thead><tr><th>Notion</th><th>Ce que c'est</th><th>Exemple</th></tr></thead>
@@ -448,6 +494,29 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
     </tbody>
   </table></div>
   <div class="card"><div class="foot"><p class="memo"><span class="tag">À l'examen</span>Vérifie à la fois la <b>qualité</b> et l'<b>intérêt à agir</b>. Ce régime est distinct de l'action d'une victime pour son propre préjudice (ses filets de pêche détruits, son chiffre d'affaires perdu).</p></div></div>
+
+  <figure class="flow">
+    <figcaption>Agir en réparation du préjudice écologique</figcaption>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 1</p><p class="fq">Atteinte non négligeable aux écosystèmes ou aux bénéfices collectifs tirés de l'environnement ?</p></div>
+      <div class="fouts"><div class="fout blue"><span class="fchip">Si non</span><p>Pas de préjudice écologique. La victime peut toujours agir pour son <b>propre</b> préjudice.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si oui</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 2</p><p class="fq">Le demandeur a-t-il qualité pour agir ?</p><ul class="ffacts"><li><b>État</b>OFB</li><li><b>Collectivités</b>établissements publics</li><li><b>Associations</b>agréées ou 5 ans</li></ul></div>
+      <div class="fouts"><div class="fout nul"><span class="fchip">Si non</span><p>Action <b>irrecevable</b>.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si oui</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 3</p><p class="fq">Moins de 10 ans depuis que le demandeur a connu, ou aurait dû connaître, la manifestation du préjudice ?</p></div>
+      <div class="fouts"><div class="fout nul"><span class="fchip">Si non</span><p>Action <b>prescrite</b>.</p></div></div>
+    </div>
+    <div class="fnext"><div><span class="fchip">Si oui</span></div></div>
+    <div class="frow">
+      <div class="fstep"><p class="fn">Étape 4</p><p class="fq">Comment réparer ?</p></div>
+      <div class="fouts"><div class="fout exe"><span class="fchip">D'abord</span><p><b>Réparation en nature</b> : restaurer le milieu.</p></div><div class="fout di"><span class="fchip">Sinon</span><p><b>Dommages-intérêts affectés</b> à la réparation de l'environnement, versés au demandeur ou, à défaut, à l'État.</p></div></div>
+    </div>
+  </figure>
 
   <div class="tw"><table>
     <caption>Au-delà de la réparation</caption>

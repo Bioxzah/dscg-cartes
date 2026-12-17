@@ -154,7 +154,14 @@ Une notion présentée hors carte syllogisme (une tuile, un paragraphe) dit touj
 
 ## Les schémas
 
-Un raisonnement en plusieurs étapes ou à plusieurs parties (quel vice ? quelle sanction ? qui peut agir contre qui ?) a son **schéma de décision**, juste après la carte qui pose la règle : `<figure class="flow">` avec des étapes (`fstep` : question, éventuels critères en `ffacts`), leurs issues (`fout` : `exe` vert, `nul` rouge, `blue` neutre, avec une pastille « Si oui » / « Si non ») et le passage à l'étape suivante (`fnext`), qui ne contient qu'**un seul** `<div>` (jamais de second `<div>` vide : il dessinerait une flèche orpheline dans la colonne des issues), comme dans la fiche du chapitre 1 (« Le cocontractant n'exécute pas : quelle sanction ? »). Une relation entre trois parties peut être dessinée en SVG (chaîne de ventes du chapitre 2). Le schéma complète la carte, il ne la remplace pas.
+**Chaque fiche a des schémas, à chaque fois.** C'est une demande expresse de l'utilisateur : il apprend mieux avec un dessin qu'avec un paragraphe. Une fiche sans schéma n'est pas terminée.
+
+- **Combien** : au moins un schéma dans **chaque section de cours** qui pose un raisonnement (conditions, procédure, sanction, qui agit contre qui), et **au moins trois** dans la fiche. Les sections « Arrêts à connaître » et « Ce qui change par rapport au cours » n'en ont pas.
+- **Le schéma de décision** (le plus courant), juste après la carte qui pose la règle : `<figure class="flow">` avec des étapes (`fstep` : question, éventuels critères en `ffacts`), leurs issues (`fout` : `exe` vert = valable ou obligation remplie, `nul` rouge = nullité, irrecevabilité, interdiction, `di` ambre = dommages-intérêts ou obligation à remplir, `blue` neutre ; avec une pastille « Si oui » / « Si non » courte) et le passage à l'étape suivante (`fnext`), qui ne contient qu'**un seul** `<div>` (jamais de second `<div>` vide : il dessinerait une flèche orpheline dans la colonne des issues). Modèle : la fiche du chapitre 1 (« Le cocontractant n'exécute pas : quelle sanction ? »).
+- **L'arbre « qu'est-ce qui s'applique ? »** en section de cadrage, quand des obligations dépendent de seuils, de la forme sociale ou de la cotation : chaque étape teste un critère et renvoie à la section qui traite l'obligation.
+- **L'organigramme** quand le chapitre met en scène des organes ou des acteurs (qui nomme, révoque, contrôle qui) : `<div class="orgs">` contenant des `<figure class="org">` (titre en `figcaption`), des blocs `onode` (`as` associés, `co` conseil ou contrôle, `di` direction ; détail en `<small>`) reliés par des `olink` (verbe de la relation ; `olink free` en pointillé quand ce sont les statuts qui décident), et une `onote` en bas.
+- **Une relation entre trois parties** peut être dessinée en SVG (chaîne de ventes du chapitre 2).
+- Le schéma complète la carte, il ne la remplace pas : il ne contient aucune règle absente de la fiche.
 
 ## Les mémos
 
@@ -191,6 +198,7 @@ Tu ne t'en occupes pas : le script tire le PDF A4 de `fiche.html` (polices embar
 - [ ] Aucun énoncé d'exercice du professeur n'est repris.
 - [ ] La fiche fait au plus une dizaine de pages en PDF.
 - [ ] Le mode « Me tester » masque bien majeures, conclusions et tableaux.
+- [ ] Chaque section de cours qui pose un raisonnement a son schéma (au moins trois dans la fiche) : aucune flèche orpheline, aucun texte qui déborde de sa boîte, sur téléphone comme sur grand écran.
 - [ ] La page s'affiche correctement sur téléphone et en mode sombre.
 - [ ] Les cartes sont valides : `check-cards.mjs` ne signale aucune erreur.
 - [ ] « Ce qui change par rapport au cours » est la dernière section, et ne contient que le tableau des erreurs du cours. Aucun journal de travail dans la fiche.
