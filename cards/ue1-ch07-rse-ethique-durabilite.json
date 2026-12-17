@@ -1,0 +1,325 @@
+{
+ "schema": 1,
+ "deck": {
+  "id": "ue1-ch07",
+  "ue": "UE1",
+  "ueTitre": "Gestion juridique, fiscale et sociale",
+  "chapitre": 7,
+  "titre": "RSE, éthique et durabilité",
+  "themes": [
+   {
+    "id": "cadre",
+    "titre": "RSE et méthode",
+    "couleur": "ardoise",
+    "ordre": 1
+   },
+   {
+    "id": "vigilance",
+    "titre": "Devoir de vigilance",
+    "couleur": "bleu",
+    "ordre": 2
+   },
+   {
+    "id": "information",
+    "titre": "Résolutions climatiques et rapport de durabilité",
+    "couleur": "violet",
+    "ordre": 3
+   },
+   {
+    "id": "mission",
+    "titre": "Raison d'être et société à mission",
+    "couleur": "sarcelle",
+    "ordre": 4
+   },
+   {
+    "id": "ecologique",
+    "titre": "Préjudice écologique",
+    "couleur": "vert",
+    "ordre": 5
+   },
+   {
+    "id": "sanctions",
+    "titre": "Sanctions et autorités",
+    "couleur": "rouge",
+    "ordre": 6
+   }
+  ]
+ },
+ "cards": [
+  {
+   "id": "ue1-ch07-001",
+   "theme": "cadre",
+   "type": "regle",
+   "question": "Comment la norme ISO 26000 définit-elle la RSE ?",
+   "reponse": "La responsabilité d'une organisation vis-à-vis des **impacts de ses décisions et activités** sur la **société et l'environnement**, par un comportement **transparent et éthique** qui contribue au développement durable.",
+   "source": "Norme ISO 26000"
+  },
+  {
+   "id": "ue1-ch07-002",
+   "theme": "cadre",
+   "type": "memo",
+   "question": "Quel mémo pour la méthode d'un cas pratique de RSE ?",
+   "reponse": "« **O**n **C**ompile, **M**ais on **D**ébugue avant de **S**hipper »\n**O**bligation en cause, **C**hamp d'application (seuils, forme), **M**anquement précis, **D**ommage ou risque, **S**anction ou réparation.",
+   "source": "Méthode du cours"
+  },
+  {
+   "id": "ue1-ch07-003",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Quelles sociétés doivent établir un plan de vigilance ?",
+   "reponse": "Celles qui emploient, avec leurs filiales directes ou indirectes, au moins **5 000 salariés** dans la société et ses filiales **ayant leur siège en France**, ou **10 000 salariés** en comptant aussi les filiales **à l'étranger**, à la clôture de **deux exercices consécutifs**.",
+   "source": "Art. L. 225-102-1 C. com. (ex-L. 225-102-4)"
+  },
+  {
+   "id": "ue1-ch07-004",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Une filiale dépasse elle-même les seuils du devoir de vigilance : doit-elle établir son propre plan ?",
+   "reponse": "**Non**, si la société qui la contrôle établit et met en œuvre un plan couvrant **son activité et celle de ses filiales**. La filiale est alors réputée remplir l'obligation.",
+   "source": "Art. L. 225-102-1 C. com."
+  },
+  {
+   "id": "ue1-ch07-005",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Sur quels risques et quelles activités porte le plan de vigilance ?",
+   "reponse": "Les **atteintes graves** aux **droits humains et libertés fondamentales**, à la **santé et la sécurité** des personnes et à l'**environnement**, causées par la société, les sociétés qu'elle **contrôle** et les **sous-traitants ou fournisseurs** en **relation commerciale établie**.",
+   "source": "Art. L. 225-102-1 C. com."
+  },
+  {
+   "id": "ue1-ch07-006",
+   "theme": "vigilance",
+   "type": "memo",
+   "question": "Quel mémo pour les cinq mesures du plan de vigilance ?",
+   "reponse": "« Le plan de vigilance, c'est le **CAPES** : tout se révise »\n**C**artographie des risques, **A**lerte (établie avec les syndicats représentatifs), **P**révention et atténuation, **É**valuation des filiales et partenaires, **S**uivi de l'efficacité.",
+   "source": "Art. L. 225-102-1 C. com."
+  },
+  {
+   "id": "ue1-ch07-007",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Quelle publicité pour le plan de vigilance ?",
+   "reponse": "Le plan et le **compte rendu de sa mise en œuvre** sont **rendus publics** et **inclus dans le rapport de gestion**.",
+   "source": "Art. L. 225-102-1 C. com."
+  },
+  {
+   "id": "ue1-ch07-008",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Le devoir de vigilance oblige-t-il la société à garantir qu'aucun dommage ne surviendra ?",
+   "reponse": "**Non**. Il impose des **mesures de vigilance raisonnable** : identifier, évaluer, prévenir et suivre les risques. La société doit pouvoir montrer un dispositif **cohérent et effectif**, pas l'absence de tout dommage.",
+   "source": "Art. L. 225-102-1 C. com."
+  },
+  {
+   "id": "ue1-ch07-009",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Plan de vigilance absent ou insuffisant : comment obtenir du juge qu'il soit établi ou complété ?",
+   "reponse": "1. **Mise en demeure** par toute personne ayant **intérêt à agir** : préalable obligatoire.\n2. Après **3 mois** sans mise en conformité, le juge peut **enjoindre** à la société de respecter ses obligations, au besoin **sous astreinte**, y compris en **référé**.",
+   "source": "Art. L. 225-102-1 II C. com. ; TJ Paris, 28 févr. 2023"
+  },
+  {
+   "id": "ue1-ch07-010",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Quel tribunal est compétent pour les actions relatives au devoir de vigilance ?",
+   "reponse": "Le **tribunal judiciaire de Paris**, seul compétent depuis la loi du 22 décembre 2021, même contre une société commerciale. Pas le tribunal de commerce.",
+   "source": "Art. L. 211-21 COJ"
+  },
+  {
+   "id": "ue1-ch07-011",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "À quelles conditions une victime obtient-elle réparation pour un défaut de vigilance ?",
+   "reponse": "Droit commun de la faute : un **manquement** aux obligations de vigilance, un **dommage**, un **lien de causalité** (dommage que l'exécution des obligations **aurait permis d'éviter**). La **victime** prouve les trois. Publication de la décision possible.",
+   "source": "Art. L. 225-102-2 C. com. (ex-L. 225-102-5) ; art. 1240 et 1241 C. civ."
+  },
+  {
+   "id": "ue1-ch07-012",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Action en injonction et action en responsabilité pour défaut de vigilance : quelle différence ?",
+   "reponse": "**Injonction** : faire **établir ou corriger le plan**, pour l'avenir, après mise en demeure.\n**Responsabilité** : **réparer un dommage** déjà causé, par des dommages-intérêts.\nLes deux peuvent se cumuler.",
+   "source": "Art. L. 225-102-1 II et L. 225-102-2 C. com."
+  },
+  {
+   "id": "ue1-ch07-013",
+   "theme": "vigilance",
+   "type": "regle",
+   "question": "Cons. const., 23 mars 2017, loi sur le devoir de vigilance : qu'a-t-il censuré ?",
+   "reponse": "L'**amende civile** (jusqu'à 10 M€) prévue contre la société défaillante : les obligations étaient trop imprécises pour fonder une sanction. Restent l'**injonction** et la **responsabilité civile**.",
+   "source": "Cons. const., déc. n° 2017-750 DC du 23 mars 2017"
+  },
+  {
+   "id": "ue1-ch07-014",
+   "theme": "vigilance",
+   "type": "cas",
+   "question": "La SA Valtissage, fabricant de linge de maison, emploie avec ses filiales françaises 5 600 salariés à la clôture des exercices N-2 et N-1. Elle n'a jamais publié de plan de vigilance. Le 3 février N, l'association Fil Éthique, qui défend les ouvriers du textile, apprend que des fournisseurs réguliers de Valtissage au Bangladesh font travailler des enfants. Elle veut saisir dès le lendemain le tribunal de commerce de Lille pour qu'il ordonne à Valtissage d'établir un plan.\n\n**L'association peut-elle obtenir du juge, dans ces conditions, qu'il impose un plan de vigilance à Valtissage ?**",
+   "reponse": "**Problème** : une association peut-elle obtenir immédiatement une injonction d'établir un plan de vigilance contre une société qui n'en a pas ?\n**Règle** : la société qui emploie avec ses filiales au moins 5 000 salariés en France, ou 10 000 dans le monde, à la clôture de deux exercices consécutifs, doit établir, mettre en œuvre et publier un plan de vigilance ; toute personne ayant intérêt à agir doit d'abord la mettre en demeure, puis, faute de mise en conformité dans les trois mois, peut demander au juge une injonction, au besoin sous astreinte ou en référé (art. L. 225-102-1 C. com.) ; le tribunal judiciaire de Paris est seul compétent (art. L. 211-21 COJ).\n**Application** : Valtissage dépasse 5 000 salariés en France sur deux exercices consécutifs : elle est soumise, et l'absence de plan est un manquement. Le travail des enfants chez des fournisseurs réguliers entre dans le champ du plan. L'association, vu son objet, a intérêt à agir. Mais elle n'a envoyé aucune mise en demeure, et le tribunal de commerce de Lille n'est pas compétent.\n**Conclusion** : pas en l'état. L'association doit mettre Valtissage en demeure, attendre trois mois, puis saisir le tribunal judiciaire de Paris, au fond ou en référé, pour obtenir une injonction sous astreinte."
+  },
+  {
+   "id": "ue1-ch07-015",
+   "theme": "vigilance",
+   "type": "cas",
+   "question": "La SA Ordalis emploie avec ses filiales 12 000 salariés en France et à l'étranger depuis trois exercices. Son plan de vigilance ne mentionne pas le risque d'incendie chez ses sous-traitants. Le 9 mars N, l'atelier marocain d'un sous-traitant qui travaille pour elle depuis six ans prend feu ; faute d'issues de secours, 14 ouvriers sont blessés. Un audit de sécurité, qu'un plan sérieux aurait prévu, aurait révélé l'absence d'issues. Les victimes demandent 900 000 € à Ordalis.\n\n**Ordalis peut-elle être condamnée à indemniser les ouvriers blessés ?**",
+   "reponse": "**Problème** : une société dont le plan de vigilance est insuffisant répond-elle du dommage subi chez un sous-traitant ?\n**Règle** : le manquement aux obligations de vigilance engage la responsabilité de son auteur dans les conditions des articles 1240 et 1241 du Code civil et l'oblige à réparer le préjudice que l'exécution de ces obligations aurait permis d'éviter (art. L. 225-102-2 C. com.) ; la victime prouve le manquement, le dommage et le lien de causalité ; le juge peut ordonner la publication de sa décision.\n**Application** : Ordalis dépasse 10 000 salariés sur deux exercices : elle est soumise. Le sous-traitant, en relation commerciale établie depuis six ans, entre dans le plan. Omettre le risque d'incendie est un manquement, même si un plan existe. Les blessures sont un dommage, et l'audit aurait révélé l'absence d'issues : l'exécution du plan aurait permis de l'éviter.\n**Conclusion** : oui, si les victimes prouvent ce lien devant le tribunal judiciaire de Paris, Ordalis leur doit des dommages-intérêts. Conseil aux victimes : produire l'audit manquant, car la vigilance n'est pas une garantie contre tout dommage."
+  },
+  {
+   "id": "ue1-ch07-016",
+   "theme": "information",
+   "type": "regle",
+   "question": "Qu'est-ce qu'une résolution climatique, et quelles formes peut-elle prendre ?",
+   "reponse": "Un projet soumis au vote de l'**assemblée générale** sur la politique environnementale, à l'initiative de la direction ou d'actionnaires.\n**Consultative** : un avis sur la stratégie climat.\n**Avec objectifs** : des objectifs précis et un suivi périodique par les dirigeants.",
+   "source": "Cours ; art. L. 225-105 C. com."
+  },
+  {
+   "id": "ue1-ch07-017",
+   "theme": "information",
+   "type": "regle",
+   "question": "Une résolution climatique adoptée par l'assemblée oblige-t-elle le conseil d'administration ?",
+   "reponse": "**Pas en elle-même** : sa portée dépend de sa nature et de son contenu. Consultative, c'est un **avis**. Elle ne modifie pas les statuts, et l'assemblée ne peut pas se substituer au conseil, qui fixe les **orientations** de la société.",
+   "source": "Art. L. 225-35 C. com. ; cours"
+  },
+  {
+   "id": "ue1-ch07-018",
+   "theme": "information",
+   "type": "regle",
+   "question": "Rapport de durabilité : où figure-t-il, qui l'établit et quand est-il présenté ?",
+   "reponse": "Dans une **section distincte du rapport de gestion**. L'**organe de direction** l'établit (gérant, président, conseil d'administration ou directoire). Il est présenté à l'**assemblée qui approuve les comptes**.",
+   "source": "Art. L. 232-6-3 C. com."
+  },
+  {
+   "id": "ue1-ch07-019",
+   "theme": "information",
+   "type": "regle",
+   "question": "Une société peut-elle omettre une information de son rapport de durabilité ?",
+   "reponse": "Exceptionnellement, pour une **évolution imminente** ou une **négociation en cours**, si la publier **nuirait gravement** à sa position commerciale. L'omission est **dûment motivée** et ne doit pas empêcher une compréhension **juste et équilibrée** de la société.",
+   "source": "Art. L. 232-6-3 C. com. ; dir. CSRD"
+  },
+  {
+   "id": "ue1-ch07-020",
+   "theme": "information",
+   "type": "cas",
+   "question": "Le fonds Horizon Vert détient 4 % du capital de la SA Cimentis, société cotée. Il a fait inscrire à l'assemblée du 20 mai N une résolution consultative approuvant une stratégie de sortie du charbon, adoptée à 58 % des voix. Le 15 septembre N, le conseil d'administration décide d'acheter pour 40 M€ un four au charbon. Le fonds soutient que cette décision est nulle, car elle méconnaît le vote des actionnaires.\n\n**La décision du conseil peut-elle être annulée pour ce motif ?**",
+   "reponse": "**Problème** : une résolution climatique consultative adoptée par l'assemblée oblige-t-elle le conseil d'administration, au point de rendre nulle une décision contraire ?\n**Règle** : une résolution climatique soumet à l'assemblée une question de politique environnementale ; consultative, elle recueille un avis sans modifier les statuts ; le conseil détermine les orientations de l'activité (art. L. 225-35 C. com.) et l'assemblée ne peut empiéter sur ses compétences ; une délibération n'est nulle que si elle viole une disposition impérative du livre II du Code de commerce ou des lois qui régissent les contrats (art. L. 235-1 C. com.), et pas pour la seule méconnaissance des enjeux sociaux et environnementaux (art. 1844-10 C. civ.).\n**Application** : la résolution était consultative : un avis, sans objectif contraignant ni modification des statuts. Le choix d'investissement relève de la compétence du conseil. Aucune disposition impérative n'est violée.\n**Conclusion** : non, la décision reste valable. Le fonds peut exprimer son désaccord autrement : questions écrites, vote contre le renouvellement des administrateurs, nouvelle résolution, voire action en responsabilité s'il prouve une faute de gestion."
+  },
+  {
+   "id": "ue1-ch07-021",
+   "theme": "mission",
+   "type": "regle",
+   "question": "Une société dont les statuts contiennent une raison d'être est-elle une société à mission ?",
+   "reponse": "**Non**. La raison d'être peut exister **seule**. La qualité de société à mission suppose en plus des conditions **cumulatives** : objectifs sociaux et environnementaux, comité de mission, vérification par un OTI, déclaration au greffe.",
+   "source": "Art. 1835 C. civ. ; art. L. 210-10 C. com."
+  },
+  {
+   "id": "ue1-ch07-022",
+   "theme": "mission",
+   "type": "regle",
+   "question": "Quel est le rôle de l'organisme tiers indépendant (OTI) dans une société à mission ?",
+   "reponse": "Organisme **accrédité**, il **vérifie l'exécution** des objectifs sociaux et environnementaux et rend un **avis motivé**, joint au rapport du comité de mission et publié sur le site de la société. Il ne **confère pas** la qualité de société à mission.",
+   "source": "Art. L. 210-10 C. com. ; art. R. 210-21 C. com."
+  },
+  {
+   "id": "ue1-ch07-023",
+   "theme": "ecologique",
+   "type": "regle",
+   "question": "Qu'est-ce que le préjudice écologique réparable ?",
+   "reponse": "Une **atteinte non négligeable** aux **éléments ou aux fonctions des écosystèmes**, ou aux **bénéfices collectifs** tirés par l'homme de l'environnement. Il est réparable même si aucune personne n'a perdu un bien.",
+   "source": "Art. 1246 et 1247 C. civ."
+  },
+  {
+   "id": "ue1-ch07-024",
+   "theme": "ecologique",
+   "type": "memo",
+   "question": "Quel mémo pour les conditions de l'action en réparation du préjudice écologique ?",
+   "reponse": "« **A**ïe, la **F**orêt **C**rame : **R**eplante d'abord ! »\n**A**tteinte non négligeable, **F**ait générateur imputable, **C**ausalité, **R**éparation par priorité en nature.",
+   "source": "Art. 1246 à 1249 C. civ."
+  },
+  {
+   "id": "ue1-ch07-025",
+   "theme": "ecologique",
+   "type": "regle",
+   "question": "Qui peut agir en réparation du préjudice écologique ?",
+   "reponse": "Toute personne ayant **qualité et intérêt à agir**, comme l'**État**, l'**Office français de la biodiversité**, les **collectivités** dont le territoire est concerné, des **établissements publics**, et les **associations** de protection de la nature **agréées** ou **créées depuis au moins 5 ans**.",
+   "source": "Art. 1248 C. civ."
+  },
+  {
+   "id": "ue1-ch07-026",
+   "theme": "ecologique",
+   "type": "regle",
+   "question": "Comment se répare le préjudice écologique ?",
+   "reponse": "**Par priorité en nature** : restaurer le milieu. Si c'est impossible ou insuffisant, le juge condamne à des **dommages-intérêts affectés** à la réparation de l'environnement, versés au demandeur ou, s'il ne peut agir utilement, à l'**État**.",
+   "source": "Art. 1249 C. civ."
+  },
+  {
+   "id": "ue1-ch07-027",
+   "theme": "ecologique",
+   "type": "regle",
+   "question": "Les dépenses engagées pour contenir une pollution avant qu'elle ne s'aggrave sont-elles remboursables ?",
+   "reponse": "**Oui**. Les dépenses exposées pour **prévenir** la réalisation imminente d'un dommage, **éviter son aggravation** ou **réduire ses conséquences** sont un préjudice réparable.",
+   "source": "Art. 1251 C. civ."
+  },
+  {
+   "id": "ue1-ch07-028",
+   "theme": "ecologique",
+   "type": "regle",
+   "question": "En plus de la réparation, que peut ordonner le juge face à un dommage environnemental en cours ?",
+   "reponse": "Les **mesures raisonnables** propres à **prévenir ou faire cesser** le dommage, à la demande d'une personne qui a qualité pour agir.",
+   "source": "Art. 1252 C. civ."
+  },
+  {
+   "id": "ue1-ch07-029",
+   "theme": "ecologique",
+   "type": "regle",
+   "question": "Dans quel délai agir en réparation du préjudice écologique ?",
+   "reponse": "**10 ans** à compter du jour où le titulaire de l'action a connu ou aurait dû connaître la **manifestation** du préjudice écologique.",
+   "source": "Art. 2226-1 C. civ."
+  },
+  {
+   "id": "ue1-ch07-030",
+   "theme": "ecologique",
+   "type": "regle",
+   "question": "Cass. crim., 25 septembre 2012, affaire Erika : quel apport ?",
+   "reponse": "Elle reconnaît le **préjudice écologique** comme un dommage **autonome** : l'atteinte directe à l'environnement se répare, indépendamment des pertes économiques ou morales des personnes.",
+   "source": "Cass. crim., 25 sept. 2012, n° 10-82.938"
+  },
+  {
+   "id": "ue1-ch07-031",
+   "theme": "ecologique",
+   "type": "regle",
+   "question": "Cass. crim., 22 mars 2016 (pollution de l'estuaire de la Loire par la raffinerie de Donges) : que décide-t-elle ?",
+   "reponse": "Le juge qui constate un **préjudice écologique** doit l'**évaluer** et le réparer, au besoin par expertise. Il ne peut pas refuser l'indemnisation au motif que la méthode de calcul du demandeur est insuffisante.",
+   "source": "Cass. crim., 22 mars 2016, n° 13-87.650"
+  },
+  {
+   "id": "ue1-ch07-032",
+   "theme": "ecologique",
+   "type": "cas",
+   "question": "Le 4 avril N, l'usine de la SAS Chromalys rejette des métaux lourds dans l'étang de Saint-Aubin : la population de poissons s'effondre. L'association Étang Vivant, créée en N-2 pour protéger cet étang, non agréée, assigne Chromalys en réparation du préjudice écologique. La commune de Saint-Aubin, dont l'étang est sur le territoire, hésite à agir aussi.\n\n**Étang Vivant peut-elle agir en réparation du préjudice écologique, et qui d'autre le peut ?**",
+   "reponse": "**Problème** : une association récente et non agréée a-t-elle qualité pour agir en réparation du préjudice écologique ?\n**Règle** : l'action est ouverte à toute personne ayant qualité et intérêt à agir, telle que l'État, l'Office français de la biodiversité, les collectivités territoriales dont le territoire est concerné, les établissements publics et les associations agréées ou créées depuis au moins cinq ans à la date de l'action, qui ont pour objet la protection de la nature et la défense de l'environnement (art. 1248 C. civ.).\n**Application** : la mort des poissons est une atteinte non négligeable à l'écosystème. Étang Vivant a le bon objet, mais elle existe depuis deux ans seulement et n'est pas agréée : elle ne remplit pas les conditions posées pour les associations. La commune, dont le territoire est concerné, a qualité pour agir ; l'État et l'Office français de la biodiversité aussi.\n**Conclusion** : l'action d'Étang Vivant est en principe irrecevable. Conseil : que la commune agisse (ou une association agréée), dans les dix ans de la manifestation du préjudice ; Étang Vivant ne pourra demander l'agrément qu'après trois ans d'existence, ou agir seule une fois ses cinq ans atteints, si le délai de dix ans court encore."
+  },
+  {
+   "id": "ue1-ch07-033",
+   "theme": "ecologique",
+   "type": "cas",
+   "question": "Le 12 juin N, un camion de la SARL Transvert se renverse et déverse 8 000 litres de gazole dans la rivière la Brême : la faune aquatique est détruite sur 3 km. L'Office français de la biodiversité réclame 300 000 € de dommages-intérêts, sans affectation particulière. Transvert propose plutôt de financer la dépollution et le réempoissonnement, techniquement possibles. La commune a déjà payé 15 000 € de barrages flottants pour empêcher la nappe d'atteindre une réserve naturelle.\n\n**Comment le juge doit-il réparer ces préjudices ?**",
+   "reponse": "**Problème** : le préjudice écologique se répare-t-il en argent ou en nature, et les frais engagés pour contenir la pollution sont-ils indemnisables ?\n**Règle** : toute personne responsable d'un préjudice écologique, atteinte non négligeable aux éléments ou fonctions des écosystèmes, doit le réparer (art. 1246 et 1247 C. civ.) ; la réparation se fait par priorité en nature, et seulement en cas d'impossibilité ou d'insuffisance par des dommages-intérêts affectés à la réparation de l'environnement (art. 1249) ; les dépenses exposées pour éviter l'aggravation d'un dommage sont un préjudice réparable (art. 1251).\n**Application** : la destruction de la faune sur 3 km est une atteinte non négligeable, causée par le déversement imputable à Transvert. La restauration étant possible, la réparation en nature s'impose ; des dommages-intérêts non affectés ne peuvent être accordés. Les barrages ont servi à éviter l'aggravation du dommage.\n**Conclusion** : le juge ordonne la dépollution et le réempoissonnement, au besoin sous astreinte, et n'accorde des dommages-intérêts affectés qu'en complément si la restauration reste insuffisante. La commune, qui a qualité pour agir, obtient le remboursement de ses 15 000 € si elle le demande."
+  },
+  {
+   "id": "ue1-ch07-034",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Quelles familles de sanctions peuvent frapper un manquement en matière de RSE, et se cumulent-elles ?",
+   "reponse": "**Civiles** (injonction, astreinte, dommages-intérêts, publication), **pénales** (si une infraction est constituée), **administratives** (amendes et injonctions d'un régulateur). Elles **peuvent se cumuler**, selon les textes.",
+   "source": "Cours"
+  },
+  {
+   "id": "ue1-ch07-035",
+   "theme": "sanctions",
+   "type": "regle",
+   "question": "Manquement en matière de RSE : quelle autorité administrative peut intervenir ?",
+   "reponse": "Selon l'obligation violée : l'**AMF** pour l'information des sociétés cotées, la **DGCCRF** pour une allégation environnementale trompeuse envers les consommateurs, la **CNIL** pour les données personnelles.",
+   "source": "Cours"
+  }
+ ]
+}
