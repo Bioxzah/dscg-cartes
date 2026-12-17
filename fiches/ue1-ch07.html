@@ -197,6 +197,9 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
 .fchip{font-family:var(--mono);font-weight:500;font-size:12px;border:1.5px solid currentColor;border-radius:6px;padding:1px 6px;white-space:nowrap;background:var(--surface)}
 .fnext>div{display:flex;flex-direction:column;align-items:center;padding-top:14px;color:var(--h);background:linear-gradient(currentColor,currentColor) center top/2px calc(100% - 8px) no-repeat}
 .fnext>div::after{content:"";margin-top:6px;border-top:9px solid currentColor;border-inline:6px solid transparent}
+.fnext>div+div{display:none}
+.fout{flex-wrap:wrap;row-gap:6px}
+.fout p{flex:1 1 11em;min-width:0}
 .fnote{margin-top:16px;background:var(--wash);border-radius:10px;padding:10px 12px;font-size:15px}
 @media (max-width:640px){
   .frow,.fnext{grid-template-columns:1fr}
@@ -320,7 +323,7 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
       <div class="fstep"><p class="fn">Étape 1</p><p class="fq">La société est-elle soumise au devoir de vigilance ?</p><ul class="ffacts"><li><b>5 000</b>salariés en France</li><li><b>10 000</b>en France et à l'étranger</li><li><b>2</b>exercices consécutifs</li></ul></div>
       <div class="fouts"><div class="fout blue"><span class="fchip">Si non</span><p>Pas de plan exigé. Reste la responsabilité de droit commun.</p></div></div>
     </div>
-    <div class="fnext"><div><span class="fchip">Si oui</span></div><div></div></div>
+    <div class="fnext"><div><span class="fchip">Si oui</span></div></div>
     <div class="frow">
       <div class="fstep"><p class="fn">Étape 2</p><p class="fq">Que veut le demandeur ?</p><p class="fsrc">Faire changer le plan pour l'avenir, ou réparer un dommage déjà subi ?</p></div>
       <div class="fouts">
@@ -328,7 +331,7 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
         <div class="fout nul"><span class="fchip">Réparer</span><p>Action en responsabilité : manquement, dommage, causalité. Dommages-intérêts.</p></div>
       </div>
     </div>
-    <div class="fnext"><div><span class="fchip">Ensuite</span></div><div></div></div>
+    <div class="fnext"><div><span class="fchip">Ensuite</span></div></div>
     <div class="frow">
       <div class="fstep"><p class="fn">Étape 3</p><p class="fq">Devant quel juge ?</p></div>
       <div class="fouts"><div class="fout blue"><span class="fchip">Toujours</span><p>Le tribunal judiciaire de Paris, seul compétent pour les deux actions.</p></div></div>

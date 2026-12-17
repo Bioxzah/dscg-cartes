@@ -236,6 +236,9 @@ const FLOW_CSS = `<style>
 .fchip{font-family:var(--mono);font-weight:500;font-size:12px;border:1.5px solid currentColor;border-radius:6px;padding:1px 6px;white-space:nowrap;background:var(--surface)}
 .fnext>div{display:flex;flex-direction:column;align-items:center;padding-top:14px;color:var(--h);background:linear-gradient(currentColor,currentColor) center top/2px calc(100% - 8px) no-repeat}
 .fnext>div::after{content:"";margin-top:6px;border-top:9px solid currentColor;border-inline:6px solid transparent}
+.fnext>div+div{display:none}
+.fout{flex-wrap:wrap;row-gap:6px}
+.fout p{flex:1 1 11em;min-width:0}
 .fnote{margin-top:16px;background:var(--wash);border-radius:10px;padding:10px 12px;font-size:15px}
 @media (max-width:640px){
   .frow,.fnext{grid-template-columns:1fr}

@@ -154,7 +154,7 @@ Une notion présentée hors carte syllogisme (une tuile, un paragraphe) dit touj
 
 ## Les schémas
 
-Un raisonnement en plusieurs étapes ou à plusieurs parties (quel vice ? quelle sanction ? qui peut agir contre qui ?) a son **schéma de décision**, juste après la carte qui pose la règle : `<figure class="flow">` avec des étapes (`fstep` : question, éventuels critères en `ffacts`), leurs issues (`fout` : `exe` vert, `nul` rouge, `blue` neutre, avec une pastille « Si oui » / « Si non ») et le passage à l'étape suivante (`fnext`), comme dans la fiche du chapitre 1 (« Le cocontractant n'exécute pas : quelle sanction ? »). Une relation entre trois parties peut être dessinée en SVG (chaîne de ventes du chapitre 2). Le schéma complète la carte, il ne la remplace pas.
+Un raisonnement en plusieurs étapes ou à plusieurs parties (quel vice ? quelle sanction ? qui peut agir contre qui ?) a son **schéma de décision**, juste après la carte qui pose la règle : `<figure class="flow">` avec des étapes (`fstep` : question, éventuels critères en `ffacts`), leurs issues (`fout` : `exe` vert, `nul` rouge, `blue` neutre, avec une pastille « Si oui » / « Si non ») et le passage à l'étape suivante (`fnext`), qui ne contient qu'**un seul** `<div>` (jamais de second `<div>` vide : il dessinerait une flèche orpheline dans la colonne des issues), comme dans la fiche du chapitre 1 (« Le cocontractant n'exécute pas : quelle sanction ? »). Une relation entre trois parties peut être dessinée en SVG (chaîne de ventes du chapitre 2). Le schéma complète la carte, il ne la remplace pas.
 
 ## Les mémos
 
