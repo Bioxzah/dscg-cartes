@@ -209,6 +209,8 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
 .foot-list{list-style:disc;padding-left:1.2em;margin-top:6px;display:flex;flex-direction:column;gap:4px}.foot-list li::marker{color:var(--h)}
 .tile .use{margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted)}.tile .use b{color:var(--h);font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-right:6px}.core.soft{color:var(--muted);border-color:var(--line)}
 .fout.di{background:var(--dis);color:var(--di)}
+.fout{flex-wrap:wrap;row-gap:6px}
+.fout p{flex:1 1 11em;min-width:0}
 .orgs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0}
 .org{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;align-items:stretch}
 .org figcaption{font-family:var(--display);font-weight:600;font-size:18px;margin-bottom:10px}
@@ -433,7 +435,7 @@ body.test .teststate{display:block;position:fixed;z-index:20;left:calc(16px + en
       <div class="fstep"><div class="fn">Étape 1</div><p class="fq">Le plafond est-il dépassé, une fois les exceptions appliquées ?</p><ul class="ffacts"><li><b>5</b>conseils</li><li><b>1</b>direction</li><li><b>5 ou 3</b>au total</li></ul></div>
       <div class="fouts"><div class="fout exe"><span class="fchip">Si non</span><p>Cumul régulier.</p></div></div>
     </div>
-    <div class="fnext"><div></div><div></div></div>
+    <div class="fnext"><div><span class="fchip">Si oui</span></div></div>
     <div class="frow">
       <div class="fstep"><div class="fn">Étape 2</div><p class="fq">La nomination qui a créé le dépassement date-t-elle de moins de 3 mois ?</p></div>
       <div class="fouts"><div class="fout blue"><span class="fchip">Si oui</span><p>Il choisit librement le mandat qu'il quitte.</p></div><div class="fout nul"><span class="fchip">Si non</span><p>Démis d'office du nouveau mandat. Il rend les rémunérations. Les décisions restent valables.</p></div></div>
