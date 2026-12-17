@@ -428,7 +428,7 @@
    "theme": "conventions",
    "type": "regle",
    "question": "Conventions interdites : qui est visé, et quelle sanction ?",
-   "reponse": "Les dirigeants **personnes physiques** (administrateurs, DG, gérant, président…), leurs proches et prête-noms. En **SARL**, aussi les **associés** personnes physiques. Jamais une personne morale. En SA et en SAS, pas les simples actionnaires.\nSanction : **nullité** de la convention.",
+   "reponse": "Les dirigeants **personnes physiques** (administrateurs, DG, gérant, président…), leurs proches et prête-noms. En **SARL**, aussi les **associés** personnes physiques. Jamais une personne morale. En SA et en SAS, pas les simples actionnaires.\nSanction : **nullité absolue**, 5 ans pour agir.",
    "source": "Art. L. 225-43, L. 223-21 et L. 227-12 C. com."
   },
   {
